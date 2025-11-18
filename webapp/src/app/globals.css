@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #667eea;
+  --primary-dark: #764ba2;
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --border-color: #e0e0e0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --card-bg: rgba(30, 30, 30, 0.95);
+    --border-color: #333333;
+  }
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Dashboard specific styles */
+.dashboard-container {
+  background: white;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fix text visibility in all pages */
+.stat-card, .candidates-table, .controls, .border {
+  background: var(--card-bg) !important;
+  color: var(--foreground) !important;
+}
+
+.stat-card h3, .stat-card .count, .stat-card .avg {
+  color: var(--foreground) !important;
+}
+
+/* Ensure all text is visible with dark color */
+h1, h2, h3, h4, h5, h6, p, span, div, td, th {
+  color: inherit;
+}
+
+/* Force dark text in tables and cards */
+table td, table th {
+  color: #1f2937 !important;
+}
+
+.bg-white div, .bg-white span, .bg-white p {
+  color: #1f2937;
+}
+
+/* Fix link visibility */
+a {
+  color: var(--primary) !important;
+}
+
+a:hover {
+  color: var(--primary-dark) !important;
+}

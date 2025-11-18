@@ -1,0 +1,976 @@
+name,email,location,cluster_recognition,instrumental_performance,integration,differentiation,resilience,depth,collaboration,modifiers,salary
+Clever Jellyfish,clever-jellyfish@example.com,Argentina,0.81,1.0,1.0,1.0,0.8,0.6,0.6,"focused_execution, versatility, emotional_stability",$120152
+Joyful Yak,joyful-yak@example.com,Laguna,0.7766666666666667,1.0,0.6666666666666666,1.0,1.0,0.6,0.7,"versatility, emotional_stability",$123210
+Adorable,adorable-urchin@example.com,Maringa,0.7366666666666667,1.0,1.0,0.3333333333333333,0.8,1.0,0.5,"focused_execution, emotional_stability, deep_work_capability",$127892
+Clever Monkey,clever-monkey@example.com,Maceió,0.8166666666666668,1.0,0.6666666666666666,1.0,1.0,0.8,0.7,"versatility, emotional_stability",$117548
+Reliable Cat,reliable-cat@example.com,United Kingdom,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$65101
+Thoughtful Fox,thoughtful-fox@example.com,United States,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$85285
+Brave Emu,brave-emu@example.com,München,0.7566666666666667,1.0,0.6666666666666666,1.0,0.6,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$65735
+Adorable Goat,adorable-goat@example.com,Argentina,0.8300000000000001,1.0,1.0,1.0,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$64918
+Loyal Rabbit,loyal-rabbit@example.com,Argentina,0.7666666666666667,1.0,1.0,0.3333333333333333,0.6,1.0,0.7999999999999999,"focused_execution, emotional_stability",$106516
+Playful,playful-giraffe@example.com,São Paulo,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$121383
+Cheerful Zorse,cheerful-zorse@example.com,Chicago,0.7066666666666667,1.0,1.0,0.3333333333333333,0.6,1.0,0.5,"focused_execution, emotional_stability, deep_work_capability",$62106
+Enthusiastic Quokka,enthusiastic-quokka@example.com,US,0.75,1.0,0.6666666666666666,0.6666666666666666,1.0,0.8,0.7,"versatility, emotional_stability",$57376
+Unique Antelope,unique-antelope@example.com,Calgary,0.7633333333333333,1.0,1.0,0.6666666666666666,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$122788
+Quick Tapir,quick-tapir@example.com,Tempe,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$93440
+,happy-wombat@example.com,Australia,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$113719
+Loyal Seal,loyal-seal@example.com,Nashville,0.68,1.0,0.6666666666666666,0.6666666666666666,0.8,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$58769
+Noble Yak,noble-yak@example.com,,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$92048
+Hilarious,hilarious-manatee@example.com,Pakistan,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$115514
+Strong,strong-dog@example.com,Nigeria,0.6033333333333333,1.0,0.0,0.6666666666666666,1.0,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$125572
+Gentle Lion,gentle-lion@example.com,Bogotá,0.7566666666666667,1.0,0.6666666666666666,1.0,1.0,0.6,0.6,"versatility, emotional_stability",$70744
+Playful Ostrich,playful-ostrich@example.com,Egypt,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$128451
+Playful Monkey,playful-monkey@example.com,United States,0.7333333333333333,1.0,1.0,0.6666666666666666,0.6,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$61835
+Loyal Narwhal,loyal-narwhal@example.com,CABA,0.6000000000000001,1.0,0.0,1.0,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$116790
+Smart Jaguar,smart-jaguar@example.com,Santiago,0.8266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.9999999999999999,"focused_execution, emotional_stability",$62844
+Gentle Elephant,gentle-elephant@example.com,Brazil,0.7966666666666667,1.0,0.6666666666666666,1.0,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$99176
+Intelligent Zorse,intelligent-zorse@example.com,Toronto,0.7966666666666667,1.0,0.6666666666666666,1.0,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$110121
+Energetic Quokka,energetic-quokka@example.com,Canada,0.7233333333333333,1.0,1.0,0.6666666666666666,0.8,0.6,0.5,"focused_execution, versatility, emotional_stability",$59271
+Fearless Goat,fearless-goat@example.com,Brasil,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$122133
+Gentle Buffalo,gentle-buffalo@example.com,Malaysia,0.7733333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.6,"focused_execution, versatility, emotional_stability",$61781
+Zealous Lemur,zealous-lemur@example.com,Doha,0.6900000000000001,1.0,0.6666666666666666,0.6666666666666666,0.6,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$117103
+Zealous Goat,zealous-goat@example.com,UK,0.7666666666666667,1.0,1.0,0.3333333333333333,1.0,1.0,0.5,"focused_execution, emotional_stability, deep_work_capability",$91550
+Eager Buffalo,eager-buffalo@example.com,Canada,0.7433333333333333,1.0,1.0,0.6666666666666666,0.8,0.6,0.6,"focused_execution, versatility, emotional_stability",$115936
+,adorable-narwhal@example.com,Broxburn,0.7699999999999999,1.0,0.6666666666666666,0.6666666666666666,1.0,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$75199
+Clever Chinchilla,clever-chinchilla@example.com,Curitiba,0.8200000000000001,1.0,1.0,1.0,0.6,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$51436
+Incredible Yak,incredible-yak@example.com,Olinda,0.7233333333333333,1.0,1.0,0.6666666666666666,0.8,0.6,0.5,"focused_execution, versatility, emotional_stability",$89406
+Eager Xerus,eager-xerus@example.com,Argentina,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.7,"focused_execution, versatility, emotional_stability",$70092
+Noble Zorse,noble-zorse@example.com,Abu Dhabi,0.7733333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.6,"focused_execution, versatility, emotional_stability",$61280
+Playful Penguin,playful-penguin@example.com,Peru,0.63,1.0,0.0,1.0,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$69573
+Zealous Monkey,zealous-monkey@example.com,Italy,0.72,1.0,1.0,1.0,1.0,0.0,0.6,"focused_execution, versatility, emotional_stability",$50243
+Thoughtful Cat,thoughtful-cat@example.com,Napoleon,0.5800000000000001,1.0,0.0,1.0,0.8,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$120870
+Calm Xerus,calm-xerus@example.com,Argentina,0.6833333333333332,1.0,0.6666666666666666,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$63362
+Clever Lion,clever-lion@example.com,Raleigh,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$72232
+Cheerful Urchin,cheerful-urchin@example.com,Sunbury-on-Thames,0.8533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,"focused_execution, versatility, emotional_stability",$93307
+Sincere Monkey,sincere-monkey@example.com,United States,0.79,1.0,1.0,1.0,0.8,0.6,0.5,"focused_execution, versatility, emotional_stability",$74810
+Delightful,delightful-cat@example.com,Canonsburg,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$61355
+Incredible Hedgehog,incredible-hedgehog@example.com,Canada,0.7033333333333333,1.0,1.0,0.6666666666666666,0.4,0.8,0.5,"focused_execution, versatility, deep_work_capability",$143239
+Incredible Snake,incredible-snake@example.com,United States,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$69051
+Lively Koala,lively-koala@example.com,Australia,0.7533333333333333,1.0,1.0,0.6666666666666666,0.6,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$95147
+Witty Kangaroo,witty-kangaroo@example.com,Sydney,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$115478
+Loyal,loyal-rabbit@example.com,Netherlands,0.6533333333333333,1.0,1.0,0.6666666666666666,1.0,0.0,0.6,"focused_execution, versatility, emotional_stability",$60003
+Vibrant,vibrant-koala@example.com,The Randstad,0.88,1.0,1.0,1.0,1.0,0.6,0.7999999999999999,"focused_execution, versatility, emotional_stability",$126567
+Reliable Hedgehog,reliable-hedgehog@example.com,Brazil,0.7133333333333333,1.0,1.0,0.6666666666666666,0.6,0.6,0.6,"focused_execution, versatility, emotional_stability",$79770
+Quick Dog,quick-dog@example.com,Brossard,0.8133333333333334,1.0,1.0,0.6666666666666666,1.0,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$122562
+Brave Tapir,brave-tapir@example.com,"Austin, TX",0.6533333333333333,1.0,1.0,0.6666666666666666,1.0,0.0,0.6,"focused_execution, versatility, emotional_stability",$60056
+Enthusiastic Urchin,enthusiastic-urchin@example.com,United States,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$69827
+Witty Snake,witty-snake@example.com,Kandy,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$80418
+Enthusiastic Buffalo,enthusiastic-buffalo@example.com,Sao Luis,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$50893
+Agile Hamster,agile-hamster@example.com,UK,0.8333333333333334,1.0,1.0,0.6666666666666666,1.0,1.0,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$140992
+Fearless Jellyfish,fearless-jellyfish@example.com,Argentina,0.9,1.0,1.0,1.0,1.0,0.8,0.7,"focused_execution, versatility, emotional_stability",$132521
+Courageous Goat,courageous-goat@example.com,Renton,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$94286
+Fearless Dolphin,fearless-dolphin@example.com,Aix-en-Provence,0.6033333333333333,1.0,0.0,0.6666666666666666,1.0,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$116505
+Smart Quokka,smart-quokka@example.com,Montenegro,0.8133333333333334,1.0,1.0,0.6666666666666666,1.0,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$72923
+Thoughtful Koala,thoughtful-koala@example.com,London,0.88,1.0,1.0,1.0,1.0,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$101570
+Sassy Ibex,sassy-ibex@example.com,Brazil,0.7733333333333333,1.0,1.0,0.6666666666666666,0.6,1.0,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$69510
+Daring Tapir,daring-tapir@example.com,Los Angeles,0.8300000000000001,1.0,1.0,1.0,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$98839
+Adorable Elephant,adorable-elephant@example.com,United States,0.7333333333333333,1.0,1.0,0.6666666666666666,0.6,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$111070
+,sassy-yeti@example.com,Sunnyvale,0.7533333333333333,1.0,1.0,0.6666666666666666,0.6,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$46419
+Brave Alligator,brave-alligator@example.com,Canada,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$89472
+Clever Yak,clever-yak@example.com,Milton Keynes,0.6466666666666667,1.0,0.3333333333333333,0.6666666666666666,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$142296
+Trustworthy Alligator,trustworthy-alligator@example.com,Chile,0.6033333333333333,1.0,0.0,0.6666666666666666,1.0,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$139755
+Fearless Ostrich,fearless-ostrich@example.com,Sta Fe,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$52821
+Loyal Quokka,loyal-quokka@example.com,Canada,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$101373
+Zealous,zealous-lion@example.com,Bratislava,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$59688
+Smart Cat,smart-cat@example.com,United Kingdom,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$91288
+Optimistic Newt,optimistic-newt@example.com,Cluj-Napoca,0.8733333333333334,1.0,1.0,0.6666666666666666,1.0,1.0,0.7,"focused_execution, versatility, emotional_stability",$47862
+Courageous Walrus,courageous-walrus@example.com,Toledo,0.63,1.0,0.0,1.0,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$131455
+Quick,quick-platypus@example.com,Spain,0.71,1.0,0.6666666666666666,0.6666666666666666,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$72999
+Reliable Yak,reliable-yak@example.com,Bangkok,0.86,1.0,1.0,1.0,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$92668
+Magical Lemur,magical-lemur@example.com,United States,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$116393
+Sincere Rabbit,sincere-rabbit@example.com,Brazil,0.75,1.0,0.6666666666666666,0.6666666666666666,1.0,0.8,0.7,"versatility, emotional_stability",$124462
+Unique,unique-ostrich@example.com,United States,0.7633333333333333,1.0,1.0,0.6666666666666666,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$134020
+Optimistic Flamingo,optimistic-flamingo@example.com,San Jose,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$113336
+Enthusiastic Tiger,enthusiastic-tiger@example.com,Cologne,0.6533333333333333,1.0,0.6666666666666666,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$119012
+Courageous Lemur,courageous-lemur@example.com,Campinas,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$55630
+Noble Walrus,noble-walrus@example.com,Laredo,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$115059
+Kind,kind-iguana@example.com,United States,0.5700000000000001,1.0,0.0,1.0,0.6,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$107293
+Quick Flamingo,quick-flamingo@example.com,United States,0.8133333333333334,1.0,1.0,0.6666666666666666,1.0,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$70798
+Graceful Yeti,graceful-yeti@example.com,Fredericton,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$131915
+Hopeful Zebra,hopeful-zebra@example.com,Bloomington,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$114537
+Playful Quokka,playful-quokka@example.com,Brazil,0.92,1.0,1.0,1.0,1.0,1.0,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$58667
+Calm Octopus,calm-octopus@example.com,Madison,0.7766666666666667,1.0,0.6666666666666666,1.0,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$136774
+Courageous Jaguar,courageous-jaguar@example.com,Goiânia,0.65,1.0,0.0,1.0,1.0,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$83487
+Imaginative Ostrich,imaginative-ostrich@example.com,Mexico,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$125861
+Curious Flamingo,curious-flamingo@example.com,New York,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$52954
+Friendly Wombat,friendly-wombat@example.com,Brazil,0.7133333333333333,1.0,1.0,0.6666666666666666,0.6,0.6,0.6,"focused_execution, versatility, emotional_stability",$95886
+Sincere Alligator,sincere-alligator@example.com,Bengaluru,0.5833333333333334,1.0,0.0,0.6666666666666666,1.0,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$52856
+Courageous Koala,courageous-koala@example.com,Ribeirão Pires,0.92,1.0,1.0,1.0,1.0,1.0,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$86614
+Optimistic Lemur,optimistic-lemur@example.com,Colombia,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$113826
+Mischievous Urchin,mischievous-urchin@example.com,Italy,0.5900000000000001,1.0,0.0,1.0,0.6,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$103916
+Curious Dolphin,curious-dolphin@example.com,New York,0.7699999999999999,1.0,0.6666666666666666,0.6666666666666666,1.0,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$61994
+Energetic Buffalo,energetic-buffalo@example.com,Brazil,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$48423
+Curious Snake,curious-snake@example.com,United States,0.6033333333333333,1.0,0.0,0.6666666666666666,1.0,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$109448
+Hilarious Zebra,hilarious-zebra@example.com,United States,0.7699999999999999,1.0,0.6666666666666666,0.6666666666666666,1.0,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$89219
+Magical Giraffe,magical-giraffe@example.com,UAE,0.7733333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.6,"focused_execution, versatility, emotional_stability",$140945
+Brave Flamingo,brave-flamingo@example.com,Berlin,0.7833333333333333,1.0,1.0,0.6666666666666666,0.8,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$143574
+Magical Kangaroo,magical-kangaroo@example.com,Irvine,0.7333333333333333,1.0,1.0,0.6666666666666666,0.6,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$75920
+,unique-hamster@example.com,Camarillo,0.7733333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.6,"focused_execution, versatility, emotional_stability",$97771
+Sincere Penguin,sincere-penguin@example.com,Canada,0.7333333333333333,1.0,1.0,0.6666666666666666,0.6,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$133210
+Curious Wombat,curious-wombat@example.com,CA,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$91413
+Quick Xenops,quick-xenops@example.com,Brazil,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$112427
+Spirited Newt,spirited-newt@example.com,Point Cook,0.7033333333333333,1.0,1.0,0.6666666666666666,0.4,0.8,0.5,"focused_execution, versatility, deep_work_capability",$111833
+Joyful Walrus,joyful-walrus@example.com,Manila,0.75,1.0,0.0,1.0,1.0,1.0,1.0,"versatility, emotional_stability",$119384
+Gentle Dog,gentle-dog@example.com,Lima,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$97797
+Mischievous Tiger,mischievous-tiger@example.com,Brazil,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$62608
+Mighty,mighty-alligator@example.com,São Paulo,0.8733333333333334,1.0,1.0,0.6666666666666666,1.0,1.0,0.7,"focused_execution, versatility, emotional_stability",$50508
+Agile Snake,agile-snake@example.com,Harrison,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$106420
+Vibrant Yak,vibrant-yak@example.com,Teodoro Sampaio,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$129307
+Kind Walrus,kind-walrus@example.com,Germany,0.63,1.0,0.0,1.0,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$78720
+Thoughtful Unicorn,thoughtful-unicorn@example.com,Asunción,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$106438
+Noble Cat,noble-cat@example.com,Dallas,0.5633333333333334,1.0,0.0,0.6666666666666666,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$106304
+,delightful-monkey@example.com,Buenos Aires,0.65,1.0,0.0,1.0,1.0,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$130175
+Clever Yak,clever-yak@example.com,Sao Carlos,0.5633333333333334,1.0,0.0,0.6666666666666666,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$85532
+Joyful Buffalo,joyful-buffalo@example.com,Chapecó,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$114434
+Gentle Tiger,gentle-tiger@example.com,New York City,0.7000000000000001,1.0,0.6666666666666666,0.6666666666666666,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$100069
+Spirited Buffalo,spirited-buffalo@example.com,Tacna,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$142008
+,hopeful-flamingo@example.com,Charlottesville,0.67,1.0,0.6666666666666666,0.6666666666666666,0.6,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$129664
+Optimistic Elephant,optimistic-elephant@example.com,Colombia,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$102953
+Sincere,sincere-tapir@example.com,Tempe,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$118894
+Mischievous Seal,mischievous-seal@example.com,Colombia,0.61,1.0,0.0,1.0,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$110943
+Eager Raccoon,eager-raccoon@example.com,Berlin,0.7633333333333333,1.0,1.0,0.6666666666666666,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$84266
+Optimistic,optimistic-elephant@example.com,San Sebastian de los Reyes,0.7733333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.6,"focused_execution, versatility, emotional_stability",$111153
+Fearless Viper,fearless-viper@example.com,Boston,0.7633333333333333,1.0,1.0,0.6666666666666666,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$136110
+Loyal,loyal-jellyfish@example.com,München,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$104597
+Talented Fox,talented-fox@example.com,Egypt,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$112087
+Trustworthy Bear,trustworthy-bear@example.com,Colombia,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$47370
+Energetic,energetic-elephant@example.com,Joaquim Távora,0.6733333333333333,1.0,1.0,0.6666666666666666,1.0,0.0,0.7,"focused_execution, versatility, emotional_stability",$103272
+Agile Flamingo,agile-flamingo@example.com,Buenos Aires,0.8733333333333334,1.0,1.0,0.6666666666666666,1.0,1.0,0.7,"focused_execution, versatility, emotional_stability",$103613
+Talented Zebra,talented-zebra@example.com,USA,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$94215
+,happy-zebra@example.com,Toronto,0.9,1.0,1.0,1.0,1.0,1.0,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$59468
+Intelligent Tiger,intelligent-tiger@example.com,United States,0.8300000000000001,1.0,1.0,1.0,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$121831
+Graceful Iguana,graceful-iguana@example.com,Peru,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$77718
+Cheerful Yak,cheerful-yak@example.com,Brazil,0.8133333333333334,1.0,1.0,0.6666666666666666,1.0,0.8,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$76131
+Calm Penguin,calm-penguin@example.com,Saskatoon,0.7966666666666667,1.0,0.6666666666666666,1.0,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$64336
+Cheerful Octopus,cheerful-octopus@example.com,Canada,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$59610
+Cheerful Narwhal,cheerful-narwhal@example.com,BC,0.7266666666666667,1.0,1.0,0.3333333333333333,1.0,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$45748
+Kind Antelope,kind-antelope@example.com,Canada,0.5866666666666667,1.0,0.3333333333333333,0.6666666666666666,0.6,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$45562
+Mighty Unicorn,mighty-unicorn@example.com,United States,0.5833333333333334,1.0,0.0,0.6666666666666666,1.0,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$74025
+Eager Elephant,eager-elephant@example.com,Brazil,0.5833333333333334,1.0,0.0,0.6666666666666666,1.0,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$92637
+Adorable Zebra,adorable-zebra@example.com,United States,0.6000000000000001,1.0,0.0,1.0,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$134247
+Thoughtful Manatee,thoughtful-manatee@example.com,United States,0.7666666666666667,1.0,1.0,0.3333333333333333,1.0,1.0,0.5,"focused_execution, emotional_stability, deep_work_capability",$45776
+,imaginative-ibex@example.com,Germany,0.5966666666666667,1.0,0.3333333333333333,0.6666666666666666,0.8,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$72802
+Zealous Dog,zealous-dog@example.com,Buenos Aires,0.7733333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.6,"focused_execution, versatility, emotional_stability",$83084
+Kind Yak,kind-yak@example.com,United States,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$46332
+Energetic Fox,energetic-fox@example.com,United States,0.7433333333333333,1.0,1.0,0.6666666666666666,0.8,0.6,0.6,"focused_execution, versatility, emotional_stability",$71262
+,agile-xenops@example.com,Enta Nord,0.73,1.0,0.6666666666666666,0.6666666666666666,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$129178
+Unique Platypus,unique-platypus@example.com,Canada,0.8333333333333334,1.0,1.0,0.6666666666666666,1.0,0.8,0.7,"focused_execution, versatility, emotional_stability",$53471
+Mischievous Lion,mischievous-lion@example.com,Campina Grande,0.7766666666666667,1.0,0.6666666666666666,1.0,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$124255
+Unique Hedgehog,unique-hedgehog@example.com,Greece,0.8133333333333334,1.0,1.0,0.6666666666666666,0.6,1.0,0.7,"focused_execution, versatility, emotional_stability",$104842
+Quick,quick-seal@example.com,Bogotá,0.7333333333333333,1.0,0.3333333333333333,1.0,1.0,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$89755
+Adorable Hedgehog,adorable-hedgehog@example.com,Bangalore,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$116850
+Imaginative Jaguar,imaginative-jaguar@example.com,Brazil,0.89,1.0,1.0,1.0,0.8,1.0,0.6,"focused_execution, versatility, emotional_stability, deep_work_capability",$140232
+Energetic Goat,energetic-goat@example.com,Leander,0.6966666666666667,1.0,1.0,0.3333333333333333,0.8,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$119318
+Hilarious,hilarious-kangaroo@example.com,United Kingdom,0.71,1.0,0.6666666666666666,0.6666666666666666,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$132404
+Magical Antelope,magical-antelope@example.com,United States,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$87718
+Clever Zorse,clever-zorse@example.com,Portugal,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.7,"focused_execution, versatility, emotional_stability",$107018
+Vibrant Rabbit,vibrant-rabbit@example.com,Kalamazoo,0.5833333333333334,1.0,0.0,0.6666666666666666,1.0,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$114991
+Brave,brave-elephant@example.com,United States,0.7733333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.6,"focused_execution, versatility, emotional_stability",$86412
+Eager Tiger,eager-tiger@example.com,Pretoria,0.62,1.0,0.0,1.0,0.8,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$140848
+Brave Hamster,brave-hamster@example.com,Brazil,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$101020
+Sassy Cat,sassy-cat@example.com,Alberta,0.5533333333333333,1.0,0.0,0.6666666666666666,0.8,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$88188
+Trustworthy,trustworthy-ibex@example.com,Dhaka,0.72,1.0,0.6666666666666666,0.6666666666666666,0.8,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$116798
+Incredible Flamingo,incredible-flamingo@example.com,Cairo,0.6933333333333332,1.0,1.0,0.6666666666666666,0.6,0.6,0.5,"focused_execution, versatility, emotional_stability",$117941
+Mischievous Rabbit,mischievous-rabbit@example.com,Romania,0.7233333333333333,1.0,1.0,0.6666666666666666,0.8,0.6,0.5,"focused_execution, versatility, emotional_stability",$137053
+Adorable Platypus,adorable-platypus@example.com,New York,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$102839
+Spirited Flamingo,spirited-flamingo@example.com,Belo Horizonte,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$107659
+Zealous Fox,zealous-fox@example.com,Viet Nam,0.7433333333333333,1.0,1.0,0.6666666666666666,0.8,0.6,0.6,"focused_execution, versatility, emotional_stability",$100559
+Incredible Hamster,incredible-hamster@example.com,College Park,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$106166
+Clever Tapir,clever-tapir@example.com,São Paulo,0.7633333333333333,1.0,1.0,0.6666666666666666,0.8,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$87544
+Hilarious Iguana,hilarious-iguana@example.com,Brasil,0.5633333333333334,1.0,0.0,0.6666666666666666,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$130839
+Energetic Iguana,energetic-iguana@example.com,Bogotá,0.7533333333333333,1.0,1.0,0.6666666666666666,1.0,0.6,0.5,"focused_execution, versatility, emotional_stability",$66708
+Strong Penguin,strong-penguin@example.com,Mirzapur,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$108626
+Energetic Yeti,energetic-yeti@example.com,Luneburg,0.5633333333333334,1.0,0.0,0.6666666666666666,1.0,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$81838
+Trustworthy Elephant,trustworthy-elephant@example.com,Wichita Falls,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$144961
+Courageous Snake,courageous-snake@example.com,Seattle,0.7933333333333333,1.0,1.0,0.6666666666666666,1.0,0.8,0.5,"focused_execution, versatility, emotional_stability, deep_work_capability",$138337
+Sincere Quail,sincere-quail@example.com,Sao Paulo,0.6666666666666666,1.0,1.0,0.3333333333333333,0.6,0.8,0.5,"focused_execution, emotional_stability, deep_work_capability",$127234
+Calm Fox,calm-fox@example.com,Canada,0.6533333333333333,1.0,1.0,0.6666666666666666,1.0,0.0,0.6,"focused_execution, versatility, emotional_stability",$102784
+Loyal,loyal-penguin@example.com,United States,0.6433333333333333,0.9933333333333334,0.6666666666666666,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$57568
+Curious Newt,curious-newt@example.com,Canada,0.6433333333333333,0.9933333333333334,0.6666666666666666,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$83423
+Energetic Zorse,energetic-zorse@example.com,United States,0.5433333333333333,0.9933333333333334,0.0,0.6666666666666666,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$118769
+Sincere,sincere-octopus@example.com,Gravatai,0.6433333333333333,0.9933333333333334,0.6666666666666666,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$123726
+Magical Vulture,magical-vulture@example.com,United States,0.5433333333333333,0.9933333333333334,0.0,0.6666666666666666,0.6,1.0,0.6,"versatility, emotional_stability, deep_work_capability",$105307
+Trustworthy Yeti,trustworthy-yeti@example.com,Brazil,0.5433333333333333,0.9933333333333334,0.0,0.6666666666666666,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$101272
+Mighty Quokka,mighty-quokka@example.com,Mexico City,0.5433333333333333,0.9933333333333334,0.0,0.6666666666666666,1.0,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$93382
+Hopeful Yak,hopeful-yak@example.com,Guelph,0.5333333333333333,0.9833333333333334,0.0,0.6666666666666666,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$100030
+Adorable Xerus,adorable-xerus@example.com,Canada,0.5333333333333333,0.9833333333333334,0.0,0.6666666666666666,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$95328
+Mischievous Zebra,mischievous-zebra@example.com,United States,0.5333333333333333,0.9833333333333334,0.0,0.6666666666666666,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$61019
+Thoughtful Viper,thoughtful-viper@example.com,Chicago,0.5333333333333333,0.9833333333333334,0.0,0.6666666666666666,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$75032
+Reliable Emu,reliable-emu@example.com,United States,0.5333333333333333,0.9833333333333334,0.0,0.6666666666666666,0.8,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$47494
+Hopeful,hopeful-tapir@example.com,Lima,0.6333333333333333,0.9833333333333333,1.0,0.6666666666666666,1.0,0.0,0.5,"focused_execution, versatility, emotional_stability",$138501
+Brave Seal,brave-seal@example.com,Belo Horizonte,0.7300000000000001,0.9800000000000001,0.6666666666666666,0.6666666666666666,0.6,1.0,0.7,"versatility, emotional_stability",$74247
+Energetic,energetic-zebra@example.com,Berkeley,0.7266666666666667,0.9766666666666667,0.6666666666666666,1.0,0.8,0.6,0.6,"versatility, emotional_stability",$112645
+,eager-seal@example.com,Belo Horizonte,0.6766666666666666,0.9766666666666666,1.0,0.3333333333333333,0.4,1.0,0.5,"focused_execution, deep_work_capability",$79589
+Mighty Jaguar,mighty-jaguar@example.com,Colombo,0.6766666666666666,0.9766666666666666,1.0,0.3333333333333333,0.4,1.0,0.5,"focused_execution, deep_work_capability",$92944
+Kind Tiger,kind-tiger@example.com,São Paulo,0.5233333333333333,0.9733333333333334,0.0,0.6666666666666666,0.6,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$71418
+Gentle Alligator,gentle-alligator@example.com,Dunedin,0.5233333333333333,0.9733333333333334,0.0,0.6666666666666666,0.6,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$78836
+Loyal Zebra,loyal-zebra@example.com,Peru,0.6233333333333334,0.9733333333333334,0.6666666666666666,0.3333333333333333,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$82048
+Sincere Narwhal,sincere-narwhal@example.com,United States,0.6233333333333334,0.9733333333333334,0.6666666666666666,0.3333333333333333,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$120862
+,intelligent-viper@example.com,Argentina,0.5233333333333333,0.9733333333333334,0.0,0.6666666666666666,0.6,1.0,0.5,"versatility, emotional_stability, deep_work_capability",$51018
+Magical Antelope,magical-antelope@example.com,Babolsar,0.6233333333333334,0.9733333333333334,0.6666666666666666,0.3333333333333333,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$48807
+Daring Yeti,daring-yeti@example.com,Surrey,0.6133333333333334,0.9633333333333334,0.6666666666666666,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$87586
+Strong Yak,strong-yak@example.com,Porto Alegre,0.5133333333333333,0.9633333333333334,0.0,0.6666666666666666,0.8,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$137752
+Eager Seal,eager-seal@example.com,Düsseldorf,0.6133333333333334,0.9633333333333334,0.6666666666666666,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$135965
+Thoughtful,thoughtful-raccoon@example.com,Uruguay,0.5133333333333333,0.9633333333333334,0.0,0.6666666666666666,0.8,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$71232
+Mighty Monkey,mighty-monkey@example.com,New York,0.5133333333333333,0.9633333333333334,0.0,0.6666666666666666,0.8,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$69715
+Kind Quail,kind-quail@example.com,Recife,0.6133333333333334,0.9633333333333334,0.6666666666666666,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$109028
+Spirited Hamster,spirited-hamster@example.com,Rio de Janeiro,0.6133333333333334,0.9633333333333334,0.6666666666666666,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$56292
+Curious,curious-antelope@example.com,Argentina,0.5133333333333333,0.9633333333333334,0.0,0.6666666666666666,0.8,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$85047
+Clever Raccoon,clever-raccoon@example.com,Spain,0.6133333333333334,0.9633333333333334,0.6666666666666666,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$126180
+Enthusiastic Dolphin,enthusiastic-dolphin@example.com,Craiova,0.6133333333333334,0.9633333333333334,0.6666666666666666,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$141807
+Hopeful Elephant,hopeful-elephant@example.com,Brasilia,0.5033333333333334,0.9533333333333334,0.0,0.6666666666666666,0.6,0.8,0.6,"versatility, emotional_stability, deep_work_capability",$63511
+Delightful Emu,delightful-emu@example.com,Canada,0.6,0.95,0.3333333333333333,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$138664
+Radiant Giraffe,radiant-giraffe@example.com,Argentina,0.6900000000000001,0.9400000000000001,0.0,1.0,1.0,1.0,0.7,"versatility, emotional_stability",$113911
+Hopeful Monkey,hopeful-monkey@example.com,Brazil,0.69,0.94,0.6666666666666666,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$113648
+Adorable Yak,adorable-yak@example.com,Guanajuato,0.69,0.94,0.6666666666666666,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$108390
+Thoughtful Xenops,thoughtful-xenops@example.com,United States,0.69,0.94,0.6666666666666666,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$137500
+Strong Quail,strong-quail@example.com,Toronto,0.69,0.94,0.6666666666666666,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$48172
+Magical Dolphin,magical-dolphin@example.com,Mendoza,0.64,0.94,0.6666666666666666,0.6666666666666666,0.4,0.8,0.6,"versatility, deep_work_capability",$113598
+Courageous Elephant,courageous-elephant@example.com,Brazil,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$128888
+Eager Goat,eager-goat@example.com,Brazil,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$140458
+Eager Quail,eager-quail@example.com,Porto Alegre,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$70381
+Kind Manatee,kind-manatee@example.com,Brazil,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$123958
+Spirited Xerus,spirited-xerus@example.com,Canada,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$60726
+,friendly-quokka@example.com,Lagos,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$68860
+Lively Xerus,lively-xerus@example.com,United States,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$102451
+Trustworthy Chinchilla,trustworthy-chinchilla@example.com,Warsaw,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$56163
+Hilarious Flamingo,hilarious-flamingo@example.com,Brazil,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$124819
+Vibrant Jaguar,vibrant-jaguar@example.com,Hermosillo,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$85260
+Mischievous Snake,mischievous-snake@example.com,Brazil,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$58742
+Unique Monkey,unique-monkey@example.com,Matosinhos,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$141801
+Courageous Lemur,courageous-lemur@example.com,Sao Paulo,0.6866666666666666,0.9366666666666666,1.0,0.3333333333333333,1.0,0.6,0.5,"focused_execution, emotional_stability",$85122
+Energetic Viper,energetic-viper@example.com,United States,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$56830
+Fearless Koala,fearless-koala@example.com,Tampa,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$109829
+Sassy Quail,sassy-quail@example.com,Fort Smith,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$73070
+Optimistic Quokka,optimistic-quokka@example.com,Campinas,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$93641
+Loyal Chinchilla,loyal-chinchilla@example.com,Buenos Aires,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$140676
+Eager Viper,eager-viper@example.com,Moknine,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$86474
+Optimistic Elephant,optimistic-elephant@example.com,United States,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$62624
+Imaginative,imaginative-zebra@example.com,Atlanta,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$89896
+Lively Seal,lively-seal@example.com,Ohio,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$102791
+Incredible,incredible-giraffe@example.com,Canada,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$49962
+Vibrant Zorse,vibrant-zorse@example.com,United States,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$114746
+Magical Snake,magical-snake@example.com,Brazil,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$124059
+Thoughtful Unicorn,thoughtful-unicorn@example.com,United States,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$80958
+Witty Fox,witty-fox@example.com,United States,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$82116
+Energetic Goat,energetic-goat@example.com,Bloomington,0.6366666666666666,0.9366666666666665,1.0,0.3333333333333333,0.4,0.8,0.5,"focused_execution, deep_work_capability",$76813
+Reliable Dog,reliable-dog@example.com,Argentina,0.4833333333333334,0.9333333333333333,0.0,0.6666666666666666,0.6,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$130512
+Thoughtful Ostrich,thoughtful-ostrich@example.com,Brazil,0.5833333333333334,0.9333333333333333,0.6666666666666666,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$95541
+Gentle Viper,gentle-viper@example.com,IN,0.5833333333333334,0.9333333333333333,0.6666666666666666,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$80712
+Adorable Flamingo,adorable-flamingo@example.com,Calgary,0.4833333333333334,0.9333333333333333,0.0,0.6666666666666666,0.6,0.8,0.5,"versatility, emotional_stability, deep_work_capability",$49872
+Enthusiastic Giraffe,enthusiastic-giraffe@example.com,Boston,0.5700000000000001,0.9200000000000002,0.3333333333333333,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$56030
+Reliable,reliable-vulture@example.com,Bucharest,0.5700000000000001,0.9200000000000002,0.3333333333333333,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$99868
+Vibrant Cat,vibrant-cat@example.com,Curitiba,0.5700000000000001,0.9200000000000002,0.3333333333333333,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$108831
+Zealous Tiger,zealous-tiger@example.com,São Paulo,0.67,0.92,0.0,1.0,1.0,0.8,0.7999999999999999,"versatility, emotional_stability",$132416
+Enthusiastic Hamster,enthusiastic-hamster@example.com,Brazil,0.6699999999999999,0.9199999999999999,0.6666666666666666,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$104220
+,mighty-buffalo@example.com,Montreal,0.62,0.9199999999999999,0.6666666666666666,0.6666666666666666,0.4,0.8,0.5,"versatility, deep_work_capability",$83513
+Zealous,zealous-zebra@example.com,Nigeria,0.6699999999999999,0.9199999999999999,0.6666666666666666,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$99222
+Witty Jaguar,witty-jaguar@example.com,Azerbaijan,0.6699999999999999,0.9199999999999999,0.6666666666666666,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$47950
+Loyal Chinchilla,loyal-chinchilla@example.com,US,0.62,0.9199999999999999,0.6666666666666666,0.6666666666666666,0.4,0.8,0.5,"versatility, deep_work_capability",$101702
+Loyal,loyal-seal@example.com,Goiânia,0.56,0.9100000000000001,0.3333333333333333,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$71669
+Quick Raccoon,quick-raccoon@example.com,Pakistan,0.56,0.9100000000000001,0.3333333333333333,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$135824
+Vibrant Jellyfish,vibrant-jellyfish@example.com,United States,0.66,0.91,0.6666666666666666,0.6666666666666666,0.8,0.6,0.6,"versatility, emotional_stability",$67148
+Spirited Raccoon,spirited-raccoon@example.com,Tamilnadu,0.6066666666666667,0.9066666666666667,1.0,0.3333333333333333,0.2,0.8,0.5,"focused_execution, deep_work_capability",$110886
+Thoughtful Yeti,thoughtful-yeti@example.com,Brazil,0.6066666666666667,0.9066666666666667,1.0,0.3333333333333333,0.2,0.8,0.5,"focused_execution, deep_work_capability",$66464
+Brave Flamingo,brave-flamingo@example.com,Brazil,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$72572
+Kind Ostrich,kind-ostrich@example.com,United States,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$132939
+Curious Octopus,curious-octopus@example.com,Brazil,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$144336
+Delightful Bear,delightful-bear@example.com,Bangladesh,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$75807
+Courageous Quokka,courageous-quokka@example.com,Vietnam,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$45662
+Trustworthy Jellyfish,trustworthy-jellyfish@example.com,Porto Alegre,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$108942
+Delightful Monkey,delightful-monkey@example.com,US,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$71429
+Optimistic Iguana,optimistic-iguana@example.com,Brazil,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$104750
+Optimistic,optimistic-platypus@example.com,Pakistan,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$55275
+Fearless Xerus,fearless-xerus@example.com,Egypt,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$140809
+Hopeful Platypus,hopeful-platypus@example.com,Pakistan,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$83203
+Happy Ibex,happy-ibex@example.com,Montenegro,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$141926
+Reliable,reliable-zorse@example.com,Brazil,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$105772
+Smart Penguin,smart-penguin@example.com,Ecuador,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$144767
+Intelligent Wombat,intelligent-wombat@example.com,Troy,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$55905
+Hopeful Bear,hopeful-bear@example.com,London,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$110659
+Adorable Unicorn,adorable-unicorn@example.com,Jordan,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$77463
+Trustworthy,trustworthy-goat@example.com,Geneva,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$79603
+Happy Tapir,happy-tapir@example.com,Brazil,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$76774
+Zealous,zealous-dolphin@example.com,Rio de Janeiro,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$110784
+Trustworthy Penguin,trustworthy-penguin@example.com,Tirana,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$50764
+,playful-emu@example.com,Sydney,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$97997
+,vibrant-bear@example.com,Pinhais,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$126420
+Intelligent,intelligent-buffalo@example.com,Porto Alegre,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$51029
+Friendly Alligator,friendly-alligator@example.com,Lisbon,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$73164
+Optimistic Wombat,optimistic-wombat@example.com,Canada,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$67873
+Noble Wombat,noble-wombat@example.com,Blumenau,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$54031
+Unique Penguin,unique-penguin@example.com,Poland,0.6566666666666666,0.9066666666666666,1.0,0.3333333333333333,0.8,0.6,0.5,"focused_execution, emotional_stability",$131940
+Strong Zebra,strong-zebra@example.com,Rio de Janeiro,0.6533333333333333,0.9033333333333333,0.3333333333333333,1.0,1.0,0.6,0.5,"versatility, emotional_stability",$138963
+Playful,playful-octopus@example.com,São Paulo,0.55,0.9000000000000001,0.3333333333333333,0.3333333333333333,0.8,0.8,0.6,"emotional_stability, deep_work_capability",$112168
+,energetic-quail@example.com,Tallinn,0.65,0.9,0.0,1.0,1.0,0.8,0.7,"versatility, emotional_stability",$53755
+Optimistic Ostrich,optimistic-ostrich@example.com,Canada,0.65,0.9,0.6666666666666666,0.6666666666666666,0.6,0.6,0.7,"versatility, emotional_stability",$101673
+Daring,daring-walrus@example.com,Croatia,0.5966666666666667,0.8966666666666667,0.3333333333333333,0.6666666666666666,0.4,1.0,0.6,"versatility, deep_work_capability",$130644
+Joyful Hedgehog,joyful-hedgehog@example.com,Brazil,0.6433333333333333,0.8933333333333333,0.3333333333333333,1.0,0.8,0.6,0.6,"versatility, emotional_stability",$61223
+Curious Quokka,curious-quokka@example.com,Benalmádena,0.6433333333333333,0.8933333333333333,0.3333333333333333,1.0,0.8,0.6,0.6,"versatility, emotional_stability",$119417
+Trustworthy Hamster,trustworthy-hamster@example.com,Fortaleza,0.6433333333333333,0.8933333333333333,0.0,0.6666666666666666,1.0,1.0,0.7999999999999999,"versatility, emotional_stability",$98472
+Zealous Rabbit,zealous-rabbit@example.com,Providence,0.6433333333333333,0.8933333333333333,0.3333333333333333,1.0,0.8,0.6,0.6,"versatility, emotional_stability",$68404
+Gentle Rabbit,gentle-rabbit@example.com,Toronto,0.6433333333333333,0.8933333333333333,0.3333333333333333,1.0,0.8,0.6,0.6,"versatility, emotional_stability",$64950
+Eager Lemur,eager-lemur@example.com,Bangladesh,0.64,0.89,0.6666666666666666,0.6666666666666666,0.8,0.6,0.5,"versatility, emotional_stability",$87801
+Sincere Narwhal,sincere-narwhal@example.com,Australia,0.5366666666666666,0.8866666666666667,0.0,0.3333333333333333,1.0,1.0,0.6,"emotional_stability, deep_work_capability",$76988
+Incredible Ostrich,incredible-ostrich@example.com,United States,0.5333333333333333,0.8833333333333333,0.3333333333333333,0.0,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$83113
+Happy Iguana,happy-iguana@example.com,Artesia,0.6833333333333332,0.8833333333333332,1.0,0.6666666666666666,0.4,0.6,0.6,"focused_execution, versatility",$78012
+Noble Cat,noble-cat@example.com,Thuwal,0.53,0.8800000000000001,0.3333333333333333,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$130867
+Brave Emu,brave-emu@example.com,Erlangen,0.53,0.8800000000000001,0.3333333333333333,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$88539
+Intelligent Seal,intelligent-seal@example.com,Recife,0.63,0.88,0.6666666666666666,0.6666666666666666,0.6,0.6,0.6,"versatility, emotional_stability",$48219
+,spirited-yeti@example.com,Drexel Hill,0.63,0.88,0.0,1.0,1.0,0.6,0.7999999999999999,"versatility, emotional_stability",$138889
+Magical Quokka,magical-quokka@example.com,Malaysia,0.63,0.88,0.0,1.0,1.0,0.6,0.7999999999999999,"versatility, emotional_stability",$128581
+Lively Lion,lively-lion@example.com,Brazil,0.6266666666666667,0.8766666666666667,0.3333333333333333,0.6666666666666666,1.0,0.6,0.7,"versatility, emotional_stability",$67178
+Smart Chinchilla,smart-chinchilla@example.com,Brazil,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$49757
+Mighty Quokka,mighty-quokka@example.com,Pakistan,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$133360
+Playful Bear,playful-bear@example.com,San Miguel de Tucumán,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$118483
+Fearless Monkey,fearless-monkey@example.com,Spain,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$51463
+Brave Cat,brave-cat@example.com,United States,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$128146
+Cheerful Cat,cheerful-cat@example.com,Dhaka,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$133541
+Sincere Iguana,sincere-iguana@example.com,Indonesia,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$137174
+Adorable Yak,adorable-yak@example.com,JUAREZ,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$55297
+Lively Snake,lively-snake@example.com,Canada,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$93814
+Brave Platypus,brave-platypus@example.com,United States,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$142739
+Mischievous Quokka,mischievous-quokka@example.com,Covina,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$47454
+Sassy Lemur,sassy-lemur@example.com,Dhaka,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$120281
+Energetic Iguana,energetic-iguana@example.com,Albania,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$104567
+Sassy Yeti,sassy-yeti@example.com,Brazil,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$141770
+Happy Tapir,happy-tapir@example.com,Kuala Lumpur,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$82020
+Incredible Viper,incredible-viper@example.com,Brazil,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$135825
+Adorable Wombat,adorable-wombat@example.com,Istanbul,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$142865
+Agile Ostrich,agile-ostrich@example.com,Sydney,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$100237
+Fearless Dolphin,fearless-dolphin@example.com,Brazil,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$95124
+,daring-jaguar@example.com,Bogotá,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$137489
+Mischievous Giraffe,mischievous-giraffe@example.com,Mendoza,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$70548
+Spirited,spirited-jellyfish@example.com,Pakistan,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$132949
+Imaginative Dog,imaginative-dog@example.com,Canada,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$124665
+Optimistic Ibex,optimistic-ibex@example.com,Germany,0.6266666666666666,0.8766666666666666,1.0,0.3333333333333333,0.6,0.6,0.5,"focused_execution, emotional_stability",$141923
+Imaginative,imaginative-hamster@example.com,Federal District,0.6233333333333333,0.8733333333333333,0.0,0.6666666666666666,1.0,1.0,0.7,"versatility, emotional_stability",$117026
+Graceful Raccoon,graceful-raccoon@example.com,Austin,0.62,0.87,0.0,1.0,0.8,0.8,0.7,"versatility, emotional_stability",$115517
+Magical Xerus,magical-xerus@example.com,Colombia,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$131176
+Noble Walrus,noble-walrus@example.com,Timișoara,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$113653
+Talented Narwhal,talented-narwhal@example.com,Los Angeles Metropolitan Area,0.6166666666666667,0.8666666666666667,0.3333333333333333,0.6666666666666666,0.8,0.6,0.7999999999999999,"versatility, emotional_stability",$129321
+Imaginative,imaginative-bear@example.com,Tuscaloosa,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$47643
+Thoughtful,thoughtful-unicorn@example.com,Romania,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$69556
+Imaginative Koala,imaginative-koala@example.com,United States,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$103235
+Calm Narwhal,calm-narwhal@example.com,Yerevan,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$52887
+Zealous Dolphin,zealous-dolphin@example.com,Sorocaba,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$125037
+Calm Monkey,calm-monkey@example.com,Germany,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$139646
+Intelligent Snake,intelligent-snake@example.com,Boynton Beach,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$58511
+Smart Snake,smart-snake@example.com,Sudao,0.6166666666666667,0.8666666666666667,0.3333333333333333,0.6666666666666666,0.8,0.6,0.7999999999999999,"versatility, emotional_stability",$105869
+Optimistic Newt,optimistic-newt@example.com,Glendale,0.5166666666666667,0.8666666666666667,0.0,0.3333333333333333,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$79670
+Imaginative Elephant,imaginative-elephant@example.com,United States,0.6133333333333333,0.8633333333333333,0.0,0.6666666666666666,0.8,1.0,0.7999999999999999,"versatility, emotional_stability",$58857
+Unique Monkey,unique-monkey@example.com,Barrie,0.6633333333333332,0.8633333333333332,1.0,0.6666666666666666,0.4,0.6,0.5,"focused_execution, versatility",$59474
+Friendly Platypus,friendly-platypus@example.com,Germany,0.6633333333333332,0.8633333333333332,1.0,0.6666666666666666,0.4,0.6,0.5,"focused_execution, versatility",$120316
+Energetic Fox,energetic-fox@example.com,Alexandria,0.6633333333333332,0.8633333333333332,1.0,0.6666666666666666,0.4,0.6,0.5,"focused_execution, versatility",$80908
+Witty Rabbit,witty-rabbit@example.com,Brazil,0.6633333333333332,0.8633333333333332,1.0,0.6666666666666666,0.4,0.6,0.5,"focused_execution, versatility",$108901
+Energetic Ibex,energetic-ibex@example.com,Reid,0.6633333333333332,0.8633333333333332,1.0,0.6666666666666666,0.4,0.6,0.5,"focused_execution, versatility",$115944
+Enthusiastic Manatee,enthusiastic-manatee@example.com,Butantã,0.61,0.86,0.6666666666666666,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$85104
+Incredible Cat,incredible-cat@example.com,Ecuador,0.61,0.86,0.6666666666666666,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$96359
+Playful Quail,playful-quail@example.com,United States,0.6066666666666667,0.8566666666666667,0.3333333333333333,0.6666666666666666,0.6,0.8,0.7,"versatility, emotional_stability",$106044
+Graceful Ibex,graceful-ibex@example.com,Konstanz,0.6066666666666667,0.8566666666666667,0.3333333333333333,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$83842
+Quick Narwhal,quick-narwhal@example.com,Sao Paulo,0.6066666666666667,0.8566666666666667,0.3333333333333333,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$114045
+Witty Tiger,witty-tiger@example.com,Canada,0.6066666666666667,0.8566666666666667,0.3333333333333333,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$121941
+Happy Narwhal,happy-narwhal@example.com,Boulogne Sur Mer,0.6033333333333334,0.8533333333333334,0.0,0.6666666666666666,1.0,0.8,0.7999999999999999,"versatility, emotional_stability",$112736
+Delightful,delightful-elephant@example.com,United States,0.6033333333333334,0.8533333333333334,0.0,0.6666666666666666,1.0,0.8,0.7999999999999999,"versatility, emotional_stability",$122440
+Adorable Tiger,adorable-tiger@example.com,San Fransisco Bay Area,0.6033333333333334,0.8533333333333334,0.0,0.6666666666666666,1.0,0.8,0.7999999999999999,"versatility, emotional_stability",$51445
+,adorable-ostrich@example.com,,0.6033333333333333,0.8533333333333333,0.0,0.6666666666666666,1.0,0.6,1.0,"versatility, emotional_stability",$84720
+Energetic Goat,energetic-goat@example.com,Colombia,0.5,0.8500000000000001,0.3333333333333333,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$94338
+Energetic,energetic-platypus@example.com,Londrina,0.5,0.8500000000000001,0.3333333333333333,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$103291
+Clever Dolphin,clever-dolphin@example.com,Montreal,0.5,0.8500000000000001,0.3333333333333333,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$139920
+Sincere Manatee,sincere-manatee@example.com,United States,0.5,0.8500000000000001,0.3333333333333333,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$115380
+Spirited,spirited-ibex@example.com,Colombia,0.5,0.8500000000000001,0.3333333333333333,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$127949
+Spirited Jaguar,spirited-jaguar@example.com,Bucharest,0.5,0.8500000000000001,0.3333333333333333,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$88604
+Mischievous Narwhal,mischievous-narwhal@example.com,Villa Pueyrredon,0.5,0.8500000000000001,0.3333333333333333,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$142918
+,strong-elephant@example.com,United Kingdom,0.5966666666666667,0.8466666666666667,0.3333333333333333,0.6666666666666666,0.8,0.6,0.7,"versatility, emotional_stability",$49648
+Imaginative Hedgehog,imaginative-hedgehog@example.com,United States,0.4966666666666667,0.8466666666666667,0.0,0.3333333333333333,1.0,0.8,0.6,"emotional_stability, deep_work_capability",$110660
+Intelligent Raccoon,intelligent-raccoon@example.com,Brazil,0.59,0.84,0.0,1.0,1.0,0.6,0.6,"versatility, emotional_stability",$107832
+Brave Kangaroo,brave-kangaroo@example.com,United States,0.59,0.84,0.0,1.0,1.0,0.6,0.6,"versatility, emotional_stability",$84014
+Magical Xerus,magical-xerus@example.com,Canada,0.5366666666666667,0.8366666666666667,0.3333333333333333,0.6666666666666666,0.4,0.8,0.5,"versatility, deep_work_capability",$48292
+Hopeful,hopeful-newt@example.com,Uberlândia,0.5866666666666667,0.8366666666666667,0.3333333333333333,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$107010
+Zealous,zealous-jellyfish@example.com,Brazil,0.4866666666666667,0.8366666666666667,0.0,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$123294
+Loyal Manatee,loyal-manatee@example.com,Bangladesh,0.4866666666666667,0.8366666666666667,0.0,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$53421
+Trustworthy Cat,trustworthy-cat@example.com,Medellín,0.4866666666666667,0.8366666666666667,0.0,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$90716
+Unique,unique-octopus@example.com,,0.5866666666666667,0.8366666666666667,0.3333333333333333,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$64174
+Thoughtful Ibex,thoughtful-ibex@example.com,Guatemala,0.4866666666666667,0.8366666666666667,0.0,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$92034
+Friendly Walrus,friendly-walrus@example.com,Bulgaria,0.5366666666666667,0.8366666666666667,0.3333333333333333,0.6666666666666666,0.4,0.8,0.5,"versatility, deep_work_capability",$95468
+Incredible,incredible-giraffe@example.com,Brazil,0.4866666666666667,0.8366666666666667,0.0,0.3333333333333333,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$83654
+Calm Newt,calm-newt@example.com,Rosharon,0.58,0.83,0.0,1.0,0.8,0.6,0.7,"versatility, emotional_stability",$126388
+Intelligent Xenops,intelligent-xenops@example.com,Bogotá,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$97712
+Unique Cat,unique-cat@example.com,Vancouver,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$124859
+Curious Giraffe,curious-giraffe@example.com,Antiguo Cuscatlán,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$64348
+Calm Bear,calm-bear@example.com,Brazil,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$96742
+Smart Platypus,smart-platypus@example.com,Florianopolis,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$85033
+Sincere Kangaroo,sincere-kangaroo@example.com,Monterrey,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$136722
+Sassy Urchin,sassy-urchin@example.com,Brazil,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$139067
+Vibrant Hedgehog,vibrant-hedgehog@example.com,Uruguay,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$84622
+Playful Giraffe,playful-giraffe@example.com,Porto Alegre,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$68208
+Zealous Ibex,zealous-ibex@example.com,United States,0.4766666666666667,0.8266666666666667,0.0,0.3333333333333333,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$140512
+Witty,witty-chinchilla@example.com,Miami,0.5666666666666667,0.8166666666666667,1.0,0.3333333333333333,1.0,0.0,0.5,"focused_execution, emotional_stability",$130350
+,mighty-dog@example.com,Nutley,0.5666666666666667,0.8166666666666667,0.3333333333333333,0.6666666666666666,0.6,0.6,0.7,"versatility, emotional_stability",$55525
+Delightful Octopus,delightful-octopus@example.com,Corinto,0.5666666666666667,0.8166666666666667,1.0,0.3333333333333333,1.0,0.0,0.5,"focused_execution, emotional_stability",$49879
+Imaginative Viper,imaginative-viper@example.com,Brazil,0.5666666666666667,0.8166666666666667,1.0,0.3333333333333333,1.0,0.0,0.5,"focused_execution, emotional_stability",$73592
+Spirited,spirited-hamster@example.com,United States,0.5633333333333334,0.8133333333333334,0.0,0.6666666666666666,0.6,1.0,0.7,"versatility, emotional_stability",$126644
+Strong Antelope,strong-antelope@example.com,United States,0.5633333333333334,0.8133333333333334,0.0,0.6666666666666666,1.0,0.6,0.7999999999999999,"versatility, emotional_stability",$87693
+Incredible Dog,incredible-dog@example.com,Italy,0.5133333333333333,0.8133333333333332,0.0,0.6666666666666666,0.4,1.0,0.6,"versatility, deep_work_capability",$132922
+Radiant,radiant-goat@example.com,Argentina,0.56,0.81,0.0,1.0,0.8,0.6,0.6,"versatility, emotional_stability",$92226
+Daring,daring-ostrich@example.com,Centro – Arraial D’ Ajuda,0.56,0.81,0.0,1.0,0.8,0.6,0.6,"versatility, emotional_stability",$50377
+Smart Raccoon,smart-raccoon@example.com,United States,0.51,0.81,1.0,0.0,0.0,0.8,0.5,"focused_execution, deep_work_capability",$141287
+Cheerful Chinchilla,cheerful-chinchilla@example.com,Parets del Valles,0.5599999999999999,0.8099999999999999,0.6666666666666666,0.6666666666666666,0.8,0.2,0.5,"versatility, emotional_stability",$118859
+Reliable Tiger,reliable-tiger@example.com,España,0.45666666666666667,0.8066666666666666,0.0,0.3333333333333333,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$101578
+Vibrant,vibrant-jellyfish@example.com,Guayaquil,0.45666666666666667,0.8066666666666666,0.0,0.3333333333333333,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$136939
+Brave Unicorn,brave-unicorn@example.com,Cumming,0.45666666666666667,0.8066666666666666,0.0,0.3333333333333333,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$93827
+Friendly Koala,friendly-koala@example.com,Germany,0.5566666666666666,0.8066666666666666,0.3333333333333333,0.6666666666666666,0.8,0.6,0.5,"versatility, emotional_stability",$49349
+Reliable Cat,reliable-cat@example.com,Canada,0.5566666666666666,0.8066666666666666,0.3333333333333333,0.6666666666666666,0.8,0.6,0.5,"versatility, emotional_stability",$124151
+Happy,happy-zorse@example.com,United States,0.45666666666666667,0.8066666666666666,0.0,0.3333333333333333,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$65058
+Spirited Penguin,spirited-penguin@example.com,Brazil,0.5533333333333333,0.8033333333333333,0.0,0.6666666666666666,0.8,0.8,0.7,"versatility, emotional_stability",$130167
+Imaginative Dog,imaginative-dog@example.com,Emeryville,0.44999999999999996,0.8,0.0,0.0,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$124563
+Loyal Hamster,loyal-hamster@example.com,Puteaux,0.44999999999999996,0.8,0.0,0.0,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$109467
+Agile,agile-lion@example.com,United States,0.44999999999999996,0.8,0.0,0.0,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$58261
+Intelligent Octopus,intelligent-octopus@example.com,Brazil,0.44999999999999996,0.8,0.0,0.0,1.0,1.0,0.5,"emotional_stability, deep_work_capability",$80738
+Quick,quick-xenops@example.com,São Paulo,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$97329
+,cheerful-kangaroo@example.com,Brazil,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$135118
+Intelligent,intelligent-octopus@example.com,Córdoba,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$101840
+Magical Wombat,magical-wombat@example.com,United States,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$123453
+Eager Quail,eager-quail@example.com,South Weber,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$94680
+Lively Goat,lively-goat@example.com,Toronto,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$53395
+Hilarious Lion,hilarious-lion@example.com,Quilmes,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$106535
+Unique Platypus,unique-platypus@example.com,Brazil,0.5466666666666666,0.7966666666666666,0.3333333333333333,0.6666666666666666,0.6,0.6,0.6,"versatility, emotional_stability",$143487
+Cheerful Zebra,cheerful-zebra@example.com,United States,0.44666666666666666,0.7966666666666666,0.0,0.3333333333333333,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$67435
+Kind Goat,kind-goat@example.com,Spain,0.6433333333333334,0.7933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.8,0.7999999999999999,emotional_stability,$121715
+Noble Newt,noble-newt@example.com,Canada,0.5933333333333334,0.7933333333333334,0.6666666666666666,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$70151
+Spirited Zorse,spirited-zorse@example.com,United States,0.5433333333333333,0.7933333333333333,0.0,0.6666666666666666,1.0,0.6,0.7,"versatility, emotional_stability",$73501
+Talented Yeti,talented-yeti@example.com,Charlotte,0.5433333333333333,0.7933333333333333,0.0,0.6666666666666666,1.0,0.6,0.7,"versatility, emotional_stability",$100914
+Smart Iguana,smart-iguana@example.com,Padova,0.4933333333333333,0.7933333333333332,0.0,0.6666666666666666,0.4,1.0,0.5,"versatility, deep_work_capability",$113435
+Joyful Dolphin,joyful-dolphin@example.com,Portugal,0.4933333333333333,0.7933333333333332,0.0,0.6666666666666666,0.4,1.0,0.5,"versatility, deep_work_capability",$48476
+,gentle-zorse@example.com,Oceanside,0.54,0.79,0.0,1.0,0.8,0.6,0.5,"versatility, emotional_stability",$143295
+Reliable,reliable-alligator@example.com,Argentina,0.5366666666666666,0.7866666666666666,1.0,0.3333333333333333,0.8,0.0,0.5,"focused_execution, emotional_stability",$126248
+Mighty,mighty-unicorn@example.com,São Paulo,0.5366666666666666,0.7866666666666666,1.0,0.3333333333333333,0.8,0.0,0.5,"focused_execution, emotional_stability",$84065
+Radiant Giraffe,radiant-giraffe@example.com,United States,0.4366666666666667,0.7866666666666666,0.0,0.3333333333333333,0.6,0.8,0.6,"emotional_stability, deep_work_capability",$133258
+Gentle Jellyfish,gentle-jellyfish@example.com,Argentina,0.53,0.78,0.6666666666666666,0.6666666666666666,0.6,0.2,0.5,"versatility, emotional_stability",$65966
+Gentle Platypus,gentle-platypus@example.com,Oak Park,0.5266666666666666,0.7766666666666666,0.3333333333333333,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$77703
+,cheerful-lion@example.com,São Paulo,0.5233333333333333,0.7733333333333333,0.0,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$52127
+Talented Rabbit,talented-rabbit@example.com,Brazil,0.5233333333333333,0.7733333333333333,0.0,0.6666666666666666,0.6,0.8,0.7,"versatility, emotional_stability",$55300
+Mischievous Koala,mischievous-koala@example.com,San Pablo City,0.5233333333333333,0.7733333333333333,0.0,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$99633
+Clever Quail,clever-quail@example.com,Spain,0.5233333333333333,0.7733333333333333,0.0,0.6666666666666666,1.0,0.6,0.6,"versatility, emotional_stability",$64059
+,energetic-tapir@example.com,San Diego,0.42000000000000004,0.77,0.0,0.0,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$115045
+Sincere Platypus,sincere-platypus@example.com,United States,0.42000000000000004,0.77,0.0,0.0,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$72569
+Talented Yeti,talented-yeti@example.com,United States,0.42000000000000004,0.77,0.0,0.0,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$70455
+Brave Lemur,brave-lemur@example.com,United States,0.42000000000000004,0.77,0.0,0.0,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$88405
+Happy Yak,happy-yak@example.com,MN,0.52,0.77,0.6666666666666666,0.6666666666666666,0.8,0.0,0.5,"versatility, emotional_stability",$74976
+Noble,noble-cat@example.com,Amuwo Odofin,0.42000000000000004,0.77,0.0,0.0,0.8,1.0,0.5,"emotional_stability, deep_work_capability",$70150
+Fearless Koala,fearless-koala@example.com,Orlando,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$56470
+Daring Quail,daring-quail@example.com,Durham,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$133025
+Gentle,gentle-viper@example.com,Astoria,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$56154
+Happy Ostrich,happy-ostrich@example.com,Uttara,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$126711
+Vibrant Snake,vibrant-snake@example.com,New Brunswick,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$83728
+Trustworthy,trustworthy-chinchilla@example.com,United States,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$140502
+Happy Quokka,happy-quokka@example.com,United States,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$53248
+Magical Cat,magical-cat@example.com,Bangladesh,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$91877
+Lively Emu,lively-emu@example.com,United States,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$62639
+Noble Lemur,noble-lemur@example.com,United States,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$98423
+Friendly Walrus,friendly-walrus@example.com,Ecuador,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$94286
+Daring Viper,daring-viper@example.com,Costa Rica,0.41666666666666674,0.7666666666666668,0.0,0.3333333333333333,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$88901
+Hilarious Lion,hilarious-lion@example.com,Lagos,0.41000000000000003,0.76,0.0,0.0,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$63199
+Quick Ostrich,quick-ostrich@example.com,NC,0.41000000000000003,0.76,0.0,0.0,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$118552
+Clever Dog,clever-dog@example.com,San Juan de Miraflores,0.51,0.76,0.0,1.0,0.6,0.6,0.5,"versatility, emotional_stability",$111980
+Reliable Ostrich,reliable-ostrich@example.com,Philippines,0.41000000000000003,0.76,0.0,0.0,1.0,0.8,0.5,"emotional_stability, deep_work_capability",$142671
+Incredible Bear,incredible-bear@example.com,Argentina,0.51,0.76,0.0,1.0,1.0,0.2,0.6,"versatility, emotional_stability",$90545
+Calm Fox,calm-fox@example.com,Romania,0.5066666666666666,0.7566666666666666,1.0,0.3333333333333333,0.6,0.0,0.5,"focused_execution, emotional_stability",$141633
+Curious Rabbit,curious-rabbit@example.com,Jersey City,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$90426
+,optimistic-koala@example.com,Virginia,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$97096
+Fearless Quail,fearless-quail@example.com,Bengaluru,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$53650
+Quick Kangaroo,quick-kangaroo@example.com,Goiana,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$90800
+Loyal Kangaroo,loyal-kangaroo@example.com,United States,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$136192
+Mischievous,mischievous-penguin@example.com,Chicago,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$120145
+Graceful,graceful-zorse@example.com,Mendoza,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$140495
+Curious Lemur,curious-lemur@example.com,Cincinnati,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$139916
+Brave Koala,brave-koala@example.com,Georgetown,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$67345
+Talented Monkey,talented-monkey@example.com,Melbourne,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$111054
+Friendly Antelope,friendly-antelope@example.com,United States,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$69754
+Noble Platypus,noble-platypus@example.com,United States,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$67275
+Talented Antelope,talented-antelope@example.com,Malvern,0.5533333333333333,0.7533333333333334,0.6666666666666666,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$116151
+Mischievous Dolphin,mischievous-dolphin@example.com,Lahore,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$140430
+Sassy Chinchilla,sassy-chinchilla@example.com,Eusébio,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$84332
+Magical Platypus,magical-platypus@example.com,Sao Paulo,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$54334
+Spirited Xenops,spirited-xenops@example.com,Augsburg,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$113497
+Sassy Xerus,sassy-xerus@example.com,Istanbul,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$60478
+Loyal Yak,loyal-yak@example.com,Spain,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$99192
+Enthusiastic Tiger,enthusiastic-tiger@example.com,Maracay,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$100445
+Hopeful Quokka,hopeful-quokka@example.com,Canada,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$124269
+Enthusiastic Wombat,enthusiastic-wombat@example.com,Mozambique,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$130361
+Playful Manatee,playful-manatee@example.com,Ciudad de México,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$102520
+Smart Kangaroo,smart-kangaroo@example.com,Peru,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$83007
+Spirited Ibex,spirited-ibex@example.com,Canada,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$63648
+Cheerful Ostrich,cheerful-ostrich@example.com,São Paulo,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$138731
+Optimistic Xenops,optimistic-xenops@example.com,Bangladesh,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$47037
+Curious Walrus,curious-walrus@example.com,Ghana,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$71524
+Clever Urchin,clever-urchin@example.com,Egypt,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$61302
+Daring Zorse,daring-zorse@example.com,Morón,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$144966
+,gentle-xenops@example.com,Pasadena,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$88258
+Incredible Buffalo,incredible-buffalo@example.com,United States,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$65474
+Loyal Xerus,loyal-xerus@example.com,Chandler,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$103550
+Kind Ibex,kind-ibex@example.com,Araras,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$91992
+Sincere Monkey,sincere-monkey@example.com,Germany,0.6033333333333333,0.7533333333333333,0.6666666666666666,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$71489
+Joyful,joyful-snake@example.com,Recife,0.5033333333333333,0.7533333333333333,0.0,0.6666666666666666,1.0,0.6,0.5,"versatility, emotional_stability",$57264
+Strong Newt,strong-newt@example.com,United States,0.5,0.75,1.0,0.0,1.0,0.0,0.5,"focused_execution, emotional_stability",$104539
+Intelligent Octopus,intelligent-octopus@example.com,Divinopolis,0.4933333333333333,0.7433333333333333,0.0,0.6666666666666666,0.8,0.6,0.6,"versatility, emotional_stability",$63904
+Daring Penguin,daring-penguin@example.com,United States,0.4933333333333333,0.7433333333333333,0.0,0.6666666666666666,0.8,0.6,0.6,"versatility, emotional_stability",$74532
+Kind Lemur,kind-lemur@example.com,Rio de Janeiro,0.4933333333333333,0.7433333333333333,0.0,0.6666666666666666,0.8,0.6,0.6,"versatility, emotional_stability",$114579
+Lively Xenops,lively-xenops@example.com,United States,0.39,0.74,0.0,0.0,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$108609
+Sincere Seal,sincere-seal@example.com,Brazil,0.49,0.74,0.6666666666666666,0.6666666666666666,0.6,0.0,0.5,"versatility, emotional_stability",$104426
+Delightful Elephant,delightful-elephant@example.com,United States,0.39,0.74,0.0,0.0,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$134718
+Mischievous Elephant,mischievous-elephant@example.com,Turkey,0.39,0.74,0.0,0.0,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$87188
+Joyful Tapir,joyful-tapir@example.com,Philadelphia,0.39,0.74,0.0,0.0,0.6,1.0,0.5,"emotional_stability, deep_work_capability",$56316
+Lively Koala,lively-koala@example.com,Pune,0.4833333333333333,0.7333333333333333,0.0,0.6666666666666666,0.6,0.6,0.7,"versatility, emotional_stability",$129136
+Enthusiastic,enthusiastic-dog@example.com,Santa Catarina,0.4833333333333333,0.7333333333333333,0.0,0.6666666666666666,0.6,0.6,0.7,"versatility, emotional_stability",$54645
+Mighty Koala,mighty-koala@example.com,Colombia,0.38,0.73,0.0,0.0,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$81594
+Reliable Zebra,reliable-zebra@example.com,United States,0.38,0.73,0.0,0.0,0.8,0.8,0.5,"emotional_stability, deep_work_capability",$135377
+Courageous,courageous-wombat@example.com,Winchester,0.5766666666666667,0.7266666666666667,0.0,0.3333333333333333,1.0,0.8,0.9999999999999999,emotional_stability,$111599
+Hilarious Narwhal,hilarious-narwhal@example.com,UK,0.5233333333333333,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.2,0.8,0.5,deep_work_capability,$45939
+Sassy,sassy-elephant@example.com,Nassarawa,0.47333333333333333,0.7233333333333334,0.0,0.6666666666666666,0.8,0.2,0.8999999999999999,"versatility, emotional_stability",$106245
+Lively Manatee,lively-manatee@example.com,Bangladesh,0.5733333333333334,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$88447
+Strong Raccoon,strong-raccoon@example.com,London,0.5733333333333334,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$138327
+Strong Antelope,strong-antelope@example.com,Brazil,0.5733333333333334,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$86044
+,clever-cat@example.com,São José do Rio Preto,0.5733333333333334,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$74211
+Quick Bear,quick-bear@example.com,AZ,0.5233333333333333,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.2,0.8,0.5,deep_work_capability,$123967
+Vibrant Koala,vibrant-koala@example.com,Brazil,0.5733333333333334,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$137973
+Noble Antelope,noble-antelope@example.com,Bangladesh,0.5733333333333334,0.7233333333333334,0.6666666666666666,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$63556
+Hopeful Fox,hopeful-fox@example.com,Brazil,0.4733333333333333,0.7233333333333333,0.0,0.6666666666666666,0.8,0.6,0.5,"versatility, emotional_stability",$129914
+Courageous Walrus,courageous-walrus@example.com,,0.4733333333333333,0.7233333333333333,0.0,0.6666666666666666,0.8,0.6,0.5,"versatility, emotional_stability",$121542
+Radiant Buffalo,radiant-buffalo@example.com,Brazil,0.4666666666666667,0.7166666666666667,0.3333333333333333,0.6666666666666666,0.6,0.2,0.6,"versatility, emotional_stability",$104907
+Incredible Hamster,incredible-hamster@example.com,United States,0.4666666666666667,0.7166666666666667,0.3333333333333333,0.6666666666666666,1.0,0.0,0.5,"versatility, emotional_stability",$122371
+Clever Koala,clever-koala@example.com,Ciudad de México,0.4633333333333333,0.7133333333333334,0.0,0.6666666666666666,0.6,0.6,0.6,"versatility, emotional_stability",$138837
+Mighty Quokka,mighty-quokka@example.com,United States,0.4633333333333333,0.7133333333333334,0.0,0.6666666666666666,0.6,0.6,0.6,"versatility, emotional_stability",$111636
+Curious Hedgehog,curious-hedgehog@example.com,Germany,0.4633333333333333,0.7133333333333334,0.0,0.6666666666666666,0.6,0.6,0.6,"versatility, emotional_stability",$95036
+Noble Zorse,noble-zorse@example.com,Mexico,0.4633333333333333,0.7133333333333334,0.0,0.6666666666666666,0.6,0.6,0.6,"versatility, emotional_stability",$123530
+Witty Hedgehog,witty-hedgehog@example.com,Jakarta,0.4633333333333333,0.7133333333333334,0.0,0.6666666666666666,0.6,0.6,0.6,"versatility, emotional_stability",$71376
+Adorable Unicorn,adorable-unicorn@example.com,Mexico,0.51,0.71,0.3333333333333333,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$84399
+Daring Manatee,daring-manatee@example.com,Victoria,0.51,0.71,0.3333333333333333,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$108398
+Clever Penguin,clever-penguin@example.com,United States,0.5566666666666666,0.7066666666666667,0.0,0.3333333333333333,1.0,1.0,0.7,emotional_stability,$54927
+Daring Octopus,daring-octopus@example.com,Egypt,0.6,0.7,0.6666666666666666,0.6666666666666666,0.4,0.6,0.6,versatility,$88611
+Unique Fox,unique-fox@example.com,,0.44999999999999996,0.7,0.0,1.0,1.0,0.0,0.5,"versatility, emotional_stability",$144021
+Enthusiastic Xerus,enthusiastic-xerus@example.com,San Nicolás de los Arroyos,0.44999999999999996,0.7,0.0,1.0,1.0,0.0,0.5,"versatility, emotional_stability",$119011
+Reliable Zorse,reliable-zorse@example.com,United States,0.35,0.7,0.0,0.0,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$58143
+Quick Monkey,quick-monkey@example.com,United States,0.35,0.7,0.0,0.0,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$93164
+Zealous Chinchilla,zealous-chinchilla@example.com,Poland,0.35,0.7,0.0,0.0,0.6,0.8,0.5,"emotional_stability, deep_work_capability",$112841
+Zealous Flamingo,zealous-flamingo@example.com,United States,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$123524
+Hilarious Hamster,hilarious-hamster@example.com,Germany,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$62080
+Sincere Viper,sincere-viper@example.com,Santo André,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$51119
+Mischievous Giraffe,mischievous-giraffe@example.com,Santa Mônica,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$56559
+Imaginative Octopus,imaginative-octopus@example.com,Brazil,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$49320
+Vibrant Manatee,vibrant-manatee@example.com,San Francisco,0.5466666666666666,0.6966666666666667,0.0,0.3333333333333333,0.8,1.0,0.7999999999999999,emotional_stability,$93012
+Calm,calm-walrus@example.com,Southbank,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$122774
+Vibrant Monkey,vibrant-monkey@example.com,Kirkland,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$128279
+Delightful,delightful-raccoon@example.com,Alcindo Dell’agnese,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$54478
+Trustworthy,trustworthy-bear@example.com,Brazil,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$99163
+Happy Yeti,happy-yeti@example.com,Romania,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$62621
+,witty-viper@example.com,Egypt,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$64172
+Joyful Dolphin,joyful-dolphin@example.com,CD Juárez,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$123114
+Optimistic,optimistic-dog@example.com,Canada,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$68778
+Mighty,mighty-wombat@example.com,United States,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$138252
+Talented Bear,talented-bear@example.com,Araxá,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$92895
+Hopeful Walrus,hopeful-walrus@example.com,Canada,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$108059
+Curious Unicorn,curious-unicorn@example.com,Hamilton,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$108168
+Graceful Vulture,graceful-vulture@example.com,Granada,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$46959
+Enthusiastic Quokka,enthusiastic-quokka@example.com,Fremont,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$91748
+Magical Yak,magical-yak@example.com,Mexico,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$81366
+Happy Elephant,happy-elephant@example.com,Lagos,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$108168
+Noble Walrus,noble-walrus@example.com,United States,0.5966666666666667,0.6966666666666667,1.0,0.3333333333333333,0.4,0.6,0.5,focused_execution,$123053
+Hilarious Goat,hilarious-goat@example.com,Pontevedra,0.5466666666666666,0.6966666666666667,0.0,0.3333333333333333,0.8,1.0,0.7999999999999999,emotional_stability,$107686
+Friendly Zebra,friendly-zebra@example.com,United States,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$68056
+Brave Jaguar,brave-jaguar@example.com,Pakistan,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$63363
+Reliable Dolphin,reliable-dolphin@example.com,United States,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$107376
+Cheerful,cheerful-fox@example.com,Brazil,0.44333333333333336,0.6933333333333334,0.0,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$49306
+Cheerful Hedgehog,cheerful-hedgehog@example.com,United States,0.44333333333333336,0.6933333333333334,0.0,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$116806
+Noble Buffalo,noble-buffalo@example.com,Delta,0.44333333333333336,0.6933333333333334,0.0,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$88150
+Loyal Xerus,loyal-xerus@example.com,United States,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$76048
+Joyful Urchin,joyful-urchin@example.com,Lagos,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$101800
+Spirited Buffalo,spirited-buffalo@example.com,Brazil,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$141334
+Unique Kangaroo,unique-kangaroo@example.com,Brazil,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$129041
+Gentle Penguin,gentle-penguin@example.com,Brazil,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$88715
+Agile Tapir,agile-tapir@example.com,Maracay,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$81978
+Loyal Walrus,loyal-walrus@example.com,FL,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$66553
+Quick Platypus,quick-platypus@example.com,Seattle,0.44333333333333336,0.6933333333333334,0.0,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$105163
+,radiant-raccoon@example.com,Tehran,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$113745
+Daring Wombat,daring-wombat@example.com,Cachoeiro de Itapemirim,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$97088
+Sincere Ostrich,sincere-ostrich@example.com,Rosario,0.5433333333333333,0.6933333333333334,0.6666666666666666,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$50884
+Gentle Octopus,gentle-octopus@example.com,Brazil,0.44333333333333336,0.6933333333333334,0.0,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$112779
+Noble Newt,noble-newt@example.com,United States,0.44333333333333336,0.6933333333333334,0.0,0.6666666666666666,0.6,0.6,0.5,"versatility, emotional_stability",$59607
+Gentle Yak,gentle-yak@example.com,CABA,0.44,0.6900000000000001,0.0,1.0,0.8,0.0,0.6,"versatility, emotional_stability",$99015
+Cheerful,cheerful-raccoon@example.com,Tempe,0.4866666666666667,0.6866666666666668,0.6666666666666666,0.0,0.4,0.8,0.5,deep_work_capability,$140814
+Thoughtful Tiger,thoughtful-tiger@example.com,United States,0.5366666666666667,0.6866666666666668,0.0,0.3333333333333333,1.0,0.8,0.7999999999999999,emotional_stability,$114826
+Courageous Ostrich,courageous-ostrich@example.com,India`,0.43666666666666665,0.6866666666666666,0.3333333333333333,0.6666666666666666,0.8,0.0,0.5,"versatility, emotional_stability",$87606
+Vibrant Flamingo,vibrant-flamingo@example.com,Colombia,0.58,0.6799999999999999,0.6666666666666666,0.6666666666666666,0.4,0.6,0.5,versatility,$76775
+Enthusiastic Lemur,enthusiastic-lemur@example.com,Mazatlán,0.58,0.6799999999999999,0.6666666666666666,0.6666666666666666,0.4,0.6,0.5,versatility,$51343
+Intelligent Quokka,intelligent-quokka@example.com,Poland,0.58,0.6799999999999999,0.6666666666666666,0.6666666666666666,0.4,0.6,0.5,versatility,$92940
+Spirited Lemur,spirited-lemur@example.com,United States,0.58,0.6799999999999999,0.6666666666666666,0.6666666666666666,0.4,0.6,0.5,versatility,$127673
+Calm,calm-vulture@example.com,Brazil,0.58,0.6799999999999999,0.6666666666666666,0.6666666666666666,0.4,0.6,0.5,versatility,$88050
+Smart,smart-chinchilla@example.com,Lagos,0.42333333333333334,0.6733333333333333,0.0,0.6666666666666666,1.0,0.0,0.7,"versatility, emotional_stability",$105274
+Cheerful Lion,cheerful-lion@example.com,Turkey,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$104473
+,joyful-tapir@example.com,Brazil,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$115099
+Optimistic Lemur,optimistic-lemur@example.com,Germany,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$116168
+Trustworthy Vulture,trustworthy-vulture@example.com,Argentina,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$132243
+Unique Lion,unique-lion@example.com,Valencia,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$114108
+Talented Ostrich,talented-ostrich@example.com,Pakistan,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$56160
+Happy Wombat,happy-wombat@example.com,Rio de Janeiro,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$88083
+Happy Jaguar,happy-jaguar@example.com,Curitiba,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$139989
+Energetic Kangaroo,energetic-kangaroo@example.com,Peru,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$79313
+Brave Kangaroo,brave-kangaroo@example.com,Hydrabad,0.52,0.67,0.3333333333333333,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$53547
+Lively Manatee,lively-manatee@example.com,Joinville,0.47,0.6699999999999999,0.3333333333333333,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$92732
+Mighty Snake,mighty-snake@example.com,Salta,0.47,0.6699999999999999,0.3333333333333333,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$98391
+Strong Goat,strong-goat@example.com,Chihuahua,0.47,0.6699999999999999,0.3333333333333333,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$91938
+Hopeful Platypus,hopeful-platypus@example.com,Contagem,0.47,0.6699999999999999,0.3333333333333333,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$90881
+Intelligent,intelligent-monkey@example.com,United Arab Emirates,0.47,0.6699999999999999,0.3333333333333333,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$120605
+Intelligent Alligator,intelligent-alligator@example.com,United States,0.47,0.6699999999999999,0.3333333333333333,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$120961
+Incredible Yak,incredible-yak@example.com,United States,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$122364
+Intelligent Bear,intelligent-bear@example.com,Hartford,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$107675
+,hilarious-quokka@example.com,Houston,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$60223
+Smart Hamster,smart-hamster@example.com,Belo Horizonte,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$88984
+Clever Hedgehog,clever-hedgehog@example.com,Lahore,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$101114
+Magical,magical-yeti@example.com,Brazil,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$109126
+Sincere Yeti,sincere-yeti@example.com,Brasil,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$91960
+Eager Rabbit,eager-rabbit@example.com,Brazil,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$71681
+Clever Xerus,clever-xerus@example.com,Argentina,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$48338
+Sassy Unicorn,sassy-unicorn@example.com,Bom Jardim,0.5666666666666667,0.6666666666666666,1.0,0.3333333333333333,0.2,0.6,0.5,focused_execution,$52679
+,trustworthy-cat@example.com,United States,0.4033333333333333,0.6533333333333333,0.0,0.6666666666666666,1.0,0.0,0.6,"versatility, emotional_stability",$123690
+Zealous Chinchilla,zealous-chinchilla@example.com,Phoenix,0.4966666666666667,0.6466666666666667,0.0,0.3333333333333333,0.6,1.0,0.7,emotional_stability,$48318
+Sincere Narwhal,sincere-narwhal@example.com,Mexico,0.4966666666666667,0.6466666666666667,0.0,0.3333333333333333,1.0,0.6,0.7999999999999999,emotional_stability,$86076
+Mighty Snake,mighty-snake@example.com,Cincinnati,0.4966666666666667,0.6466666666666667,0.0,0.3333333333333333,0.6,1.0,0.7,emotional_stability,$69922
+Reliable Goat,reliable-goat@example.com,United States,0.3933333333333333,0.6433333333333333,0.0,0.6666666666666666,0.8,0.0,0.7,"versatility, emotional_stability",$56682
+Cheerful Snake,cheerful-snake@example.com,Canada,0.44000000000000006,0.6400000000000001,0.3333333333333333,0.3333333333333333,0.2,0.8,0.5,deep_work_capability,$92349
+Cheerful Seal,cheerful-seal@example.com,United States,0.44000000000000006,0.6400000000000001,0.3333333333333333,0.3333333333333333,0.2,0.8,0.5,deep_work_capability,$69705
+Intelligent Zorse,intelligent-zorse@example.com,Brazil,0.49,0.64,0.3333333333333333,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$100452
+Mighty Snake,mighty-snake@example.com,Ho Chi Minh City,0.49,0.64,0.3333333333333333,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$67932
+Quick Penguin,quick-penguin@example.com,Vila Velha,0.49,0.64,0.3333333333333333,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$51066
+Sassy,sassy-rabbit@example.com,Ribeirão Preto,0.49,0.64,0.3333333333333333,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$108655
+Trustworthy Narwhal,trustworthy-narwhal@example.com,Pueblo Nuevo,0.4866666666666667,0.6366666666666667,0.0,0.3333333333333333,0.8,0.8,0.7,emotional_stability,$77615
+Reliable Ibex,reliable-ibex@example.com,United States,0.3833333333333333,0.6333333333333333,0.0,0.6666666666666666,1.0,0.0,0.5,"versatility, emotional_stability",$71328
+Clever Tiger,clever-tiger@example.com,Perú,0.4833333333333333,0.6333333333333333,0.6666666666666666,0.3333333333333333,1.0,0.0,0.5,emotional_stability,$129670
+Spirited Buffalo,spirited-buffalo@example.com,Southampton,0.3833333333333333,0.6333333333333333,0.0,0.6666666666666666,0.6,0.0,0.7999999999999999,"versatility, emotional_stability",$136871
+Adorable Monkey,adorable-monkey@example.com,Santo Andre,0.3833333333333333,0.6333333333333333,0.0,0.6666666666666666,1.0,0.0,0.5,"versatility, emotional_stability",$94696
+Agile Fox,agile-fox@example.com,Argentina,0.4833333333333333,0.6333333333333333,0.6666666666666666,0.3333333333333333,1.0,0.0,0.5,emotional_stability,$128889
+Hilarious Penguin,hilarious-penguin@example.com,Campos dos Goytacazes,0.3833333333333333,0.6333333333333333,0.0,0.6666666666666666,1.0,0.0,0.5,"versatility, emotional_stability",$135966
+Joyful Jaguar,joyful-jaguar@example.com,Uruguay,0.48,0.63,0.3333333333333333,0.3333333333333333,0.6,0.6,0.6,emotional_stability,$109926
+Smart Raccoon,smart-raccoon@example.com,Canada,0.42666666666666664,0.6266666666666667,0.0,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$75768
+Strong Xenops,strong-xenops@example.com,United States,0.42666666666666664,0.6266666666666667,0.0,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$107151
+Noble,noble-iguana@example.com,Kingston,0.42666666666666664,0.6266666666666667,0.0,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$105801
+Hilarious Walrus,hilarious-walrus@example.com,Raleigh,0.42666666666666664,0.6266666666666667,0.0,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$136098
+Gentle Newt,gentle-newt@example.com,Timisoara,0.4766666666666667,0.6266666666666667,0.6666666666666666,0.0,0.6,0.6,0.5,emotional_stability,$100437
+Cheerful Lemur,cheerful-lemur@example.com,Casey,0.42666666666666664,0.6266666666666667,0.0,0.3333333333333333,0.4,1.0,0.5,deep_work_capability,$128704
+Hilarious Buffalo,hilarious-buffalo@example.com,Italy,0.3733333333333333,0.6233333333333333,0.0,0.6666666666666666,0.8,0.0,0.6,"versatility, emotional_stability",$114751
+Daring Alligator,daring-alligator@example.com,Pelotas,0.5166666666666666,0.6166666666666666,1.0,0.3333333333333333,0.4,0.2,0.5,focused_execution,$111473
+Vibrant,vibrant-unicorn@example.com,Cascavel,0.4633333333333334,0.6133333333333334,0.6666666666666666,0.3333333333333333,0.6,0.2,0.5,emotional_stability,$143523
+Mighty Viper,mighty-viper@example.com,Brazil,0.45999999999999996,0.61,0.3333333333333333,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$73335
+Gentle,gentle-vulture@example.com,Tokyo,0.45999999999999996,0.61,0.3333333333333333,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$92131
+Playful Snake,playful-snake@example.com,Dubai,0.45999999999999996,0.61,0.3333333333333333,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$78488
+Mischievous Yeti,mischievous-yeti@example.com,Godoy Cruz,0.45999999999999996,0.61,0.3333333333333333,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$83713
+Energetic Unicorn,energetic-unicorn@example.com,Toronto,0.45999999999999996,0.61,0.3333333333333333,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$93456
+Witty Cat,witty-cat@example.com,Texas,0.45666666666666667,0.6066666666666667,0.0,0.3333333333333333,0.6,0.8,0.7,emotional_stability,$81796
+Trustworthy Goat,trustworthy-goat@example.com,Argentina,0.45333333333333337,0.6033333333333334,0.6666666666666666,0.3333333333333333,0.8,0.0,0.5,emotional_stability,$46712
+Noble Hedgehog,noble-hedgehog@example.com,Belo Horizonte,0.45333333333333337,0.6033333333333334,0.6666666666666666,0.3333333333333333,0.8,0.0,0.5,emotional_stability,$59178
+Incredible Flamingo,incredible-flamingo@example.com,Hamilton,0.3966666666666667,0.5966666666666667,0.0,0.3333333333333333,0.2,1.0,0.5,deep_work_capability,$94433
+Lively Snake,lively-snake@example.com,Peru,0.4966666666666667,0.5966666666666667,0.3333333333333333,0.6666666666666666,0.4,0.6,0.5,versatility,$113048
+Hilarious,hilarious-iguana@example.com,Budapest,0.3966666666666667,0.5966666666666667,0.0,0.3333333333333333,0.2,1.0,0.5,deep_work_capability,$119876
+Reliable Zebra,reliable-zebra@example.com,Chelsea,0.44666666666666666,0.5966666666666667,0.0,0.3333333333333333,0.8,0.6,0.7,emotional_stability,$138883
+Vibrant,vibrant-chinchilla@example.com,Canada,0.4966666666666667,0.5966666666666667,0.3333333333333333,0.6666666666666666,0.4,0.6,0.5,versatility,$106203
+Friendly Monkey,friendly-monkey@example.com,Canada,0.3966666666666667,0.5966666666666667,0.0,0.3333333333333333,0.2,1.0,0.5,deep_work_capability,$80516
+Vibrant Unicorn,vibrant-unicorn@example.com,United States,0.3433333333333333,0.5933333333333334,0.0,0.6666666666666666,0.6,0.0,0.6,"versatility, emotional_stability",$115453
+Thoughtful Zorse,thoughtful-zorse@example.com,Brazil,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$105069
+Delightful Newt,delightful-newt@example.com,United States,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$78161
+Radiant Iguana,radiant-iguana@example.com,Argentina,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$49135
+Hilarious Kangaroo,hilarious-kangaroo@example.com,Medellín,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$80163
+Witty,witty-unicorn@example.com,Sofia,0.3866666666666667,0.5866666666666667,0.0,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$61883
+Smart Chinchilla,smart-chinchilla@example.com,Spain,0.3866666666666667,0.5866666666666667,0.0,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$66935
+Energetic Seal,energetic-seal@example.com,Argentina,0.3866666666666667,0.5866666666666667,0.0,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$93578
+Zealous Cat,zealous-cat@example.com,Egypt,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$131601
+Mighty Lemur,mighty-lemur@example.com,Buenos Aires,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$126265
+Unique Tiger,unique-tiger@example.com,Aracaju,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$94013
+Hopeful,hopeful-hedgehog@example.com,Houston,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$66628
+Unique,unique-giraffe@example.com,Venezuela,0.3866666666666667,0.5866666666666667,0.0,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$140957
+Mighty Raccoon,mighty-raccoon@example.com,Argentina,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$66900
+Cheerful Cat,cheerful-cat@example.com,Joinville,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$90506
+Kind Cat,kind-cat@example.com,Ingolstadt,0.3866666666666667,0.5866666666666667,0.0,0.3333333333333333,0.4,0.8,0.5,deep_work_capability,$73494
+Enthusiastic Lion,enthusiastic-lion@example.com,São Paulo,0.43666666666666665,0.5866666666666667,0.0,0.3333333333333333,1.0,0.6,0.5,emotional_stability,$125953
+,daring-tiger@example.com,North Richland Hills,0.4766666666666667,0.5766666666666667,1.0,0.3333333333333333,0.4,0.0,0.5,focused_execution,$57647
+Sincere Antelope,sincere-antelope@example.com,Mexico,0.3766666666666667,0.5766666666666667,0.0,0.3333333333333333,0.2,0.8,0.6,deep_work_capability,$133917
+Reliable Hamster,reliable-hamster@example.com,Esteio,0.4766666666666667,0.5766666666666667,1.0,0.3333333333333333,0.4,0.0,0.5,focused_execution,$121482
+,smart-tiger@example.com,Ha Noi,0.42666666666666664,0.5766666666666667,0.0,0.3333333333333333,0.8,0.6,0.6,emotional_stability,$113346
+,mighty-tapir@example.com,Lansing,0.42666666666666664,0.5766666666666667,0.0,0.3333333333333333,0.8,0.6,0.6,emotional_stability,$120076
+Vibrant Zebra,vibrant-zebra@example.com,Ongole,0.3766666666666667,0.5766666666666667,0.0,0.3333333333333333,0.2,0.8,0.6,deep_work_capability,$73590
+Sassy Alligator,sassy-alligator@example.com,United States,0.3733333333333334,0.5733333333333335,0.3333333333333333,0.0,0.2,0.8,0.5,deep_work_capability,$63579
+Brave Tiger,brave-tiger@example.com,Bangladesh,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$68973
+Curious Goat,curious-goat@example.com,Brooklyn,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$77621
+Happy Vulture,happy-vulture@example.com,São Bernardo do Campo,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$85505
+Noble Unicorn,noble-unicorn@example.com,Brasil,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$109342
+Imaginative Iguana,imaginative-iguana@example.com,United States,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$51013
+Vibrant Dog,vibrant-dog@example.com,Rio Cuarto,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$127432
+Clever Tapir,clever-tapir@example.com,São Paulo,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$124461
+Spirited Dolphin,spirited-dolphin@example.com,Bangladesh,0.42333333333333334,0.5733333333333334,0.6666666666666666,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$100462
+Calm Snake,calm-snake@example.com,Venezuela,0.47,0.57,1.0,0.0,0.0,0.6,0.5,focused_execution,$82938
+Smart Iguana,smart-iguana@example.com,Pakistan,0.47,0.57,1.0,0.0,0.0,0.6,0.5,focused_execution,$45834
+Lively Viper,lively-viper@example.com,Canonsburg,0.4166666666666667,0.5666666666666667,0.0,0.3333333333333333,1.0,0.0,1.0,emotional_stability,$56074
+Adorable Koala,adorable-koala@example.com,United States,0.36,0.56,0.0,0.0,0.4,1.0,0.5,deep_work_capability,$66634
+Delightful Giraffe,delightful-giraffe@example.com,Valencia,0.45999999999999996,0.5599999999999999,0.6666666666666666,0.6666666666666666,0.4,0.0,0.5,versatility,$98209
+Unique Giraffe,unique-giraffe@example.com,Spain,0.4066666666666666,0.5566666666666666,0.0,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$136586
+,happy-monkey@example.com,Mexico,0.4066666666666666,0.5566666666666666,0.0,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$107753
+Agile Tapir,agile-tapir@example.com,Itajaí,0.4066666666666666,0.5566666666666666,0.0,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$103369
+Hopeful Cat,hopeful-cat@example.com,Dallas,0.4066666666666666,0.5566666666666666,0.0,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$50697
+Enthusiastic Ibex,enthusiastic-ibex@example.com,Argentina,0.4066666666666666,0.5566666666666666,0.0,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$80899
+,brave-jellyfish@example.com,Serbia,0.3566666666666667,0.5566666666666666,0.0,0.3333333333333333,0.2,0.8,0.5,deep_work_capability,$110348
+Optimistic Elephant,optimistic-elephant@example.com,Washington,0.4066666666666666,0.5566666666666666,0.0,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$125878
+Sincere Rabbit,sincere-rabbit@example.com,Minna,0.4066666666666666,0.5566666666666666,0.0,0.3333333333333333,0.8,0.6,0.5,emotional_stability,$71593
+Unique Raccoon,unique-raccoon@example.com,Corrientes,0.3566666666666667,0.5566666666666666,0.0,0.3333333333333333,0.2,0.8,0.5,deep_work_capability,$120319
+Fearless Quokka,fearless-quokka@example.com,Brazil,0.4,0.55,0.3333333333333333,0.3333333333333333,1.0,0.0,0.5,emotional_stability,$121321
+,fearless-elephant@example.com,São José,0.4,0.55,0.3333333333333333,0.3333333333333333,1.0,0.0,0.5,emotional_stability,$96306
+Hopeful,hopeful-cat@example.com,United States,0.39666666666666667,0.5466666666666666,0.0,0.3333333333333333,0.6,0.6,0.6,emotional_stability,$69044
+Zealous Elephant,zealous-elephant@example.com,Montevideo,0.39666666666666667,0.5466666666666666,0.0,0.3333333333333333,0.6,0.6,0.6,emotional_stability,$102041
+Lively Bear,lively-bear@example.com,Argentina,0.44666666666666666,0.5466666666666666,1.0,0.3333333333333333,0.2,0.0,0.5,focused_execution,$61375
+Mighty Iguana,mighty-iguana@example.com,Tucumán,0.3433333333333334,0.5433333333333334,0.3333333333333333,0.0,0.0,0.8,0.5,deep_work_capability,$93267
+Mischievous Snake,mischievous-snake@example.com,CABA,0.3933333333333333,0.5433333333333333,0.3333333333333333,0.0,0.6,0.6,0.5,emotional_stability,$140232
+Brave,brave-platypus@example.com,Argentina,0.43333333333333335,0.5333333333333333,0.0,0.6666666666666666,0.4,0.6,0.6,versatility,$51631
+Imaginative Flamingo,imaginative-flamingo@example.com,Perú,0.43333333333333335,0.5333333333333333,0.0,0.6666666666666666,0.4,0.6,0.6,versatility,$113719
+Cheerful Penguin,cheerful-penguin@example.com,Colombia,0.43333333333333335,0.5333333333333333,0.0,0.6666666666666666,0.4,0.6,0.6,versatility,$98572
+Intelligent Jellyfish,intelligent-jellyfish@example.com,San Nicolas de los Garza,0.43333333333333335,0.5333333333333333,0.0,0.6666666666666666,0.4,0.6,0.6,versatility,$108430
+Friendly Goat,friendly-goat@example.com,Salvador,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$103197
+Delightful Jaguar,delightful-jaguar@example.com,Waikkala,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$99241
+Friendly Octopus,friendly-octopus@example.com,Durango,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$87320
+Quick Dog,quick-dog@example.com,Argentina,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$138982
+Spirited Xerus,spirited-xerus@example.com,Mexico,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$133681
+Happy Bear,happy-bear@example.com,Lima,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$138937
+Kind Fox,kind-fox@example.com,United States,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$95094
+Delightful,delightful-alligator@example.com,Brazil,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$62170
+Graceful Raccoon,graceful-raccoon@example.com,Lahore,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$131118
+Mighty Walrus,mighty-walrus@example.com,Bangladesh,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$107160
+Optimistic Quokka,optimistic-quokka@example.com,Phoenix,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$125055
+Energetic Manatee,energetic-manatee@example.com,Spain,0.3766666666666667,0.5266666666666667,0.0,0.3333333333333333,0.6,0.6,0.5,emotional_stability,$101412
+Fearless,fearless-xerus@example.com,Brazil,0.3733333333333333,0.5233333333333333,0.3333333333333333,0.0,1.0,0.2,0.5,emotional_stability,$101492
+Witty Penguin,witty-penguin@example.com,Budapest,0.37,0.52,0.3333333333333333,0.3333333333333333,0.8,0.0,0.5,emotional_stability,$110336
+Adorable Lion,adorable-lion@example.com,Villa Nueva,0.32000000000000006,0.52,0.0,0.0,0.4,0.8,0.5,deep_work_capability,$132057
+Sincere,sincere-zebra@example.com,Houston,0.32000000000000006,0.52,0.0,0.0,0.4,0.8,0.5,deep_work_capability,$144044
+Enthusiastic Tiger,enthusiastic-tiger@example.com,United States,0.37,0.52,0.0,0.0,1.0,0.6,0.5,emotional_stability,$105569
+Optimistic Iguana,optimistic-iguana@example.com,United States,0.37,0.52,0.0,0.0,1.0,0.6,0.5,emotional_stability,$65977
+Loyal Dog,loyal-dog@example.com,United States,0.32000000000000006,0.52,0.0,0.0,0.4,0.8,0.5,deep_work_capability,$136355
+Courageous Kangaroo,courageous-kangaroo@example.com,Romania,0.41333333333333333,0.5133333333333333,0.0,0.6666666666666666,0.4,0.6,0.5,versatility,$108960
+Mighty Urchin,mighty-urchin@example.com,Austin,0.41333333333333333,0.5133333333333333,0.0,0.6666666666666666,0.4,0.6,0.5,versatility,$140042
+Cheerful Chinchilla,cheerful-chinchilla@example.com,Egypt,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$79309
+,daring-tiger@example.com,United States,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$135442
+Curious Koala,curious-koala@example.com,Pakistan,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$124104
+Hopeful Tiger,hopeful-tiger@example.com,Costa Rica,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$49612
+Calm Zebra,calm-zebra@example.com,Saenz Peña,0.41333333333333333,0.5133333333333333,0.0,0.6666666666666666,0.4,0.6,0.5,versatility,$133000
+Friendly,friendly-unicorn@example.com,IN,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$107008
+Intelligent Yeti,intelligent-yeti@example.com,Pakistan,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$120587
+Unique,unique-lion@example.com,Amman,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$112553
+Mischievous Emu,mischievous-emu@example.com,Lahore,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$48434
+Noble Lemur,noble-lemur@example.com,Lomas de Zamora,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$129956
+Happy Dolphin,happy-dolphin@example.com,United States,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$118813
+Zealous Narwhal,zealous-narwhal@example.com,Guadalajara,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$86088
+Hilarious Cat,hilarious-cat@example.com,Sacramento,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$125467
+Quick,quick-yeti@example.com,Mexico,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$86899
+Energetic,energetic-monkey@example.com,IN,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$96614
+Sassy Flamingo,sassy-flamingo@example.com,Brasil,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$133378
+Playful Monkey,playful-monkey@example.com,San Juan,0.41333333333333333,0.5133333333333333,0.0,0.6666666666666666,0.4,0.6,0.5,versatility,$49929
+Daring Cat,daring-cat@example.com,Totowa,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$58583
+Friendly Xenops,friendly-xenops@example.com,Romania,0.41333333333333333,0.5133333333333333,0.0,0.6666666666666666,0.4,0.6,0.5,versatility,$128625
+Gentle Chinchilla,gentle-chinchilla@example.com,Stuttgart,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$137689
+Adorable,adorable-iguana@example.com,Mexico,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$54323
+Magical Rabbit,magical-rabbit@example.com,United States,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$74468
+Kind Alligator,kind-alligator@example.com,Germany,0.5133333333333333,0.5133333333333333,0.6666666666666666,0.3333333333333333,0.4,0.6,0.5,,$142785
+Vibrant Manatee,vibrant-manatee@example.com,Columbia,0.3566666666666667,0.5066666666666667,0.0,0.3333333333333333,1.0,0.2,0.5,emotional_stability,$81076
+Friendly Lemur,friendly-lemur@example.com,Egypt,0.4033333333333333,0.5033333333333333,0.0,0.6666666666666666,0.2,0.6,0.6,versatility,$141908
+Incredible Octopus,incredible-octopus@example.com,Berlin,0.30000000000000004,0.5,0.0,0.0,0.0,1.0,0.5,deep_work_capability,$46051
+Sincere Chinchilla,sincere-chinchilla@example.com,Brasil,0.30000000000000004,0.5,0.0,0.0,0.0,1.0,0.5,deep_work_capability,$130404
+Kind,kind-lemur@example.com,,0.30000000000000004,0.5,0.0,0.0,0.0,1.0,0.5,deep_work_capability,$124150
+Intelligent,intelligent-xenops@example.com,Manizales,0.30000000000000004,0.5,0.0,0.0,0.0,1.0,0.5,deep_work_capability,$74610
+Happy,happy-lion@example.com,Vancouver,0.39666666666666667,0.4966666666666667,0.3333333333333333,0.6666666666666666,0.4,0.0,0.6,versatility,$45596
+Playful Yeti,playful-yeti@example.com,Haíti,0.29000000000000004,0.49000000000000005,0.0,0.0,0.2,0.8,0.5,deep_work_capability,$128674
+Intelligent Kangaroo,intelligent-kangaroo@example.com,United States,0.29000000000000004,0.49000000000000005,0.0,0.0,0.2,0.8,0.5,deep_work_capability,$54926
+Magical Monkey,magical-monkey@example.com,Cedar Hill,0.29000000000000004,0.49000000000000005,0.0,0.0,0.2,0.8,0.5,deep_work_capability,$62507
+Energetic,energetic-tapir@example.com,United States,0.33999999999999997,0.49,0.0,0.0,0.8,0.6,0.5,emotional_stability,$123265
+Agile Tiger,agile-tiger@example.com,Kampala,0.33999999999999997,0.49,0.3333333333333333,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$116241
+Hopeful Tiger,hopeful-tiger@example.com,United States,0.33999999999999997,0.49,0.0,0.0,0.8,0.6,0.5,emotional_stability,$53004
+Vibrant Lemur,vibrant-lemur@example.com,Panama City,0.33999999999999997,0.49,0.0,0.0,0.8,0.6,0.5,emotional_stability,$99114
+Trustworthy Quokka,trustworthy-quokka@example.com,Dhaka,0.33999999999999997,0.49,0.3333333333333333,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$115867
+Trustworthy Hamster,trustworthy-hamster@example.com,Chicago,0.33999999999999997,0.49,0.0,0.0,0.8,0.6,0.5,emotional_stability,$140212
+Smart Kangaroo,smart-kangaroo@example.com,Castelar,0.33999999999999997,0.49,0.3333333333333333,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$88339
+Fearless Rabbit,fearless-rabbit@example.com,Southgate,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$61554
+Spirited Cat,spirited-cat@example.com,Bangladesh,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$139443
+Brave Quokka,brave-quokka@example.com,Spain,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$60551
+Graceful Narwhal,graceful-narwhal@example.com,Ukraine,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$74534
+Daring,daring-platypus@example.com,Nairobi,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$52015
+Gentle Snake,gentle-snake@example.com,Pakistan,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$126681
+Gentle Cat,gentle-cat@example.com,United States,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$50367
+Optimistic Narwhal,optimistic-narwhal@example.com,Argentina,0.4833333333333333,0.4833333333333333,0.6666666666666666,0.3333333333333333,0.2,0.6,0.5,,$71556
+Fearless Narwhal,fearless-narwhal@example.com,Brazil,0.38,0.48,1.0,0.0,0.2,0.0,0.5,focused_execution,$125212
+Spirited,spirited-yeti@example.com,Buenos Aires,0.3766666666666667,0.4766666666666667,0.3333333333333333,0.6666666666666666,0.4,0.0,0.5,versatility,$134084
+Curious Lemur,curious-lemur@example.com,Brazil,0.32666666666666666,0.4766666666666667,0.0,0.3333333333333333,0.8,0.2,0.5,emotional_stability,$84701
+Cheerful Quokka,cheerful-quokka@example.com,Anápolis,0.3766666666666667,0.4766666666666667,0.3333333333333333,0.6666666666666666,0.4,0.0,0.5,versatility,$55792
+Adorable Xenops,adorable-xenops@example.com,Rwanda,0.31666666666666665,0.4666666666666667,0.0,0.3333333333333333,1.0,0.0,0.5,emotional_stability,$107802
+Courageous Newt,courageous-newt@example.com,Belo Horizonte,0.31666666666666665,0.4666666666666667,0.0,0.3333333333333333,1.0,0.0,0.5,emotional_stability,$61622
+,clever-urchin@example.com,Bengaluru,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$138418
+Strong Hamster,strong-hamster@example.com,Mobile,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$99071
+Quick Flamingo,quick-flamingo@example.com,Brazil,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$46928
+Playful Lion,playful-lion@example.com,Argentina,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$94100
+Brave Seal,brave-seal@example.com,Richmond,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$124444
+Noble Manatee,noble-manatee@example.com,Dallas,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$54688
+Brave,brave-koala@example.com,Gurugram,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$132687
+Graceful,graceful-unicorn@example.com,United States,0.26,0.46,0.0,0.0,0.0,0.8,0.5,deep_work_capability,$100774
+Hilarious Fox,hilarious-fox@example.com,Russia,0.31,0.45999999999999996,0.0,0.0,0.6,0.6,0.5,emotional_stability,$88583
+Radiant Lion,radiant-lion@example.com,Reed City,0.31,0.45999999999999996,0.0,0.0,0.6,0.6,0.5,emotional_stability,$64555
+Fearless Zorse,fearless-zorse@example.com,Brazil,0.31,0.45999999999999996,0.0,0.0,0.6,0.6,0.5,emotional_stability,$77178
+Unique Wombat,unique-wombat@example.com,Roswell,0.31,0.45999999999999996,0.0,0.0,0.6,0.6,0.5,emotional_stability,$59824
+Strong Manatee,strong-manatee@example.com,Broomfield,0.31,0.45999999999999996,0.0,0.0,0.6,0.6,0.5,emotional_stability,$55335
+Daring Ibex,daring-ibex@example.com,San Francisco Bay Area,0.31,0.45999999999999996,0.0,0.0,0.6,0.6,0.5,emotional_stability,$65391
+Smart Fox,smart-fox@example.com,Brazil,0.31,0.45999999999999996,0.0,0.0,0.6,0.6,0.5,emotional_stability,$110759
+Eager Viper,eager-viper@example.com,Buenos Aires,0.35,0.44999999999999996,1.0,0.0,0.0,0.0,0.5,focused_execution,$83749
+Zealous Tiger,zealous-tiger@example.com,Denver,0.29000000000000004,0.44000000000000006,0.0,0.0,1.0,0.2,0.5,emotional_stability,$54158
+Noble Flamingo,noble-flamingo@example.com,Philadelphia,0.29000000000000004,0.44000000000000006,0.0,0.0,1.0,0.2,0.5,emotional_stability,$112253
+Clever Kangaroo,clever-kangaroo@example.com,São Paulo,0.43333333333333335,0.43333333333333335,0.6666666666666666,0.3333333333333333,0.4,0.2,0.5,,$138191
+Reliable Elephant,reliable-elephant@example.com,Pakistan,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$142271
+Courageous Octopus,courageous-octopus@example.com,Dhaka,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$68354
+Magical Rabbit,magical-rabbit@example.com,Brazil,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$127751
+Friendly Tapir,friendly-tapir@example.com,Egypt,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$90512
+Strong Giraffe,strong-giraffe@example.com,Pakistan,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$65281
+Kind Lemur,kind-lemur@example.com,Pakistan,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$140399
+Mischievous Platypus,mischievous-platypus@example.com,Valparaíso de Goiás,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$114256
+Daring Giraffe,daring-giraffe@example.com,Maputo,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$141117
+Joyful,joyful-emu@example.com,Canada,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$136203
+,fearless-elephant@example.com,Blumenau,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$133533
+Thoughtful Koala,thoughtful-koala@example.com,Egypt,0.42999999999999994,0.42999999999999994,0.3333333333333333,0.3333333333333333,0.4,0.6,0.5,,$66394
+Curious Raccoon,curious-raccoon@example.com,Roslyn,0.27666666666666667,0.42666666666666664,0.0,0.3333333333333333,0.6,0.0,0.6,emotional_stability,$97977
+Gentle Snake,gentle-snake@example.com,LA,0.2566666666666667,0.40666666666666673,0.0,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$56558
+Curious Snake,curious-snake@example.com,Brazil,0.2566666666666667,0.40666666666666673,0.0,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$48564
+Smart Ibex,smart-ibex@example.com,Brooklyn,0.2566666666666667,0.40666666666666673,0.0,0.3333333333333333,0.6,0.0,0.5,emotional_stability,$134008
+Intelligent Elephant,intelligent-elephant@example.com,Argentina,0.4033333333333333,0.4033333333333333,0.6666666666666666,0.3333333333333333,0.2,0.2,0.5,,$58316
+Graceful Quokka,graceful-quokka@example.com,Brazil,0.4,0.4,0.3333333333333333,0.3333333333333333,0.2,0.6,0.5,,$53880
+Intelligent Manatee,intelligent-manatee@example.com,Brazil,0.4,0.4,0.3333333333333333,0.3333333333333333,0.2,0.6,0.5,,$137532
+Energetic Penguin,energetic-penguin@example.com,Santiago de Queretaro,0.4,0.4,0.3333333333333333,0.3333333333333333,0.2,0.6,0.5,,$62490
+Calm Zorse,calm-zorse@example.com,Cairo,0.4,0.4,0.3333333333333333,0.3333333333333333,0.2,0.6,0.5,,$46675
+Lively Elephant,lively-elephant@example.com,Hurlingham,0.4,0.4,0.3333333333333333,0.3333333333333333,0.2,0.6,0.5,,$104550
+Noble Goat,noble-goat@example.com,United States,0.25,0.4,0.0,0.0,1.0,0.0,0.5,emotional_stability,$100940
+Smart Buffalo,smart-buffalo@example.com,Toronto,0.3933333333333333,0.3933333333333333,0.6666666666666666,0.3333333333333333,0.4,0.0,0.5,,$131929
+Talented Snake,talented-snake@example.com,Romania,0.3933333333333333,0.3933333333333333,0.6666666666666666,0.3333333333333333,0.4,0.0,0.5,,$136822
+Strong Lion,strong-lion@example.com,Mauritius,0.3933333333333333,0.3933333333333333,0.6666666666666666,0.3333333333333333,0.4,0.0,0.5,,$141695
+Calm Dolphin,calm-dolphin@example.com,IN,0.3866666666666666,0.3866666666666666,0.6666666666666666,0.0,0.0,0.6,0.5,,$125558
+Joyful Viper,joyful-viper@example.com,Cumilla,0.3866666666666666,0.3866666666666666,0.6666666666666666,0.0,0.0,0.6,0.5,,$87183
+Daring Zorse,daring-zorse@example.com,United States,0.22,0.37,0.0,0.0,0.8,0.0,0.5,emotional_stability,$65243
+Hilarious Xenops,hilarious-xenops@example.com,United States,0.22,0.37,0.0,0.0,0.8,0.0,0.5,emotional_stability,$60202
+Sincere Tiger,sincere-tiger@example.com,Palatine,0.36666666666666664,0.36666666666666664,0.0,0.3333333333333333,0.4,0.6,0.6,,$125144
+Talented Lemur,talented-lemur@example.com,Ribeirao Preto,0.36666666666666664,0.36666666666666664,0.0,0.3333333333333333,0.4,0.6,0.6,,$74259
+Reliable Buffalo,reliable-buffalo@example.com,,0.3633333333333333,0.3633333333333333,0.6666666666666666,0.3333333333333333,0.2,0.0,0.5,,$71832
+Thoughtful Platypus,thoughtful-platypus@example.com,Mar del Plata,0.3633333333333333,0.3633333333333333,0.6666666666666666,0.3333333333333333,0.2,0.0,0.5,,$52362
+Loyal Emu,loyal-emu@example.com,Brasil,0.3633333333333333,0.3633333333333333,0.6666666666666666,0.3333333333333333,0.2,0.0,0.5,,$114288
+Calm Zebra,calm-zebra@example.com,Bangladesh,0.3633333333333333,0.3633333333333333,0.6666666666666666,0.3333333333333333,0.2,0.0,0.5,,$66882
+Hilarious Rabbit,hilarious-rabbit@example.com,Campinas,0.35,0.35,0.3333333333333333,0.3333333333333333,0.4,0.2,0.5,,$140219
+Sincere,sincere-goat@example.com,Mexico,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$123375
+Enthusiastic Yak,enthusiastic-yak@example.com,Pune,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$90464
+Sassy Chinchilla,sassy-chinchilla@example.com,Uruguay,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$136097
+Optimistic Quokka,optimistic-quokka@example.com,Lima,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$45184
+Graceful Elephant,graceful-elephant@example.com,Brazil,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$126631
+Agile Manatee,agile-manatee@example.com,Brazil,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$105508
+Courageous Iguana,courageous-iguana@example.com,New Cairo,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$128072
+Vibrant Unicorn,vibrant-unicorn@example.com,Canada,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$121482
+Brave Yeti,brave-yeti@example.com,Mexico,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$81727
+Mighty Snake,mighty-snake@example.com,"Auburn, AL",0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$52815
+Talented Chinchilla,talented-chinchilla@example.com,Palma De Mallorca,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$93576
+Lively,lively-iguana@example.com,Salto,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$140161
+Daring,daring-platypus@example.com,São Paulo,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$127341
+Noble Seal,noble-seal@example.com,BR,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$49127
+Fearless Emu,fearless-emu@example.com,Brazil,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$104386
+Adorable Cat,adorable-cat@example.com,Quebec,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$125111
+Graceful Xenops,graceful-xenops@example.com,UAE,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$110920
+Graceful Wombat,graceful-wombat@example.com,Cracow,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$117594
+Playful,playful-fox@example.com,Atlanta,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$112266
+Noble Xenops,noble-xenops@example.com,Asunción,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$142392
+Friendly Alligator,friendly-alligator@example.com,Brazil,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$138372
+Adorable Koala,adorable-koala@example.com,Roseville,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$98653
+Mighty Zebra,mighty-zebra@example.com,United States,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$71618
+,unique-walrus@example.com,Posadas,0.3466666666666667,0.3466666666666667,0.0,0.3333333333333333,0.4,0.6,0.5,,$52070
+Adorable Platypus,adorable-platypus@example.com,Olavarría,0.19,0.33999999999999997,0.0,0.0,0.6,0.0,0.5,emotional_stability,$72214
+Spirited Ostrich,spirited-ostrich@example.com,Kenya,0.19,0.33999999999999997,0.0,0.0,0.6,0.0,0.5,emotional_stability,$72216
+Eager Dolphin,eager-dolphin@example.com,Ho Chi Minh City,0.19,0.33999999999999997,0.0,0.0,0.6,0.0,0.5,emotional_stability,$77036
+Fearless Fox,fearless-fox@example.com,Hixson,0.19,0.33999999999999997,0.0,0.0,0.6,0.0,0.5,emotional_stability,$68701
+Imaginative Lion,imaginative-lion@example.com,United States,0.19,0.33999999999999997,0.0,0.0,0.6,0.0,0.5,emotional_stability,$117304
+Hopeful Ostrich,hopeful-ostrich@example.com,Itaberá,0.19,0.33999999999999997,0.0,0.0,0.6,0.0,0.5,emotional_stability,$46503
+Calm Penguin,calm-penguin@example.com,Vancouver,0.33333333333333337,0.33333333333333337,0.3333333333333333,0.0,0.2,0.6,0.5,,$95640
+Gentle Rabbit,gentle-rabbit@example.com,United States,0.32,0.32,0.3333333333333333,0.3333333333333333,0.2,0.2,0.5,,$56928
+Clever Jellyfish,clever-jellyfish@example.com,Commerce Township,0.32,0.32,0.3333333333333333,0.3333333333333333,0.2,0.2,0.5,,$65960
+Cheerful Giraffe,cheerful-giraffe@example.com,UK,0.31666666666666665,0.31666666666666665,0.0,0.3333333333333333,0.2,0.6,0.5,,$112139
+Happy Goat,happy-goat@example.com,GBA,0.31666666666666665,0.31666666666666665,0.0,0.3333333333333333,0.2,0.6,0.5,,$47139
+Radiant,radiant-tapir@example.com,Buffalo,0.31666666666666665,0.31666666666666665,0.0,0.3333333333333333,0.2,0.6,0.5,,$119202
+Optimistic Penguin,optimistic-penguin@example.com,Pakistan,0.31666666666666665,0.31666666666666665,0.0,0.3333333333333333,0.2,0.6,0.5,,$78456
+Daring Walrus,daring-walrus@example.com,Chisinau,0.31666666666666665,0.31666666666666665,0.0,0.3333333333333333,0.2,0.6,0.5,,$130886
+Magical Dolphin,magical-dolphin@example.com,Brazil,0.30666666666666664,0.30666666666666664,0.6666666666666666,0.0,0.0,0.2,0.5,,$58827
+Courageous Narwhal,courageous-narwhal@example.com,,0.3,0.3,0.3333333333333333,0.3333333333333333,0.2,0.0,0.6,,$76141
+Enthusiastic Flamingo,enthusiastic-flamingo@example.com,Raleigh-Durham-Chapel Hill Area,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$71336
+Lively Yeti,lively-yeti@example.com,IN,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$67442
+Witty Tiger,witty-tiger@example.com,,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$91636
+Hilarious Kangaroo,hilarious-kangaroo@example.com,United States,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$120617
+Calm,calm-zebra@example.com,Winnipeg,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$46281
+Witty,witty-xenops@example.com,Palo Alto,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$100825
+Noble Flamingo,noble-flamingo@example.com,Paulínia,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$126019
+Mischievous Flamingo,mischievous-flamingo@example.com,Monte Grande,0.28,0.28,0.3333333333333333,0.3333333333333333,0.2,0.0,0.5,,$136538
+Fearless Fox,fearless-fox@example.com,Argentina,0.28,0.28,0.3333333333333333,0.3333333333333333,0.2,0.0,0.5,,$103437
+Mighty,mighty-yeti@example.com,Brazil,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$87083
+Strong Elephant,strong-elephant@example.com,Colombo,0.28,0.28,0.3333333333333333,0.3333333333333333,0.2,0.0,0.5,,$99219
+Gentle Flamingo,gentle-flamingo@example.com,Brazil,0.28,0.28,0.3333333333333333,0.3333333333333333,0.2,0.0,0.5,,$89434
+Daring Snake,daring-snake@example.com,Nigeria,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$106731
+Courageous Flamingo,courageous-flamingo@example.com,Argentina,0.28,0.28,0.3333333333333333,0.3333333333333333,0.2,0.0,0.5,,$121171
+Sassy Alligator,sassy-alligator@example.com,Irving,0.28,0.28,0.0,0.0,0.4,0.6,0.5,,$60203
+Daring Bear,daring-bear@example.com,Mota del Cuervo,0.26666666666666666,0.26666666666666666,0.0,0.3333333333333333,0.4,0.2,0.5,,$86649
+Agile Tapir,agile-tapir@example.com,Peru,0.26666666666666666,0.26666666666666666,0.6666666666666666,0.0,0.0,0.0,0.5,,$113065
+Agile,agile-monkey@example.com,United States,0.26666666666666666,0.26666666666666666,0.6666666666666666,0.0,0.0,0.0,0.5,,$128160
+Calm,calm-iguana@example.com,Brazil,0.2666666666666666,0.2666666666666666,0.0,0.3333333333333333,0.4,0.0,0.7,,$72896
+Incredible Wombat,incredible-wombat@example.com,United States,0.25,0.25,0.0,0.0,0.2,0.6,0.5,,$92564
+Smart Koala,smart-koala@example.com,Brazil,0.25,0.25,0.0,0.0,0.2,0.6,0.5,,$99474
+Trustworthy Xerus,trustworthy-xerus@example.com,Peru,0.25,0.25,0.0,0.0,0.2,0.6,0.5,,$99683
+Talented Lemur,talented-lemur@example.com,Caba,0.25,0.25,0.0,0.0,0.2,0.6,0.5,,$68662
+Zealous Manatee,zealous-manatee@example.com,Brazil,0.25,0.25,0.0,0.0,0.2,0.6,0.5,,$119602
+Hopeful Wombat,hopeful-wombat@example.com,São Paulo,0.25,0.25,0.0,0.0,0.2,0.6,0.5,,$144738
+Sassy Quokka,sassy-quokka@example.com,United States,0.25,0.25,0.0,0.0,0.2,0.6,0.5,,$122405
+Unique Jaguar,unique-jaguar@example.com,Bangladesh,0.23666666666666666,0.23666666666666666,0.0,0.3333333333333333,0.2,0.2,0.5,,$87008
+Hilarious,hilarious-yak@example.com,Temple,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$52736
+Happy Koala,happy-koala@example.com,Argentina,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$101434
+Loyal Buffalo,loyal-buffalo@example.com,Porto Alegre,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$124591
+Zealous Manatee,zealous-manatee@example.com,Versalles,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$54175
+Intelligent Wombat,intelligent-wombat@example.com,Florianopolis,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$95276
+Graceful,graceful-dolphin@example.com,United States,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$68566
+Hilarious Quail,hilarious-quail@example.com,Brazil,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$89534
+Calm Viper,calm-viper@example.com,Buenos Aires,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$83626
+Talented Ostrich,talented-ostrich@example.com,Santa Fe,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$50213
+Kind,kind-elephant@example.com,Buenos Aires,0.22666666666666666,0.22666666666666666,0.0,0.3333333333333333,0.4,0.0,0.5,,$52916
+Playful Raccoon,playful-raccoon@example.com,Mokopane,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$97434
+Loyal Emu,loyal-emu@example.com,,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$53998
+Incredible Hedgehog,incredible-hedgehog@example.com,United States,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$106183
+Sincere Newt,sincere-newt@example.com,United States,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$102565
+Cheerful Kangaroo,cheerful-kangaroo@example.com,Bogota,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$50804
+Friendly Zorse,friendly-zorse@example.com,Rio de Janeiro,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$48783
+Calm Flamingo,calm-flamingo@example.com,,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$136743
+Vibrant Zorse,vibrant-zorse@example.com,Argentina,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$60393
+Smart Kangaroo,smart-kangaroo@example.com,Buenos Aires,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$110952
+Intelligent Yak,intelligent-yak@example.com,Fairview,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$130878
+Energetic Seal,energetic-seal@example.com,Brazil,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$86564
+Reliable Elephant,reliable-elephant@example.com,Bangladesh,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$48168
+Energetic Buffalo,energetic-buffalo@example.com,United Kingdom,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$116589
+Gentle,gentle-tiger@example.com,Brazil,0.22,0.22,0.0,0.0,0.0,0.6,0.5,,$96399
+Playful Zebra,playful-zebra@example.com,Brasília,0.21666666666666667,0.21666666666666667,0.0,0.3333333333333333,0.2,0.0,0.6,,$125339
+Calm Cat,calm-cat@example.com,Santo Domingo Este,0.21666666666666667,0.21666666666666667,0.0,0.3333333333333333,0.2,0.0,0.6,,$121757
+,joyful-zebra@example.com,Benidorm,0.19666666666666666,0.19666666666666666,0.0,0.3333333333333333,0.2,0.0,0.5,,$122157
+Imaginative Buffalo,imaginative-buffalo@example.com,Brazil,0.19666666666666666,0.19666666666666666,0.0,0.3333333333333333,0.2,0.0,0.5,,$94918
+Fearless Emu,fearless-emu@example.com,Ottumwa,0.19666666666666666,0.19666666666666666,0.0,0.3333333333333333,0.2,0.0,0.5,,$60799
+Hopeful Zebra,hopeful-zebra@example.com,Brazil,0.19666666666666666,0.19666666666666666,0.0,0.3333333333333333,0.2,0.0,0.5,,$113143
+Spirited,spirited-antelope@example.com,Rio Cuarto,0.18333333333333335,0.18333333333333335,0.3333333333333333,0.0,0.0,0.0,0.5,,$60421
+Strong Jaguar,strong-jaguar@example.com,Argentina,0.16,0.16,0.0,0.0,0.4,0.0,0.5,,$107464
+Agile Raccoon,agile-raccoon@example.com,United States,0.16,0.16,0.0,0.0,0.4,0.0,0.5,,$103582
+Mischievous Manatee,mischievous-manatee@example.com,Tehran,0.16,0.16,0.0,0.0,0.4,0.0,0.5,,$73803
+Courageous,courageous-raccoon@example.com,Mar del Plata,0.14,0.14,0.0,0.0,0.0,0.2,0.5,,$88090
+Noble Emu,noble-emu@example.com,Baton Rouge,0.13,0.13,0.0,0.0,0.2,0.0,0.5,,$110890
+,vibrant-tiger@example.com,Rosario,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$125412
+Zealous Seal,zealous-seal@example.com,Miami Beach,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$121676
+Curious,curious-yak@example.com,United States,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$83256
+Friendly Lion,friendly-lion@example.com,Córdoba,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$142626
+Fearless,fearless-giraffe@example.com,Argentina,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$119124
+Strong,strong-iguana@example.com,Juiz de Fora,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$117351
+Adorable Tiger,adorable-tiger@example.com,,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$101606
+Reliable Goat,reliable-goat@example.com,Argentina,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$138622
+Hilarious,hilarious-hamster@example.com,Goiânia,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$96145
+Strong Jaguar,strong-jaguar@example.com,Chicago,0.1,0.1,0.0,0.0,0.0,0.0,0.5,,$123304

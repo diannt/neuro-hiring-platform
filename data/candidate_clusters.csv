@@ -1,0 +1,976 @@
+name,email,location,salary_expectation,tech_stack,experience_score,education_score,has_pedagogy,total_score,skills_count,work_exp_count,cluster
+Clever Monkey,clever-monkey@example.com,Maceió,$117548,"['cloud', 'data_science']",100,60,False,56.0,3,7,Tier 2: Strong Developers
+Noble Flamingo,noble-flamingo@example.com,Philadelphia,$112253,[],100,30,False,42.5,0,8,Tier 3: Promising Developers
+Noble Antelope,noble-antelope@example.com,Bangladesh,$63556,"['mobile', 'frontend']",100,60,False,56.0,6,4,Tier 2: Strong Developers
+Unique Platypus,unique-platypus@example.com,Brazil,$143487,"['backend', 'cloud']",80,60,False,49.0,5,3,Tier 3: Promising Developers
+Clever Jellyfish,clever-jellyfish@example.com,Argentina,$120152,"['backend', 'cloud', 'frontend']",90,60,True,57.5,6,4,Tier 2: Strong Instructor-Developers
+Joyful Yak,joyful-yak@example.com,Laguna,$123210,"['backend', 'database', 'cloud']",100,60,False,59.0,5,6,Tier 2: Strong Developers
+Intelligent,intelligent-xenops@example.com,Manizales,$74610,[],0,80,False,20.0,0,0,Tier 4: Entry Level
+Hilarious Narwhal,hilarious-narwhal@example.com,UK,$45939,"['backend', 'data_science']",25,80,False,34.75,3,1,Tier 3: Promising Developers
+Enthusiastic Tiger,enthusiastic-tiger@example.com,Maracay,$100445,[],95,60,False,48.25,1,8,Tier 3: Promising Developers
+Brave Tiger,brave-tiger@example.com,Bangladesh,$68973,"['backend', 'database', 'frontend']",75,40,False,45.25,8,3,Tier 3: Promising Developers
+Noble,noble-iguana@example.com,Kingston,$105801,[],20,80,False,27.0,0,2,Tier 4: Entry Level
+Clever Raccoon,clever-raccoon@example.com,Spain,$126180,"['backend', 'cloud', 'frontend']",85,80,False,58.75,9,4,Tier 2: Strong Developers
+Brave Kangaroo,brave-kangaroo@example.com,Hydrabad,$53547,"['backend', 'frontend']",100,60,False,56.0,4,6,Tier 2: Strong Developers
+Optimistic Iguana,optimistic-iguana@example.com,Brazil,$104750,"['backend', 'mobile', 'frontend']",100,60,False,59.0,3,4,Tier 2: Strong Developers
+Thoughtful Fox,thoughtful-fox@example.com,United States,$85285,"['backend', 'database', 'data_science', 'frontend']",100,80,True,69.0,8,5,Tier 2: Strong Instructor-Developers
+Strong Zebra,strong-zebra@example.com,Rio de Janeiro,$138963,"['backend', 'mobile', 'database']",100,60,False,59.0,3,8,Tier 2: Strong Developers
+Unique,unique-lion@example.com,Amman,$112553,"['database', 'cloud']",50,60,False,38.5,6,2,Tier 3: Promising Developers
+Energetic Iguana,energetic-iguana@example.com,Bogotá,$66708,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,12,9,Tier 2: Strong Developers
+Loyal Kangaroo,loyal-kangaroo@example.com,United States,$136192,"['backend', 'cloud', 'data_science']",20,100,False,41.0,7,2,Tier 3: Promising Developers
+Incredible Viper,incredible-viper@example.com,Brazil,$135825,"['backend', 'database', 'frontend']",75,60,False,50.25,14,3,Tier 2: Strong Developers
+Magical Xerus,magical-xerus@example.com,Colombia,$131176,[],100,80,False,55.0,0,7,Tier 2: Strong Developers
+Trustworthy Cat,trustworthy-cat@example.com,Medellín,$90716,[],55,90,False,41.75,0,4,Tier 3: Promising Developers
+Noble Walrus,noble-walrus@example.com,Timișoara,$113653,[],100,80,False,55.0,0,8,Tier 2: Strong Developers
+Talented Lemur,talented-lemur@example.com,Caba,$68662,[],10,70,False,21.0,0,1,Tier 4: Entry Level
+Incredible Dog,incredible-dog@example.com,Italy,$132922,[],55,100,False,44.25,2,2,Tier 3: Promising Developers
+,unique-walrus@example.com,Posadas,$52070,[],50,60,False,32.5,0,2,Tier 3: Promising Developers
+Hopeful Bear,hopeful-bear@example.com,London,$110659,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,60,False,65.0,17,4,Tier 2: Strong Developers
+Magical Dolphin,magical-dolphin@example.com,Mendoza,$113598,"['backend', 'cloud', 'data_science']",40,60,False,38.0,4,2,Tier 3: Promising Developers
+Strong Penguin,strong-penguin@example.com,Mirzapur,$108626,"['backend', 'cloud', 'frontend', 'database', 'mobile']",75,60,False,56.25,19,3,Tier 2: Strong Developers
+Daring Alligator,daring-alligator@example.com,Pelotas,$111473,"['backend', 'mobile', 'frontend']",50,0,False,26.5,7,2,Tier 4: Entry Level
+Friendly Goat,friendly-goat@example.com,Salvador,$103197,"['devops', 'backend', 'cloud']",80,60,False,52.0,4,3,Tier 2: Strong Developers
+,vibrant-tiger@example.com,Rosario,$125412,[],0,20,False,5.0,0,0,Tier 4: Entry Level
+Mischievous Narwhal,mischievous-narwhal@example.com,Villa Pueyrredon,$142918,['frontend'],75,60,False,44.25,2,3,Tier 3: Promising Developers
+Sassy Flamingo,sassy-flamingo@example.com,Brasil,$133378,"['backend', 'database', 'frontend']",50,60,False,41.5,3,2,Tier 3: Promising Developers
+Smart Koala,smart-koala@example.com,Brazil,$99474,[],10,60,False,18.5,0,1,Tier 4: Entry Level
+Strong Antelope,strong-antelope@example.com,United States,$87693,[],100,60,True,52.0,0,5,Tier 2: Strong Instructor-Developers
+Talented Antelope,talented-antelope@example.com,Malvern,$116151,"['database', 'data_science', 'frontend']",35,90,False,43.75,10,2,Tier 3: Promising Developers
+Hilarious Lion,hilarious-lion@example.com,Quilmes,$106535,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Friendly Walrus,friendly-walrus@example.com,Ecuador,$94286,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Strong,strong-dog@example.com,Nigeria,$125572,[],90,80,True,53.5,0,7,Tier 2: Strong Instructor-Developers
+Hilarious,hilarious-manatee@example.com,Pakistan,$115514,"['backend', 'database', 'cloud']",100,60,False,59.0,6,6,Tier 2: Strong Developers
+Radiant,radiant-tapir@example.com,Buffalo,$119202,[],25,60,False,23.75,1,1,Tier 4: Entry Level
+Zealous Fox,zealous-fox@example.com,Viet Nam,$100559,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,60,False,65.0,21,4,Tier 2: Strong Developers
+Mischievous Snake,mischievous-snake@example.com,Brazil,$58742,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,13,6,Tier 2: Strong Developers
+Joyful Tapir,joyful-tapir@example.com,Philadelphia,$56316,[],35,100,False,37.25,0,3,Tier 3: Promising Developers
+Optimistic Narwhal,optimistic-narwhal@example.com,Argentina,$71556,"['backend', 'frontend']",25,60,False,29.75,6,1,Tier 4: Entry Level
+Quick Flamingo,quick-flamingo@example.com,Brazil,$46928,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Thoughtful Zorse,thoughtful-zorse@example.com,Brazil,$105069,[],100,60,False,50.0,0,5,Tier 2: Strong Developers
+Courageous Snake,courageous-snake@example.com,Seattle,$138337,"['devops', 'backend', 'cloud', 'frontend']",95,80,False,65.25,16,5,Tier 2: Strong Developers
+Sincere Chinchilla,sincere-chinchilla@example.com,Brasil,$130404,[],0,80,False,20.0,0,0,Tier 4: Entry Level
+Joyful Dolphin,joyful-dolphin@example.com,CD Juárez,$123114,"['backend', 'cloud', 'frontend']",50,60,False,41.5,7,2,Tier 3: Promising Developers
+Trustworthy Elephant,trustworthy-elephant@example.com,Wichita Falls,$144961,"['devops', 'backend', 'cloud', 'database']",60,60,False,48.0,8,3,Tier 3: Promising Developers
+Energetic Yeti,energetic-yeti@example.com,Luneburg,$81838,[],100,60,False,50.0,0,5,Tier 2: Strong Developers
+Fearless Narwhal,fearless-narwhal@example.com,Brazil,$125212,"['backend', 'cloud', 'frontend']",10,40,False,22.5,10,1,Tier 4: Entry Level
+Kind Cat,kind-cat@example.com,Ingolstadt,$73494,[],50,80,False,37.5,0,2,Tier 3: Promising Developers
+Kind Lemur,kind-lemur@example.com,Pakistan,$140399,"['backend', 'mobile']",50,60,False,38.5,2,2,Tier 3: Promising Developers
+Smart Penguin,smart-penguin@example.com,Ecuador,$144767,"['backend', 'cloud', 'devops', 'data_science', 'frontend', 'database']",100,60,False,68.0,13,4,Tier 2: Strong Developers
+Intelligent Wombat,intelligent-wombat@example.com,Troy,$55905,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,26,4,Tier 2: Strong Developers
+Loyal Buffalo,loyal-buffalo@example.com,Porto Alegre,$124591,[],35,40,False,22.25,0,2,Tier 4: Entry Level
+Incredible,incredible-giraffe@example.com,Canada,$49962,"['backend', 'database', 'data_science', 'frontend']",50,80,False,49.5,10,2,Tier 3: Promising Developers
+Brave Seal,brave-seal@example.com,Richmond,$124444,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Gentle Flamingo,gentle-flamingo@example.com,Brazil,$89434,['backend'],25,40,False,21.75,2,1,Tier 4: Entry Level
+Calm,calm-walrus@example.com,Southbank,$122774,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",50,60,False,50.5,9,2,Tier 2: Strong Developers
+Enthusiastic Hamster,enthusiastic-hamster@example.com,Brazil,$104220,"['backend', 'database']",100,60,False,56.0,6,5,Tier 2: Strong Developers
+Delightful Newt,delightful-newt@example.com,United States,$78161,[],70,60,False,39.5,0,7,Tier 3: Promising Developers
+Intelligent Jellyfish,intelligent-jellyfish@example.com,San Nicolas de los Garza,$108430,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Noble Yak,noble-yak@example.com,,$92048,"['backend', 'database', 'data_science', 'frontend']",80,90,False,62.5,9,4,Tier 2: Strong Developers
+Loyal Seal,loyal-seal@example.com,Nashville,$58769,"['backend', 'cloud', 'data_science', 'frontend', 'database']",55,100,False,59.25,9,4,Tier 2: Strong Developers
+Hilarious Fox,hilarious-fox@example.com,Russia,$88583,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Unique Giraffe,unique-giraffe@example.com,Spain,$136586,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Vibrant Snake,vibrant-snake@example.com,New Brunswick,$83728,[],75,80,False,46.25,0,3,Tier 3: Promising Developers
+Unique Monkey,unique-monkey@example.com,Barrie,$59474,"['backend', 'database', 'cloud']",35,60,False,36.25,7,2,Tier 3: Promising Developers
+Happy Narwhal,happy-narwhal@example.com,Boulogne Sur Mer,$112736,[],100,60,False,50.0,0,6,Tier 2: Strong Developers
+Courageous Elephant,courageous-elephant@example.com,Brazil,$128888,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,15,5,Tier 2: Strong Developers
+Hopeful Wombat,hopeful-wombat@example.com,São Paulo,$144738,[],15,70,False,22.75,0,1,Tier 4: Entry Level
+Quick Bear,quick-bear@example.com,AZ,$123967,"['data_science', 'backend', 'database']",10,90,False,35.0,4,1,Tier 3: Promising Developers
+Graceful Raccoon,graceful-raccoon@example.com,Lahore,$131118,[],75,60,False,41.25,1,3,Tier 3: Promising Developers
+,adorable-narwhal@example.com,Broxburn,$75199,"['backend', 'database']",100,100,False,66.0,4,6,Tier 2: Strong Developers
+Curious Octopus,curious-octopus@example.com,Brazil,$144336,"['devops', 'backend', 'cloud', 'frontend']",100,60,False,62.0,4,4,Tier 2: Strong Developers
+Mighty Snake,mighty-snake@example.com,Ho Chi Minh City,$67932,"['database', 'cloud', 'frontend']",100,60,False,59.0,7,4,Tier 2: Strong Developers
+Calm,calm-iguana@example.com,Brazil,$72896,[],60,40,False,31.0,0,2,Tier 3: Promising Developers
+Gentle Penguin,gentle-penguin@example.com,Brazil,$88715,"['backend', 'data_science']",75,60,False,47.25,8,3,Tier 3: Promising Developers
+Cheerful Quokka,cheerful-quokka@example.com,Anápolis,$55792,['database'],35,40,False,25.25,5,2,Tier 4: Entry Level
+Eager Buffalo,eager-buffalo@example.com,Canada,$115936,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,60,False,65.0,13,4,Tier 2: Strong Developers
+Mighty Quokka,mighty-quokka@example.com,Pakistan,$133360,"['backend', 'database', 'frontend']",80,60,False,52.0,10,3,Tier 2: Strong Developers
+Hilarious Quail,hilarious-quail@example.com,Brazil,$89534,"['cloud', 'frontend']",50,40,False,33.5,3,2,Tier 3: Promising Developers
+Intelligent,intelligent-buffalo@example.com,Porto Alegre,$51029,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,60,False,65.0,15,4,Tier 2: Strong Developers
+Zealous Goat,zealous-goat@example.com,UK,$91550,"['backend', 'cloud', 'data_science', 'frontend', 'database']",100,100,False,75.0,16,5,Tier 1: Elite Developers
+Sincere,sincere-goat@example.com,Mexico,$123375,"['devops', 'cloud']",50,60,False,38.5,2,2,Tier 3: Promising Developers
+Daring Giraffe,daring-giraffe@example.com,Maputo,$141117,['frontend'],50,60,False,35.5,1,2,Tier 3: Promising Developers
+Vibrant Cat,vibrant-cat@example.com,Curitiba,$108831,"['backend', 'database', 'cloud']",100,80,False,64.0,7,4,Tier 2: Strong Developers
+Hilarious Flamingo,hilarious-flamingo@example.com,Brazil,$124819,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,7,6,Tier 2: Strong Developers
+Happy Wombat,happy-wombat@example.com,Rio de Janeiro,$88083,['backend'],95,60,False,51.25,2,5,Tier 2: Strong Developers
+Thoughtful Koala,thoughtful-koala@example.com,London,$101570,"['backend', 'data_science', 'mobile', 'frontend']",95,80,True,67.25,11,6,Tier 2: Strong Instructor-Developers
+Quick Penguin,quick-penguin@example.com,Vila Velha,$51066,['backend'],85,60,False,47.75,1,4,Tier 3: Promising Developers
+Enthusiastic Tiger,enthusiastic-tiger@example.com,Cologne,$119012,"['backend', 'frontend']",80,90,False,56.5,5,4,Tier 2: Strong Developers
+Enthusiastic,enthusiastic-dog@example.com,Santa Catarina,$54645,[],70,60,False,39.5,0,3,Tier 3: Promising Developers
+Brave Emu,brave-emu@example.com,Erlangen,$88539,['mobile'],90,80,False,54.5,3,4,Tier 2: Strong Developers
+,happy-monkey@example.com,Mexico,$107753,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Gentle Buffalo,gentle-buffalo@example.com,Malaysia,$61781,"['backend', 'cloud', 'mobile', 'frontend']",100,60,False,62.0,10,7,Tier 2: Strong Developers
+Fearless Goat,fearless-goat@example.com,Brasil,$122133,"['backend', 'mobile', 'frontend']",75,60,False,50.25,9,3,Tier 2: Strong Developers
+Strong Hamster,strong-hamster@example.com,Mobile,$99071,[],0,80,False,20.0,0,0,Tier 4: Entry Level
+Energetic Quokka,energetic-quokka@example.com,Canada,$59271,"['backend', 'cloud', 'frontend']",85,60,False,53.75,11,4,Tier 2: Strong Developers
+Quick Dog,quick-dog@example.com,Brossard,$122562,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",100,80,False,73.0,17,7,Tier 1: Elite Developers
+Reliable Hedgehog,reliable-hedgehog@example.com,Brazil,$79770,"['backend', 'database', 'cloud', 'frontend']",80,60,False,55.0,11,3,Tier 2: Strong Developers
+Enthusiastic Dolphin,enthusiastic-dolphin@example.com,Craiova,$141807,"['backend', 'frontend']",100,60,False,56.0,7,4,Tier 2: Strong Developers
+Fearless Emu,fearless-emu@example.com,Ottumwa,$60799,[],25,40,False,18.75,0,1,Tier 4: Entry Level
+Eager Goat,eager-goat@example.com,Brazil,$140458,"['backend', 'database', 'frontend']",100,60,False,59.0,10,5,Tier 2: Strong Developers
+Talented Snake,talented-snake@example.com,Romania,$136822,"['backend', 'database', 'cloud']",50,0,False,26.5,5,2,Tier 4: Entry Level
+Daring,daring-platypus@example.com,São Paulo,$127341,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Playful Quail,playful-quail@example.com,United States,$106044,"['backend', 'database']",85,80,False,55.75,3,3,Tier 2: Strong Developers
+Radiant,radiant-goat@example.com,Argentina,$92226,[],80,60,False,43.0,0,4,Tier 3: Promising Developers
+Enthusiastic Manatee,enthusiastic-manatee@example.com,Butantã,$85104,"['backend', 'cloud', 'frontend']",60,70,True,49.5,6,3,Tier 3: Promising Instructor-Developers
+Unique,unique-ostrich@example.com,United States,$134020,"['backend', 'database', 'cloud', 'frontend']",90,80,True,65.5,11,4,Tier 2: Strong Instructor-Developers
+Eager Lemur,eager-lemur@example.com,Bangladesh,$87801,"['backend', 'database', 'frontend']",95,60,False,57.25,13,4,Tier 2: Strong Developers
+Loyal Xerus,loyal-xerus@example.com,Chandler,$103550,"['backend', 'frontend']",100,60,False,56.0,2,7,Tier 2: Strong Developers
+Unique,unique-octopus@example.com,,$64174,"['backend', 'cloud', 'database']",100,60,False,59.0,6,6,Tier 2: Strong Developers
+Reliable Tiger,reliable-tiger@example.com,España,$101578,[],50,90,False,40.0,0,3,Tier 3: Promising Developers
+Unique Tiger,unique-tiger@example.com,Aracaju,$94013,[],100,60,False,50.0,0,7,Tier 2: Strong Developers
+Optimistic Ibex,optimistic-ibex@example.com,Germany,$141923,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",85,60,False,62.75,15,3,Tier 2: Strong Developers
+Sincere Rabbit,sincere-rabbit@example.com,Brazil,$124462,"['devops', 'backend', 'database']",100,80,False,64.0,9,5,Tier 2: Strong Developers
+Mischievous Giraffe,mischievous-giraffe@example.com,Mendoza,$70548,"['backend', 'cloud', 'database']",60,60,False,45.0,6,3,Tier 3: Promising Developers
+Playful Giraffe,playful-giraffe@example.com,Porto Alegre,$68208,[],95,80,False,53.25,0,5,Tier 2: Strong Developers
+Adorable Flamingo,adorable-flamingo@example.com,Calgary,$49872,[],45,80,False,35.75,0,3,Tier 3: Promising Developers
+,cheerful-lion@example.com,São Paulo,$52127,[],90,60,False,46.5,0,7,Tier 3: Promising Developers
+Smart Fox,smart-fox@example.com,Brazil,$110759,[],35,70,False,29.75,0,3,Tier 4: Entry Level
+Spirited Buffalo,spirited-buffalo@example.com,Southampton,$136871,[],90,0,False,31.499999999999996,0,3,Tier 3: Promising Developers
+Delightful Giraffe,delightful-giraffe@example.com,Valencia,$98209,"['devops', 'database', 'frontend']",35,0,False,21.25,10,2,Tier 4: Entry Level
+Hilarious Cat,hilarious-cat@example.com,Sacramento,$125467,"['backend', 'frontend']",50,70,False,41.0,3,2,Tier 3: Promising Developers
+Hopeful Quokka,hopeful-quokka@example.com,Canada,$124269,"['devops', 'cloud', 'mobile']",100,60,False,59.0,6,8,Tier 2: Strong Developers
+Friendly Wombat,friendly-wombat@example.com,Brazil,$95886,"['backend', 'cloud', 'devops', 'frontend', 'database']",80,60,False,58.0,9,3,Tier 2: Strong Developers
+Optimistic Flamingo,optimistic-flamingo@example.com,San Jose,$113336,"['devops', 'database', 'cloud', 'backend']",75,90,False,60.75,11,3,Tier 2: Strong Developers
+Witty Fox,witty-fox@example.com,United States,$82116,"['backend', 'cloud', 'devops', 'frontend', 'database']",50,80,False,52.5,10,2,Tier 2: Strong Developers
+Optimistic Quokka,optimistic-quokka@example.com,Phoenix,$125055,[],30,70,False,28.0,0,3,Tier 4: Entry Level
+Optimistic,optimistic-dog@example.com,Canada,$68778,"['backend', 'cloud', 'database', 'frontend']",50,60,False,44.5,7,2,Tier 3: Promising Developers
+Sincere Iguana,sincere-iguana@example.com,Indonesia,$137174,"['backend', 'cloud', 'frontend', 'database', 'mobile']",80,60,False,58.0,16,3,Tier 2: Strong Developers
+Thoughtful,thoughtful-unicorn@example.com,Romania,$69556,"['backend', 'frontend']",100,80,False,61.0,5,5,Tier 2: Strong Developers
+Cheerful Kangaroo,cheerful-kangaroo@example.com,Bogota,$50804,[],0,60,False,15.0,1,0,Tier 4: Entry Level
+Adorable Yak,adorable-yak@example.com,JUAREZ,$55297,"['backend', 'mobile', 'frontend']",75,60,False,50.25,5,3,Tier 2: Strong Developers
+Joyful Dolphin,joyful-dolphin@example.com,Portugal,$48476,[],20,80,False,27.0,0,2,Tier 4: Entry Level
+Agile Snake,agile-snake@example.com,Harrison,$106420,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",75,80,False,64.25,12,3,Tier 2: Strong Developers
+Happy Koala,happy-koala@example.com,Argentina,$101434,[],20,0,False,7.0,0,2,Tier 4: Entry Level
+Talented Ostrich,talented-ostrich@example.com,Santa Fe,$50213,[],20,0,False,7.0,0,2,Tier 4: Entry Level
+Mighty,mighty-alligator@example.com,São Paulo,$50508,"['backend', 'data_science', 'frontend', 'database', 'mobile']",100,80,False,70.0,14,6,Tier 1: Elite Developers
+,eager-seal@example.com,Belo Horizonte,$79589,"['backend', 'cloud', 'data_science']",20,100,False,41.0,4,2,Tier 3: Promising Developers
+Clever Dolphin,clever-dolphin@example.com,Montreal,$139920,['backend'],75,80,False,49.25,4,3,Tier 3: Promising Developers
+Mischievous Tiger,mischievous-tiger@example.com,Brazil,$62608,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,7,5,Tier 2: Strong Developers
+Reliable,reliable-vulture@example.com,Bucharest,$99868,"['devops', 'backend']",100,80,False,61.0,2,4,Tier 2: Strong Developers
+Noble Seal,noble-seal@example.com,BR,$49127,[],50,60,False,32.5,1,2,Tier 3: Promising Developers
+Gentle Dog,gentle-dog@example.com,Lima,$97797,"['backend', 'database', 'frontend']",30,60,False,34.5,7,3,Tier 3: Promising Developers
+Magical Lemur,magical-lemur@example.com,United States,$116393,"['backend', 'cloud', 'database', 'frontend']",100,60,True,64.0,8,5,Tier 2: Strong Instructor-Developers
+Clever Koala,clever-koala@example.com,Ciudad de México,$138837,[],50,60,False,32.5,0,3,Tier 3: Promising Developers
+Imaginative,imaginative-bear@example.com,Tuscaloosa,$47643,[],100,100,False,60.0,0,5,Tier 2: Strong Developers
+Unique,unique-giraffe@example.com,Venezuela,$140957,[],20,80,False,27.0,3,2,Tier 4: Entry Level
+Daring Yeti,daring-yeti@example.com,Surrey,$87586,"['backend', 'frontend']",100,90,False,63.5,3,4,Tier 2: Strong Developers
+Mighty Koala,mighty-koala@example.com,Colombia,$81594,[],45,80,False,35.75,0,4,Tier 3: Promising Developers
+Noble Platypus,noble-platypus@example.com,United States,$67275,"['data_science', 'backend', 'database']",50,90,False,49.0,5,2,Tier 3: Promising Developers
+Happy,happy-lion@example.com,Vancouver,$45596,['frontend'],55,40,False,32.25,2,2,Tier 3: Promising Developers
+Eager Rabbit,eager-rabbit@example.com,Brazil,$71681,"['backend', 'database', 'frontend']",25,60,False,32.75,4,1,Tier 3: Promising Developers
+Incredible Buffalo,incredible-buffalo@example.com,United States,$65474,"['devops', 'backend', 'database']",100,60,False,59.0,10,6,Tier 2: Strong Developers
+Sassy Chinchilla,sassy-chinchilla@example.com,Uruguay,$136097,[],50,60,False,32.5,0,2,Tier 3: Promising Developers
+Enthusiastic Wombat,enthusiastic-wombat@example.com,Mozambique,$130361,[],100,60,True,52.0,0,5,Tier 2: Strong Instructor-Developers
+Gentle Alligator,gentle-alligator@example.com,Dunedin,$78836,[],65,100,False,47.75,0,3,Tier 3: Promising Developers
+Reliable Goat,reliable-goat@example.com,Argentina,$138622,[],0,20,False,5.0,0,0,Tier 4: Entry Level
+Zealous,zealous-dolphin@example.com,Rio de Janeiro,$110784,"['backend', 'mobile', 'frontend']",90,60,False,55.5,5,4,Tier 2: Strong Developers
+Kind Walrus,kind-walrus@example.com,Germany,$78720,[],100,80,False,55.0,0,9,Tier 2: Strong Developers
+Zealous Ibex,zealous-ibex@example.com,United States,$140512,[],50,90,True,42.0,0,5,Tier 3: Promising Instructor-Developers
+Vibrant Yak,vibrant-yak@example.com,Teodoro Sampaio,$129307,"['backend', 'database', 'mobile', 'frontend']",100,80,True,69.0,11,6,Tier 2: Strong Instructor-Developers
+Radiant Buffalo,radiant-buffalo@example.com,Brazil,$104907,['backend'],50,40,False,30.5,1,3,Tier 3: Promising Developers
+Spirited Zorse,spirited-zorse@example.com,United States,$73501,[],100,80,False,55.0,2,5,Tier 2: Strong Developers
+Daring Quail,daring-quail@example.com,Durham,$133025,[],30,100,False,35.5,1,3,Tier 3: Promising Developers
+Cheerful Octopus,cheerful-octopus@example.com,Canada,$59610,"['backend', 'database', 'cloud', 'frontend']",100,60,False,62.0,11,5,Tier 2: Strong Developers
+Calm Penguin,calm-penguin@example.com,Saskatoon,$64336,"['backend', 'database', 'cloud', 'devops']",100,80,False,67.0,20,7,Tier 2: Strong Developers
+Cheerful Yak,cheerful-yak@example.com,Brazil,$76131,"['backend', 'cloud', 'mobile', 'frontend']",100,80,False,67.0,9,6,Tier 2: Strong Developers
+Smart Iguana,smart-iguana@example.com,Pakistan,$45834,"['backend', 'cloud', 'database', 'frontend']",0,60,False,27.0,13,0,Tier 4: Entry Level
+Mischievous Quokka,mischievous-quokka@example.com,Covina,$47454,"['backend', 'database', 'frontend']",75,60,False,50.25,8,3,Tier 2: Strong Developers
+Optimistic Quokka,optimistic-quokka@example.com,Lima,$45184,[],50,60,False,32.5,0,2,Tier 3: Promising Developers
+Smart Kangaroo,smart-kangaroo@example.com,Castelar,$88339,"['backend', 'frontend']",45,0,True,23.75,3,3,Tier 4: Entry Level
+Imaginative Flamingo,imaginative-flamingo@example.com,Perú,$113719,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Energetic Unicorn,energetic-unicorn@example.com,Toronto,$93456,['frontend'],80,70,False,48.5,2,3,Tier 3: Promising Developers
+Cheerful,cheerful-fox@example.com,Brazil,$49306,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Intelligent Raccoon,intelligent-raccoon@example.com,Brazil,$107832,[],100,60,False,50.0,1,6,Tier 2: Strong Developers
+Graceful Iguana,graceful-iguana@example.com,Peru,$77718,"['backend', 'database', 'mobile', 'frontend']",60,60,False,48.0,8,3,Tier 3: Promising Developers
+Intelligent Tiger,intelligent-tiger@example.com,United States,$121831,"['backend', 'database', 'mobile']",70,80,False,53.5,7,4,Tier 2: Strong Developers
+Reliable Emu,reliable-emu@example.com,United States,$47494,[],100,90,False,57.5,0,4,Tier 2: Strong Developers
+Imaginative Dog,imaginative-dog@example.com,Emeryville,$124563,[],85,90,False,52.25,0,6,Tier 2: Strong Developers
+Hopeful Monkey,hopeful-monkey@example.com,Brazil,$113648,"['backend', 'database', 'frontend']",100,60,False,59.0,4,8,Tier 2: Strong Developers
+Smart Snake,smart-snake@example.com,Sudao,$105869,['backend'],100,60,False,53.0,2,4,Tier 2: Strong Developers
+Courageous Octopus,courageous-octopus@example.com,Dhaka,$68354,['frontend'],50,60,False,35.5,2,2,Tier 3: Promising Developers
+Strong Goat,strong-goat@example.com,Chihuahua,$91938,['backend'],50,80,False,40.5,2,2,Tier 3: Promising Developers
+Cheerful Lemur,cheerful-lemur@example.com,Casey,$128704,[],50,80,False,37.5,4,2,Tier 3: Promising Developers
+Clever Tiger,clever-tiger@example.com,Perú,$129670,"['backend', 'cloud', 'database']",100,40,False,54.0,11,7,Tier 2: Strong Developers
+Cheerful Chinchilla,cheerful-chinchilla@example.com,Parets del Valles,$118859,"['backend', 'database', 'frontend']",85,40,True,50.75,6,4,Tier 2: Strong Instructor-Developers
+Mighty,mighty-yeti@example.com,Brazil,$87083,[],30,60,False,25.5,0,2,Tier 4: Entry Level
+Gentle Cat,gentle-cat@example.com,United States,$50367,"['backend', 'frontend']",25,60,False,29.75,6,1,Tier 4: Entry Level
+Zealous Manatee,zealous-manatee@example.com,Brazil,$119602,[],15,60,False,20.25,0,1,Tier 4: Entry Level
+Friendly Koala,friendly-koala@example.com,Germany,$49349,"['database', 'cloud']",90,60,False,52.5,4,4,Tier 2: Strong Developers
+Eager Seal,eager-seal@example.com,Düsseldorf,$135965,"['data_science', 'frontend']",75,80,False,52.25,7,4,Tier 2: Strong Developers
+Kind Antelope,kind-antelope@example.com,Canada,$45562,"['backend', 'database', 'cloud']",85,90,False,61.25,6,3,Tier 2: Strong Developers
+Cheerful Narwhal,cheerful-narwhal@example.com,BC,$45748,"['backend', 'cloud', 'data_science', 'frontend', 'database']",100,80,False,70.0,23,5,Tier 1: Elite Developers
+Lively Snake,lively-snake@example.com,Peru,$113048,['backend'],35,60,False,30.25,1,2,Tier 3: Promising Developers
+Noble Hedgehog,noble-hedgehog@example.com,Belo Horizonte,$59178,"['backend', 'mobile', 'frontend']",100,40,False,54.0,5,4,Tier 2: Strong Developers
+Smart Buffalo,smart-buffalo@example.com,Toronto,$131929,"['backend', 'frontend']",50,40,False,33.5,6,2,Tier 3: Promising Developers
+Trustworthy,trustworthy-goat@example.com,Geneva,$79603,"['backend', 'database', 'cloud']",100,60,False,59.0,6,4,Tier 2: Strong Developers
+Fearless Zorse,fearless-zorse@example.com,Brazil,$77178,[],35,60,False,27.25,0,3,Tier 4: Entry Level
+Incredible Bear,incredible-bear@example.com,Argentina,$90545,[],100,40,False,45.0,0,5,Tier 3: Promising Developers
+Loyal Xerus,loyal-xerus@example.com,United States,$76048,"['backend', 'database', 'frontend']",75,60,False,50.25,3,3,Tier 2: Strong Developers
+Playful Snake,playful-snake@example.com,Dubai,$78488,['cloud'],80,60,False,46.0,2,3,Tier 3: Promising Developers
+Reliable Cat,reliable-cat@example.com,Canada,$124151,['database'],70,70,False,45.0,2,4,Tier 3: Promising Developers
+Brave,brave-elephant@example.com,United States,$86412,"['backend', 'database', 'frontend']",100,60,False,59.0,9,5,Tier 2: Strong Developers
+Energetic Viper,energetic-viper@example.com,United States,$56830,"['backend', 'cloud', 'devops', 'frontend', 'database']",50,80,False,52.5,15,2,Tier 2: Strong Developers
+Friendly,friendly-unicorn@example.com,IN,$107008,"['backend', 'data_science']",50,60,False,38.5,2,2,Tier 3: Promising Developers
+Vibrant Flamingo,vibrant-flamingo@example.com,Colombia,$76775,"['backend', 'database', 'data_science']",35,60,False,36.25,7,2,Tier 3: Promising Developers
+Brave Platypus,brave-platypus@example.com,United States,$142739,"['backend', 'database', 'frontend']",80,60,False,52.0,17,3,Tier 2: Strong Developers
+Playful,playful-octopus@example.com,São Paulo,$112168,['database'],80,80,False,51.0,2,4,Tier 2: Strong Developers
+Strong Giraffe,strong-giraffe@example.com,Pakistan,$65281,"['devops', 'backend']",50,60,False,38.5,5,2,Tier 3: Promising Developers
+Enthusiastic Yak,enthusiastic-yak@example.com,Pune,$90464,[],60,60,False,36.0,0,2,Tier 3: Promising Developers
+Vibrant Rabbit,vibrant-rabbit@example.com,Kalamazoo,$114991,[],65,100,False,47.75,0,5,Tier 3: Promising Developers
+,strong-elephant@example.com,United Kingdom,$49648,['mobile'],100,60,False,53.0,5,4,Tier 2: Strong Developers
+Fearless Quail,fearless-quail@example.com,Bengaluru,$53650,"['backend', 'frontend']",50,60,False,38.5,5,2,Tier 3: Promising Developers
+Mischievous Lion,mischievous-lion@example.com,Campina Grande,$124255,"['database', 'cloud', 'data_science']",100,60,True,61.0,3,6,Tier 2: Strong Instructor-Developers
+Fearless Fox,fearless-fox@example.com,Hixson,$68701,[],30,20,False,15.5,0,3,Tier 4: Entry Level
+Energetic Iguana,energetic-iguana@example.com,Albania,$104567,"['devops', 'backend', 'cloud', 'frontend']",75,60,False,53.25,8,3,Tier 2: Strong Developers
+Smart Iguana,smart-iguana@example.com,Padova,$113435,[],35,90,True,36.75,0,2,Tier 3: Promising Instructor-Developers
+Unique Platypus,unique-platypus@example.com,Canada,$53471,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,80,False,70.0,15,6,Tier 1: Elite Developers
+Mighty,mighty-unicorn@example.com,São Paulo,$84065,"['backend', 'database', 'cloud', 'frontend']",100,40,False,57.0,15,4,Tier 2: Strong Developers
+Lively Manatee,lively-manatee@example.com,Bangladesh,$88447,"['backend', 'database', 'frontend']",100,60,False,59.0,9,4,Tier 2: Strong Developers
+,agile-xenops@example.com,Enta Nord,$129178,"['backend', 'frontend']",100,60,False,56.0,5,7,Tier 2: Strong Developers
+Loyal Zebra,loyal-zebra@example.com,Peru,$82048,"['backend', 'database', 'cloud', 'data_science']",35,80,False,44.25,16,3,Tier 3: Promising Developers
+Energetic Fox,energetic-fox@example.com,United States,$71262,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,8,4,Tier 2: Strong Developers
+Trustworthy Penguin,trustworthy-penguin@example.com,Tirana,$50764,"['backend', 'database', 'frontend']",100,60,False,59.0,9,4,Tier 2: Strong Developers
+Energetic Seal,energetic-seal@example.com,Argentina,$93578,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Brave Hamster,brave-hamster@example.com,Brazil,$101020,"['backend', 'database', 'cloud', 'frontend']",65,60,False,49.75,9,3,Tier 3: Promising Developers
+Sassy Yeti,sassy-yeti@example.com,Brazil,$141770,"['backend', 'mobile', 'frontend']",75,60,False,50.25,7,3,Tier 2: Strong Developers
+Hilarious Xenops,hilarious-xenops@example.com,United States,$60202,[],60,0,False,21.0,0,4,Tier 4: Entry Level
+Noble Walrus,noble-walrus@example.com,United States,$123053,"['backend', 'database', 'frontend']",50,80,False,46.5,8,2,Tier 3: Promising Developers
+Zealous Manatee,zealous-manatee@example.com,Versalles,$54175,[],35,40,False,22.25,0,2,Tier 4: Entry Level
+Cheerful Ostrich,cheerful-ostrich@example.com,São Paulo,$138731,[],100,60,False,50.0,0,8,Tier 2: Strong Developers
+Delightful,delightful-raccoon@example.com,Alcindo Dell’agnese,$54478,"['backend', 'mobile', 'frontend']",50,60,False,41.5,8,2,Tier 3: Promising Developers
+Clever Tapir,clever-tapir@example.com,São Paulo,$124461,"['data_science', 'backend', 'database']",45,40,False,34.75,6,3,Tier 3: Promising Developers
+Noble Flamingo,noble-flamingo@example.com,Paulínia,$126019,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+,trustworthy-cat@example.com,United States,$123690,[],95,0,True,35.25,0,6,Tier 3: Promising Instructor-Developers
+Friendly Zebra,friendly-zebra@example.com,United States,$68056,"['backend', 'cloud', 'frontend']",80,60,False,52.0,12,3,Tier 2: Strong Developers
+Hopeful,hopeful-newt@example.com,Uberlândia,$107010,['backend'],100,60,False,53.0,1,5,Tier 2: Strong Developers
+Clever Urchin,clever-urchin@example.com,Egypt,$61302,"['devops', 'cloud', 'frontend']",100,60,False,59.0,10,6,Tier 2: Strong Developers
+Magical Cat,magical-cat@example.com,Bangladesh,$91877,[],60,60,False,36.0,0,3,Tier 3: Promising Developers
+Courageous Iguana,courageous-iguana@example.com,New Cairo,$128072,[],50,60,False,32.5,0,2,Tier 3: Promising Developers
+Noble Newt,noble-newt@example.com,Canada,$70151,"['devops', 'backend', 'cloud', 'frontend']",55,80,False,51.25,7,2,Tier 2: Strong Developers
+Energetic Penguin,energetic-penguin@example.com,Santiago de Queretaro,$62490,['backend'],25,60,False,26.75,1,1,Tier 4: Entry Level
+Delightful Jaguar,delightful-jaguar@example.com,Waikkala,$99241,[],85,60,False,44.75,0,3,Tier 3: Promising Developers
+Spirited Lemur,spirited-lemur@example.com,United States,$127673,"['backend', 'frontend']",35,60,True,35.25,9,2,Tier 3: Promising Instructor-Developers
+Sincere Rabbit,sincere-rabbit@example.com,Minna,$71593,[],40,60,False,29.0,0,4,Tier 4: Entry Level
+Unique Penguin,unique-penguin@example.com,Poland,$131940,"['backend', 'database', 'cloud', 'devops']",90,60,False,58.5,16,4,Tier 2: Strong Developers
+Thoughtful Viper,thoughtful-viper@example.com,Chicago,$75032,[],60,100,False,46.0,0,4,Tier 3: Promising Developers
+Joyful Buffalo,joyful-buffalo@example.com,Chapecó,$114434,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,60,True,67.0,14,6,Tier 2: Strong Instructor-Developers
+Energetic Ibex,energetic-ibex@example.com,Reid,$115944,"['backend', 'mobile', 'frontend']",35,60,False,36.25,5,2,Tier 3: Promising Developers
+Intelligent,intelligent-monkey@example.com,United Arab Emirates,$120605,['backend'],50,80,False,40.5,1,2,Tier 3: Promising Developers
+Smart Kangaroo,smart-kangaroo@example.com,Buenos Aires,$110952,['frontend'],0,60,False,18.0,3,0,Tier 4: Entry Level
+Clever Yak,clever-yak@example.com,Sao Carlos,$85532,[],100,100,False,60.0,4,6,Tier 2: Strong Developers
+Sassy,sassy-elephant@example.com,Nassarawa,$106245,[],100,0,False,35.0,0,4,Tier 3: Promising Developers
+Happy Quokka,happy-quokka@example.com,United States,$53248,[],60,60,False,36.0,0,3,Tier 3: Promising Developers
+Talented Rabbit,talented-rabbit@example.com,Brazil,$55300,[],70,80,False,44.5,4,3,Tier 3: Promising Developers
+Friendly Lemur,friendly-lemur@example.com,Egypt,$141908,[],30,60,False,25.5,0,1,Tier 4: Entry Level
+Joyful,joyful-snake@example.com,Recife,$57264,[],100,60,True,52.0,0,6,Tier 2: Strong Instructor-Developers
+Energetic,energetic-platypus@example.com,Londrina,$103291,"['backend', 'database', 'cloud']",75,60,False,50.25,7,3,Tier 2: Strong Developers
+Hopeful Elephant,hopeful-elephant@example.com,Brasilia,$63511,[],65,60,False,37.75,0,3,Tier 3: Promising Developers
+Spirited Dolphin,spirited-dolphin@example.com,Bangladesh,$100462,"['backend', 'data_science']",75,40,False,42.25,2,3,Tier 3: Promising Developers
+Gentle Newt,gentle-newt@example.com,Timisoara,$100437,"['backend', 'frontend']",30,60,False,31.5,6,3,Tier 3: Promising Developers
+Happy,happy-zorse@example.com,United States,$65058,[],30,100,False,35.5,0,3,Tier 3: Promising Developers
+Spirited Newt,spirited-newt@example.com,Point Cook,$111833,"['devops', 'backend', 'cloud', 'database']",35,60,False,39.25,9,2,Tier 3: Promising Developers
+Hilarious Penguin,hilarious-penguin@example.com,Campos dos Goytacazes,$135966,[],80,0,False,28.0,1,6,Tier 4: Entry Level
+Radiant Giraffe,radiant-giraffe@example.com,Argentina,$113911,[],100,80,False,55.0,0,9,Tier 2: Strong Developers
+Hopeful Walrus,hopeful-walrus@example.com,Canada,$108059,"['backend', 'mobile', 'frontend']",50,60,False,41.5,5,2,Tier 3: Promising Developers
+Unique Cat,unique-cat@example.com,Vancouver,$124859,[],100,80,False,55.0,0,5,Tier 2: Strong Developers
+Mighty Iguana,mighty-iguana@example.com,Tucumán,$93267,['mobile'],0,60,False,18.0,1,0,Tier 4: Entry Level
+Reliable Dog,reliable-dog@example.com,Argentina,$130512,[],50,80,False,37.5,0,3,Tier 3: Promising Developers
+Talented Bear,talented-bear@example.com,Araxá,$92895,"['backend', 'database', 'frontend']",35,60,False,36.25,6,2,Tier 3: Promising Developers
+Quick Xenops,quick-xenops@example.com,Brazil,$112427,"['backend', 'database', 'frontend']",95,60,True,59.25,5,5,Tier 2: Strong Instructor-Developers
+Unique Lion,unique-lion@example.com,Valencia,$114108,"['backend', 'database']",100,60,False,56.0,4,5,Tier 2: Strong Developers
+Magical Xerus,magical-xerus@example.com,Canada,$48292,"['backend', 'database', 'cloud']",35,80,False,41.25,7,2,Tier 3: Promising Developers
+Noble Wombat,noble-wombat@example.com,Blumenau,$54031,"['backend', 'cloud', 'frontend']",100,60,False,59.0,10,4,Tier 2: Strong Developers
+Brave,brave-koala@example.com,Gurugram,$132687,[],0,80,False,20.0,0,0,Tier 4: Entry Level
+Curious Wombat,curious-wombat@example.com,CA,$91413,"['backend', 'database', 'frontend']",75,80,False,55.25,7,3,Tier 2: Strong Developers
+Intelligent Seal,intelligent-seal@example.com,Recife,$48219,"['backend', 'cloud', 'devops', 'database', 'mobile']",65,60,False,52.75,8,3,Tier 2: Strong Developers
+Zealous Elephant,zealous-elephant@example.com,Montevideo,$102041,[],50,60,False,32.5,0,3,Tier 3: Promising Developers
+Courageous Lemur,courageous-lemur@example.com,Campinas,$55630,"['backend', 'mobile', 'database', 'frontend']",100,70,True,66.5,14,6,Tier 2: Strong Instructor-Developers
+Agile Raccoon,agile-raccoon@example.com,United States,$103582,[],40,0,False,14.0,0,2,Tier 4: Entry Level
+Eager Quail,eager-quail@example.com,Porto Alegre,$70381,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",100,60,False,68.0,9,5,Tier 2: Strong Developers
+Clever Jellyfish,clever-jellyfish@example.com,Commerce Township,$65960,['frontend'],25,40,False,21.75,1,1,Tier 4: Entry Level
+Magical Kangaroo,magical-kangaroo@example.com,Irvine,$75920,"['backend', 'database', 'frontend']",60,80,True,52.0,12,3,Tier 2: Strong Instructor-Developers
+Lively Xerus,lively-xerus@example.com,United States,$102451,"['backend', 'database', 'cloud', 'frontend']",100,80,False,67.0,9,7,Tier 2: Strong Developers
+Sincere Narwhal,sincere-narwhal@example.com,United States,$120862,"['backend', 'database']",60,100,False,52.0,6,3,Tier 2: Strong Developers
+Vibrant,vibrant-unicorn@example.com,Cascavel,$143523,"['backend', 'frontend']",75,0,False,32.25,5,3,Tier 3: Promising Developers
+Fearless,fearless-xerus@example.com,Brazil,$101492,"['backend', 'cloud']",100,40,False,51.0,3,6,Tier 2: Strong Developers
+Enthusiastic Giraffe,enthusiastic-giraffe@example.com,Boston,$56030,['backend'],40,100,False,42.0,1,4,Tier 3: Promising Developers
+Brave Flamingo,brave-flamingo@example.com,Berlin,$143574,"['backend', 'database', 'mobile', 'frontend']",100,80,False,67.0,11,4,Tier 2: Strong Developers
+Fearless Rabbit,fearless-rabbit@example.com,Southgate,$61554,"['backend', 'frontend']",10,60,False,24.5,4,1,Tier 4: Entry Level
+Magical Giraffe,magical-giraffe@example.com,UAE,$140945,"['backend', 'data_science', 'frontend']",100,60,False,59.0,12,6,Tier 2: Strong Developers
+Noble Xenops,noble-xenops@example.com,Asunción,$142392,[],35,60,False,27.25,0,2,Tier 4: Entry Level
+Smart Cat,smart-cat@example.com,United Kingdom,$91288,"['backend', 'mobile', 'frontend']",100,80,False,64.0,5,6,Tier 2: Strong Developers
+Daring Cat,daring-cat@example.com,Totowa,$58583,"['backend', 'frontend']",50,60,False,38.5,10,2,Tier 3: Promising Developers
+Gentle Viper,gentle-viper@example.com,IN,$80712,"['backend', 'frontend']",75,60,False,47.25,7,3,Tier 3: Promising Developers
+Quick Flamingo,quick-flamingo@example.com,United States,$70798,"['backend', 'cloud', 'frontend']",100,90,False,66.5,9,5,Tier 2: Strong Developers
+Hilarious Walrus,hilarious-walrus@example.com,Raleigh,$136098,[],50,90,False,40.0,1,2,Tier 3: Promising Developers
+Agile Fox,agile-fox@example.com,Argentina,$128889,"['backend', 'database']",80,40,False,44.0,7,5,Tier 3: Promising Developers
+Sincere,sincere-octopus@example.com,Gravatai,$123726,"['backend', 'database', 'frontend']",80,70,False,54.5,8,5,Tier 2: Strong Developers
+Brave Koala,brave-koala@example.com,Georgetown,$67345,"['backend', 'database']",50,80,False,43.5,6,2,Tier 3: Promising Developers
+Trustworthy,trustworthy-chinchilla@example.com,United States,$140502,[],80,80,False,48.0,0,3,Tier 3: Promising Developers
+Mischievous Snake,mischievous-snake@example.com,CABA,$140232,['backend'],30,60,False,28.5,2,3,Tier 4: Entry Level
+Cheerful Lion,cheerful-lion@example.com,Turkey,$104473,['cloud'],100,60,False,53.0,3,6,Tier 2: Strong Developers
+Reliable Ibex,reliable-ibex@example.com,United States,$71328,[],90,0,True,33.5,1,9,Tier 3: Promising Instructor-Developers
+Intelligent Elephant,intelligent-elephant@example.com,Argentina,$58316,"['backend', 'frontend']",25,0,False,14.75,4,1,Tier 4: Entry Level
+,gentle-xenops@example.com,Pasadena,$88258,[],70,60,False,39.5,0,7,Tier 3: Promising Developers
+Magical,magical-yeti@example.com,Brazil,$109126,"['backend', 'cloud', 'devops', 'frontend', 'database']",25,60,False,38.75,11,1,Tier 3: Promising Developers
+Hopeful,hopeful-cat@example.com,United States,$69044,[],50,60,False,32.5,0,3,Tier 3: Promising Developers
+Happy Ostrich,happy-ostrich@example.com,Uttara,$126711,[],75,60,False,41.25,0,3,Tier 3: Promising Developers
+,playful-emu@example.com,Sydney,$97997,"['backend', 'cloud', 'data_science', 'frontend', 'database']",100,70,False,67.5,17,4,Tier 2: Strong Developers
+Fearless Koala,fearless-koala@example.com,Orlando,$56470,[],35,80,False,32.25,0,3,Tier 3: Promising Developers
+Fearless,fearless-giraffe@example.com,Argentina,$119124,[],0,40,False,10.0,0,0,Tier 4: Entry Level
+Gentle Octopus,gentle-octopus@example.com,Brazil,$112779,[],45,60,False,30.75,0,3,Tier 3: Promising Developers
+Imaginative Viper,imaginative-viper@example.com,Brazil,$73592,"['backend', 'database', 'frontend']",100,20,False,49.0,8,8,Tier 3: Promising Developers
+Adorable Tiger,adorable-tiger@example.com,San Fransisco Bay Area,$51445,[],100,80,False,55.0,0,5,Tier 2: Strong Developers
+Gentle,gentle-tiger@example.com,Brazil,$96399,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Loyal Manatee,loyal-manatee@example.com,Bangladesh,$53421,[],100,80,False,55.0,0,4,Tier 2: Strong Developers
+Gentle Rabbit,gentle-rabbit@example.com,Toronto,$64950,"['devops', 'backend']",95,60,False,54.25,5,4,Tier 2: Strong Developers
+Talented Monkey,talented-monkey@example.com,Melbourne,$111054,"['backend', 'data_science', 'frontend']",50,90,False,49.0,9,2,Tier 3: Promising Developers
+Reliable Yak,reliable-yak@example.com,Bangkok,$92668,"['backend', 'database', 'frontend']",100,80,False,64.0,9,5,Tier 2: Strong Developers
+Enthusiastic Xerus,enthusiastic-xerus@example.com,San Nicolás de los Arroyos,$119011,[],65,0,True,24.75,0,5,Tier 4: Entry Level
+Witty Tiger,witty-tiger@example.com,Canada,$121941,"['devops', 'backend']",100,60,False,56.0,8,5,Tier 2: Strong Developers
+Quick,quick-platypus@example.com,Spain,$72999,"['backend', 'frontend']",100,60,False,56.0,9,7,Tier 2: Strong Developers
+Loyal Hamster,loyal-hamster@example.com,Puteaux,$109467,[],60,100,False,46.0,0,6,Tier 3: Promising Developers
+Unique Raccoon,unique-raccoon@example.com,Corrientes,$120319,[],25,60,False,23.75,0,1,Tier 4: Entry Level
+Playful Manatee,playful-manatee@example.com,Ciudad de México,$102520,[],60,60,False,36.0,0,6,Tier 3: Promising Developers
+Sincere Ostrich,sincere-ostrich@example.com,Rosario,$50884,"['backend', 'frontend']",75,60,False,47.25,3,3,Tier 3: Promising Developers
+Joyful Jaguar,joyful-jaguar@example.com,Uruguay,$109926,['backend'],50,60,False,35.5,2,3,Tier 3: Promising Developers
+,hilarious-quokka@example.com,Houston,$60223,"['backend', 'database', 'frontend']",25,60,False,32.75,4,1,Tier 3: Promising Developers
+Lively Emu,lively-emu@example.com,United States,$62639,[],30,80,False,30.5,0,3,Tier 3: Promising Developers
+Spirited Xerus,spirited-xerus@example.com,Canada,$60726,"['backend', 'database', 'frontend']",100,60,False,59.0,6,6,Tier 2: Strong Developers
+Smart Hamster,smart-hamster@example.com,Belo Horizonte,$88984,"['backend', 'cloud', 'frontend', 'database', 'mobile']",25,60,False,38.75,11,1,Tier 3: Promising Developers
+Cheerful Seal,cheerful-seal@example.com,United States,$69705,['backend'],10,80,False,26.5,3,1,Tier 4: Entry Level
+Thoughtful Ostrich,thoughtful-ostrich@example.com,Brazil,$95541,"['backend', 'cloud']",30,60,True,33.5,3,3,Tier 3: Promising Instructor-Developers
+Zealous,zealous-jellyfish@example.com,Brazil,$123294,"['backend', 'database']",85,80,False,55.75,8,4,Tier 2: Strong Developers
+Enthusiastic Buffalo,enthusiastic-buffalo@example.com,Sao Luis,$50893,"['backend', 'database', 'frontend']",75,70,False,52.75,7,3,Tier 2: Strong Developers
+Reliable Hamster,reliable-hamster@example.com,Esteio,$121482,"['backend', 'mobile', 'database', 'frontend']",50,40,False,39.5,7,2,Tier 3: Promising Developers
+Witty Snake,witty-snake@example.com,Kandy,$80418,"['backend', 'cloud', 'devops', 'frontend', 'database']",85,80,False,64.75,17,3,Tier 2: Strong Developers
+Hilarious Kangaroo,hilarious-kangaroo@example.com,Medellín,$80163,[],95,60,False,48.25,0,7,Tier 3: Promising Developers
+Cheerful Cat,cheerful-cat@example.com,Joinville,$90506,[],100,60,False,50.0,0,6,Tier 2: Strong Developers
+Enthusiastic Quokka,enthusiastic-quokka@example.com,Fremont,$91748,"['backend', 'data_science', 'database', 'frontend']",40,60,False,41.0,10,2,Tier 3: Promising Developers
+Brave Seal,brave-seal@example.com,Belo Horizonte,$74247,"['backend', 'database']",85,90,False,58.25,4,3,Tier 2: Strong Developers
+Incredible Octopus,incredible-octopus@example.com,Berlin,$46051,[],0,100,False,25.0,0,0,Tier 4: Entry Level
+Gentle Lion,gentle-lion@example.com,Bogotá,$70744,"['backend', 'data_science']",100,60,False,56.0,3,5,Tier 2: Strong Developers
+Spirited,spirited-yeti@example.com,Buenos Aires,$134084,"['backend', 'cloud']",35,40,False,28.25,4,2,Tier 4: Entry Level
+Imaginative,imaginative-hamster@example.com,Federal District,$117026,[],100,80,False,55.0,0,7,Tier 2: Strong Developers
+Unique Antelope,unique-antelope@example.com,Calgary,$122788,"['backend', 'data_science', 'frontend']",85,80,False,58.75,11,4,Tier 2: Strong Developers
+Delightful,delightful-cat@example.com,Canonsburg,$61355,"['backend', 'devops', 'data_science', 'frontend', 'database']",85,80,False,64.75,21,4,Tier 2: Strong Developers
+Sincere Monkey,sincere-monkey@example.com,United States,$74810,"['backend', 'cloud', 'devops', 'data_science', 'frontend', 'database']",55,70,False,54.75,17,4,Tier 2: Strong Developers
+Cheerful Urchin,cheerful-urchin@example.com,Sunbury-on-Thames,$93307,"['backend', 'database', 'frontend']",100,60,False,59.0,6,9,Tier 2: Strong Developers
+Kind Lemur,kind-lemur@example.com,Rio de Janeiro,$114579,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Playful Raccoon,playful-raccoon@example.com,Mokopane,$97434,[],0,70,False,17.5,0,0,Tier 4: Entry Level
+Clever Lion,clever-lion@example.com,Raleigh,$72232,"['backend', 'cloud', 'frontend']",100,80,False,64.0,16,4,Tier 2: Strong Developers
+Incredible Flamingo,incredible-flamingo@example.com,Hamilton,$94433,[],25,90,False,31.25,0,1,Tier 3: Promising Developers
+Witty Tiger,witty-tiger@example.com,,$91636,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Calm Xerus,calm-xerus@example.com,Argentina,$63362,"['backend', 'cloud']",100,80,False,61.0,4,7,Tier 2: Strong Developers
+Hopeful,hopeful-tapir@example.com,Lima,$138501,"['devops', 'backend', 'database', 'frontend']",100,0,False,47.0,5,6,Tier 3: Promising Developers
+Unique Jaguar,unique-jaguar@example.com,Bangladesh,$87008,['frontend'],25,40,False,21.75,1,1,Tier 4: Entry Level
+Delightful Monkey,delightful-monkey@example.com,US,$71429,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,18,4,Tier 2: Strong Developers
+,fearless-elephant@example.com,São José,$96306,"['backend', 'database', 'frontend']",100,0,False,44.0,6,6,Tier 3: Promising Developers
+Agile Tiger,agile-tiger@example.com,Kampala,$116241,['backend'],75,0,False,29.25,2,3,Tier 4: Entry Level
+Mischievous Yeti,mischievous-yeti@example.com,Godoy Cruz,$83713,['cloud'],80,60,False,46.0,1,3,Tier 3: Promising Developers
+Smart Jaguar,smart-jaguar@example.com,Santiago,$62844,"['backend', 'data_science', 'frontend']",100,60,False,59.0,8,5,Tier 2: Strong Developers
+Loyal Narwhal,loyal-narwhal@example.com,CABA,$116790,[],60,60,False,36.0,0,4,Tier 3: Promising Developers
+Radiant Iguana,radiant-iguana@example.com,Argentina,$49135,[],100,60,False,50.0,0,10,Tier 2: Strong Developers
+Courageous Quokka,courageous-quokka@example.com,Vietnam,$45662,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,12,4,Tier 2: Strong Developers
+Mighty Quokka,mighty-quokka@example.com,Mexico City,$93382,[],100,80,False,55.0,0,6,Tier 2: Strong Developers
+Playful Monkey,playful-monkey@example.com,United States,$61835,"['backend', 'database', 'cloud', 'data_science']",45,80,False,47.75,11,3,Tier 3: Promising Developers
+Mischievous,mischievous-penguin@example.com,Chicago,$120145,"['backend', 'database']",55,80,False,45.25,5,2,Tier 3: Promising Developers
+Fearless Monkey,fearless-monkey@example.com,Spain,$51463,"['backend', 'database', 'mobile', 'frontend']",75,60,False,53.25,16,3,Tier 2: Strong Developers
+,fearless-elephant@example.com,Blumenau,$133533,['backend'],50,60,False,35.5,1,2,Tier 3: Promising Developers
+Curious Unicorn,curious-unicorn@example.com,Hamilton,$108168,"['backend', 'cloud', 'data_science', 'frontend']",20,60,True,36.0,9,2,Tier 3: Promising Instructor-Developers
+Agile Manatee,agile-manatee@example.com,Brazil,$105508,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Thoughtful Xenops,thoughtful-xenops@example.com,United States,$137500,"['backend', 'database', 'cloud']",100,60,False,59.0,4,6,Tier 2: Strong Developers
+Enthusiastic Quokka,enthusiastic-quokka@example.com,US,$57376,"['backend', 'database', 'devops']",100,80,False,64.0,7,6,Tier 2: Strong Developers
+Zealous Dolphin,zealous-dolphin@example.com,Sorocaba,$125037,[],55,80,True,41.25,0,5,Tier 3: Promising Instructor-Developers
+Cheerful Zorse,cheerful-zorse@example.com,Chicago,$62106,"['backend', 'database', 'data_science', 'frontend']",45,80,False,47.75,7,3,Tier 3: Promising Developers
+Smart Chinchilla,smart-chinchilla@example.com,Spain,$66935,[],55,80,False,39.25,2,2,Tier 3: Promising Developers
+Smart Chinchilla,smart-chinchilla@example.com,Brazil,$49757,"['backend', 'cloud', 'frontend', 'database', 'mobile']",75,60,False,56.25,21,3,Tier 2: Strong Developers
+Curious Hedgehog,curious-hedgehog@example.com,Germany,$95036,[],70,60,False,39.5,0,3,Tier 3: Promising Developers
+Graceful Narwhal,graceful-narwhal@example.com,Ukraine,$74534,"['backend', 'frontend']",25,60,False,29.75,5,1,Tier 4: Entry Level
+Reliable Dolphin,reliable-dolphin@example.com,United States,$107376,"['backend', 'database']",80,60,False,49.0,6,3,Tier 3: Promising Developers
+Fearless Quokka,fearless-quokka@example.com,Brazil,$121321,"['devops', 'backend', 'cloud']",90,0,False,40.5,5,9,Tier 3: Promising Developers
+Playful Bear,playful-bear@example.com,San Miguel de Tucumán,$118483,"['backend', 'database', 'frontend']",60,60,False,45.0,8,3,Tier 3: Promising Developers
+Mischievous Flamingo,mischievous-flamingo@example.com,Monte Grande,$136538,['backend'],25,20,False,16.75,7,1,Tier 4: Entry Level
+Optimistic Quokka,optimistic-quokka@example.com,Campinas,$93641,"['backend', 'database', 'frontend']",35,70,False,38.75,6,2,Tier 3: Promising Developers
+Loyal Chinchilla,loyal-chinchilla@example.com,Buenos Aires,$140676,"['backend', 'database', 'frontend']",50,60,False,41.5,11,2,Tier 3: Promising Developers
+Friendly Alligator,friendly-alligator@example.com,Brazil,$138372,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Gentle Yak,gentle-yak@example.com,CABA,$99015,[],80,0,False,28.0,2,4,Tier 4: Entry Level
+Magical Antelope,magical-antelope@example.com,Babolsar,$48807,"['backend', 'database', 'cloud', 'data_science']",75,80,False,58.25,9,3,Tier 2: Strong Developers
+Lively Manatee,lively-manatee@example.com,Joinville,$92732,['backend'],50,60,False,35.5,1,2,Tier 3: Promising Developers
+Clever Quail,clever-quail@example.com,Spain,$64059,[],100,60,False,50.0,1,6,Tier 2: Strong Developers
+Eager Xerus,eager-xerus@example.com,Argentina,$70092,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,14,8,Tier 2: Strong Developers
+Loyal Yak,loyal-yak@example.com,Spain,$99192,[],100,60,False,50.0,0,6,Tier 2: Strong Developers
+Graceful Elephant,graceful-elephant@example.com,Brazil,$126631,[],35,60,False,27.25,0,2,Tier 4: Entry Level
+Optimistic Penguin,optimistic-penguin@example.com,Pakistan,$78456,[],25,60,False,23.75,1,1,Tier 4: Entry Level
+Friendly Tapir,friendly-tapir@example.com,Egypt,$90512,['backend'],50,60,False,35.5,3,2,Tier 3: Promising Developers
+Intelligent Octopus,intelligent-octopus@example.com,Divinopolis,$63904,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Trustworthy,trustworthy-bear@example.com,Brazil,$99163,"['backend', 'cloud', 'frontend', 'database', 'mobile']",50,60,False,47.5,16,2,Tier 3: Promising Developers
+Incredible Yak,incredible-yak@example.com,Olinda,$89406,"['backend', 'cloud', 'data_science', 'frontend', 'mobile']",85,60,True,61.75,11,4,Tier 2: Strong Instructor-Developers
+Hopeful Zebra,hopeful-zebra@example.com,Brazil,$113143,[],25,40,False,18.75,0,1,Tier 4: Entry Level
+Graceful,graceful-unicorn@example.com,United States,$100774,[],0,80,False,20.0,0,0,Tier 4: Entry Level
+Vibrant Monkey,vibrant-monkey@example.com,Kirkland,$128279,"['backend', 'database', 'cloud', 'frontend']",50,70,False,47.0,6,2,Tier 3: Promising Developers
+Strong Lion,strong-lion@example.com,Mauritius,$141695,"['backend', 'frontend']",50,0,False,23.5,9,2,Tier 4: Entry Level
+Imaginative,imaginative-zebra@example.com,Atlanta,$89896,"['backend', 'database', 'data_science', 'frontend']",50,90,False,52.0,18,2,Tier 2: Strong Developers
+Playful Quokka,playful-quokka@example.com,Brazil,$58667,"['backend', 'cloud', 'database', 'frontend']",80,80,False,60.0,6,5,Tier 2: Strong Developers
+Spirited Penguin,spirited-penguin@example.com,Brazil,$130167,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Spirited Ibex,spirited-ibex@example.com,Canada,$63648,"['backend', 'database', 'frontend']",100,60,False,59.0,4,7,Tier 2: Strong Developers
+Hopeful Zebra,hopeful-zebra@example.com,Bloomington,$114537,"['backend', 'cloud', 'devops', 'frontend', 'database']",75,90,False,63.75,12,3,Tier 2: Strong Developers
+Quick Raccoon,quick-raccoon@example.com,Pakistan,$135824,"['devops', 'database', 'cloud']",100,80,False,64.0,6,5,Tier 2: Strong Developers
+Thoughtful Tiger,thoughtful-tiger@example.com,United States,$114826,[],100,100,False,60.0,0,5,Tier 2: Strong Developers
+Happy Yeti,happy-yeti@example.com,Romania,$62621,"['backend', 'mobile', 'frontend']",50,60,False,41.5,7,2,Tier 3: Promising Developers
+Graceful Yeti,graceful-yeti@example.com,Fredericton,$131915,"['backend', 'database', 'frontend']",75,80,False,55.25,4,3,Tier 2: Strong Developers
+Spirited,spirited-jellyfish@example.com,Pakistan,$132949,"['backend', 'cloud', 'data_science', 'frontend', 'database']",80,60,False,58.0,15,3,Tier 2: Strong Developers
+Vibrant,vibrant-jellyfish@example.com,Guayaquil,$136939,[],30,100,False,35.5,0,3,Tier 3: Promising Developers
+Mischievous Platypus,mischievous-platypus@example.com,Valparaíso de Goiás,$114256,['backend'],35,60,False,30.25,3,2,Tier 3: Promising Developers
+Zealous,zealous-lion@example.com,Bratislava,$59688,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,27,5,Tier 2: Strong Developers
+Loyal Quokka,loyal-quokka@example.com,Canada,$101373,"['backend', 'cloud', 'devops', 'frontend', 'database']",60,60,False,51.0,8,3,Tier 2: Strong Developers
+Brave Yeti,brave-yeti@example.com,Mexico,$81727,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Curious Quokka,curious-quokka@example.com,Benalmádena,$119417,['backend'],75,60,False,44.25,8,4,Tier 3: Promising Developers
+Gentle Tiger,gentle-tiger@example.com,New York City,$100069,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,90,False,72.5,18,4,Tier 1: Elite Developers
+Energetic Buffalo,energetic-buffalo@example.com,Brazil,$48423,"['backend', 'cloud', 'data_science', 'frontend', 'database']",85,80,False,64.75,8,4,Tier 2: Strong Developers
+Strong Yak,strong-yak@example.com,Porto Alegre,$137752,[],70,80,False,44.5,0,4,Tier 3: Promising Developers
+Happy Bear,happy-bear@example.com,Lima,$138937,[],30,80,False,30.5,0,3,Tier 3: Promising Developers
+Courageous Ostrich,courageous-ostrich@example.com,India`,$87606,['data_science'],70,0,False,27.5,5,4,Tier 4: Entry Level
+Cheerful Cat,cheerful-cat@example.com,Dhaka,$133541,"['backend', 'database', 'frontend']",75,60,False,50.25,13,3,Tier 2: Strong Developers
+Friendly Platypus,friendly-platypus@example.com,Germany,$120316,"['backend', 'cloud', 'frontend']",35,60,False,36.25,10,2,Tier 3: Promising Developers
+Curious Dolphin,curious-dolphin@example.com,New York,$61994,"['backend', 'data_science', 'database']",70,100,False,58.5,7,5,Tier 2: Strong Developers
+Agile Tapir,agile-tapir@example.com,Peru,$113065,"['backend', 'frontend']",0,0,False,6.0,4,0,Tier 4: Entry Level
+Magical Rabbit,magical-rabbit@example.com,Brazil,$127751,"['backend', 'mobile']",50,60,False,38.5,4,2,Tier 3: Promising Developers
+Loyal Emu,loyal-emu@example.com,Brasil,$114288,"['backend', 'data_science']",10,0,False,9.5,4,1,Tier 4: Entry Level
+,energetic-tapir@example.com,San Diego,$115045,[],40,100,False,39.0,0,4,Tier 3: Promising Developers
+Mischievous Urchin,mischievous-urchin@example.com,Italy,$103916,[],30,80,True,32.5,0,3,Tier 3: Promising Instructor-Developers
+Optimistic Lemur,optimistic-lemur@example.com,Colombia,$113826,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,7,6,Tier 2: Strong Developers
+Vibrant Unicorn,vibrant-unicorn@example.com,Canada,$121482,[],50,60,False,32.5,0,2,Tier 3: Promising Developers
+Courageous Koala,courageous-koala@example.com,Ribeirão Pires,$86614,"['backend', 'database', 'frontend']",100,80,False,64.0,9,9,Tier 2: Strong Developers
+Mighty Raccoon,mighty-raccoon@example.com,Argentina,$66900,[],60,60,False,36.0,0,6,Tier 3: Promising Developers
+Spirited Xerus,spirited-xerus@example.com,Mexico,$133681,[],75,60,False,41.25,0,3,Tier 3: Promising Developers
+Vibrant Dog,vibrant-dog@example.com,Rio Cuarto,$127432,"['backend', 'database']",75,40,False,42.25,4,3,Tier 3: Promising Developers
+Strong,strong-iguana@example.com,Juiz de Fora,$117351,[],0,0,False,0.0,0,0,Tier 4: Entry Level
+Brave Quokka,brave-quokka@example.com,Spain,$60551,"['backend', 'frontend']",25,60,False,29.75,5,1,Tier 4: Entry Level
+Happy Tapir,happy-tapir@example.com,Brazil,$76774,"['backend', 'database', 'cloud', 'frontend']",100,60,False,62.0,14,4,Tier 2: Strong Developers
+Happy Ibex,happy-ibex@example.com,Montenegro,$141926,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,15,4,Tier 2: Strong Developers
+Sassy Cat,sassy-cat@example.com,Alberta,$88188,[],85,80,False,49.75,0,4,Tier 3: Promising Developers
+Loyal,loyal-seal@example.com,Goiânia,$71669,['backend'],100,60,False,53.0,2,6,Tier 2: Strong Developers
+Kind Yak,kind-yak@example.com,United States,$46332,"['backend', 'cloud', 'devops', 'data_science', 'frontend']",90,90,False,69.0,17,4,Tier 2: Strong Developers
+Quick Dog,quick-dog@example.com,Argentina,$138982,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Kind Tiger,kind-tiger@example.com,São Paulo,$71418,[],45,80,False,35.75,0,3,Tier 3: Promising Developers
+Zealous Dog,zealous-dog@example.com,Buenos Aires,$83084,"['backend', 'cloud', 'devops', 'data_science', 'frontend', 'database']",100,70,False,70.5,27,6,Tier 1: Elite Developers
+,imaginative-ibex@example.com,Germany,$72802,"['backend', 'database']",95,80,False,59.25,4,4,Tier 2: Strong Developers
+Thoughtful Manatee,thoughtful-manatee@example.com,United States,$45776,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,90,False,72.5,8,5,Tier 1: Elite Developers
+Curious Goat,curious-goat@example.com,Brooklyn,$77621,"['backend', 'database', 'frontend']",75,40,False,45.25,7,3,Tier 3: Promising Developers
+Eager Elephant,eager-elephant@example.com,Brazil,$92637,[],100,80,False,55.0,1,5,Tier 2: Strong Developers
+Mighty Unicorn,mighty-unicorn@example.com,United States,$74025,[],100,100,False,60.0,2,5,Tier 2: Strong Developers
+Spirited,spirited-antelope@example.com,Rio Cuarto,$60421,['backend'],0,40,False,13.0,2,0,Tier 4: Entry Level
+Lively,lively-iguana@example.com,Salto,$140161,[],25,60,False,23.75,0,2,Tier 4: Entry Level
+Graceful Ibex,graceful-ibex@example.com,Konstanz,$83842,"['devops', 'cloud']",100,60,False,56.0,9,6,Tier 2: Strong Developers
+Vibrant Hedgehog,vibrant-hedgehog@example.com,Uruguay,$84622,[],100,60,False,50.0,0,7,Tier 2: Strong Developers
+Strong Xenops,strong-xenops@example.com,United States,$107151,[],50,80,False,37.5,0,2,Tier 3: Promising Developers
+Intelligent Kangaroo,intelligent-kangaroo@example.com,United States,$54926,[],30,80,False,30.5,0,1,Tier 3: Promising Developers
+Trustworthy Narwhal,trustworthy-narwhal@example.com,Pueblo Nuevo,$77615,[],80,80,False,48.0,2,4,Tier 3: Promising Developers
+Sassy Quail,sassy-quail@example.com,Fort Smith,$73070,"['backend', 'cloud', 'devops', 'frontend', 'database']",50,80,False,52.5,15,2,Tier 2: Strong Developers
+Eager Viper,eager-viper@example.com,Buenos Aires,$83749,"['backend', 'database', 'cloud', 'frontend']",0,0,False,12.0,15,0,Tier 4: Entry Level
+Witty Rabbit,witty-rabbit@example.com,Brazil,$108901,"['backend', 'data_science', 'frontend']",35,60,False,36.25,7,2,Tier 3: Promising Developers
+Energetic Fox,energetic-fox@example.com,Alexandria,$80908,"['backend', 'database', 'mobile', 'frontend']",35,60,False,39.25,12,2,Tier 3: Promising Developers
+Mighty Urchin,mighty-urchin@example.com,Austin,$140042,['frontend'],20,60,False,25.0,2,2,Tier 4: Entry Level
+Hopeful Fox,hopeful-fox@example.com,Brazil,$129914,['cloud'],85,60,False,47.75,3,4,Tier 3: Promising Developers
+Quick,quick-seal@example.com,Bogotá,$89755,"['cloud', 'data_science']",100,90,True,65.5,2,7,Tier 2: Strong Instructor-Developers
+Strong Elephant,strong-elephant@example.com,Colombo,$99219,['backend'],25,40,False,21.75,3,1,Tier 4: Entry Level
+Incredible Yak,incredible-yak@example.com,United States,$122364,"['backend', 'cloud', 'data_science']",25,60,False,32.75,6,1,Tier 3: Promising Developers
+Adorable Platypus,adorable-platypus@example.com,Olavarría,$72214,[],30,40,False,20.5,0,3,Tier 4: Entry Level
+,cheerful-kangaroo@example.com,Brazil,$135118,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Thoughtful Unicorn,thoughtful-unicorn@example.com,Asunción,$106438,"['data_science', 'backend', 'database', 'frontend']",45,60,False,42.75,9,3,Tier 3: Promising Developers
+Hilarious Goat,hilarious-goat@example.com,Pontevedra,$107686,[],100,80,False,55.0,1,4,Tier 2: Strong Developers
+Mighty Jaguar,mighty-jaguar@example.com,Colombo,$92944,"['backend', 'cloud', 'database', 'frontend']",55,80,False,51.25,7,2,Tier 2: Strong Developers
+Strong Antelope,strong-antelope@example.com,Brazil,$86044,"['backend', 'frontend']",100,60,False,56.0,7,4,Tier 2: Strong Developers
+Graceful Raccoon,graceful-raccoon@example.com,Austin,$115517,[],95,80,False,53.25,0,4,Tier 2: Strong Developers
+Adorable Tiger,adorable-tiger@example.com,,$101606,[],0,0,False,0.0,0,0,Tier 4: Entry Level
+Noble Zorse,noble-zorse@example.com,Mexico,$123530,[],70,60,False,39.5,0,3,Tier 3: Promising Developers
+Delightful Emu,delightful-emu@example.com,Canada,$138664,['backend'],100,80,False,58.0,2,5,Tier 2: Strong Developers
+Calm Cat,calm-cat@example.com,Santo Domingo Este,$121757,[],30,20,False,15.5,0,1,Tier 4: Entry Level
+Hopeful Tiger,hopeful-tiger@example.com,Costa Rica,$49612,"['backend', 'frontend']",50,60,False,38.5,4,2,Tier 3: Promising Developers
+Fearless Emu,fearless-emu@example.com,Brazil,$104386,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Kind Ibex,kind-ibex@example.com,Araras,$91992,"['backend', 'database', 'cloud']",100,60,False,59.0,7,5,Tier 2: Strong Developers
+Trustworthy Alligator,trustworthy-alligator@example.com,Chile,$139755,[],80,100,False,53.0,0,6,Tier 2: Strong Developers
+Clever Yak,clever-yak@example.com,Milton Keynes,$142296,['backend'],100,80,False,58.0,6,6,Tier 2: Strong Developers
+Calm Viper,calm-viper@example.com,Buenos Aires,$83626,[],50,40,False,27.5,0,2,Tier 4: Entry Level
+Magical Snake,magical-snake@example.com,Brazil,$124059,"['backend', 'database', 'frontend']",55,80,False,48.25,8,2,Tier 3: Promising Developers
+Brave Alligator,brave-alligator@example.com,Canada,$89472,"['backend', 'cloud', 'devops', 'frontend', 'database']",85,80,False,64.75,12,3,Tier 2: Strong Developers
+Incredible,incredible-giraffe@example.com,Brazil,$83654,[],85,80,False,49.75,0,4,Tier 3: Promising Developers
+Trustworthy Chinchilla,trustworthy-chinchilla@example.com,Warsaw,$56163,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,15,6,Tier 2: Strong Developers
+Delightful,delightful-alligator@example.com,Brazil,$62170,[],75,60,False,41.25,0,3,Tier 3: Promising Developers
+Vibrant Jellyfish,vibrant-jellyfish@example.com,United States,$67148,"['backend', 'database']",90,60,False,52.5,5,4,Tier 2: Strong Developers
+Clever Dog,clever-dog@example.com,San Juan de Miraflores,$111980,[],50,60,False,32.5,0,3,Tier 3: Promising Developers
+Curious Lemur,curious-lemur@example.com,Brazil,$84701,[],85,0,False,29.749999999999996,2,4,Tier 4: Entry Level
+Quick,quick-yeti@example.com,Mexico,$86899,"['backend', 'data_science']",20,60,False,28.0,6,2,Tier 4: Entry Level
+Vibrant Zorse,vibrant-zorse@example.com,Argentina,$60393,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Agile Tapir,agile-tapir@example.com,Itajaí,$103369,[],40,70,False,31.5,0,4,Tier 3: Promising Developers
+Quick Narwhal,quick-narwhal@example.com,Sao Paulo,$114045,['backend'],100,60,False,53.0,2,8,Tier 2: Strong Developers
+Curious Flamingo,curious-flamingo@example.com,New York,$52954,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,90,False,72.5,15,6,Tier 1: Elite Developers
+Daring,daring-walrus@example.com,Croatia,$130644,['frontend'],55,80,False,42.25,2,2,Tier 3: Promising Developers
+Adorable Cat,adorable-cat@example.com,Quebec,$125111,[],55,60,False,34.25,0,2,Tier 3: Promising Developers
+Vibrant Jaguar,vibrant-jaguar@example.com,Hermosillo,$85260,"['backend', 'cloud', 'database', 'frontend']",100,70,False,64.5,13,9,Tier 2: Strong Developers
+Playful Zebra,playful-zebra@example.com,Brasília,$125339,[],30,0,False,10.5,0,1,Tier 4: Entry Level
+Calm Fox,calm-fox@example.com,Canada,$102784,"['backend', 'cloud', 'database', 'frontend']",100,40,False,57.0,14,5,Tier 2: Strong Developers
+Noble Unicorn,noble-unicorn@example.com,Brasil,$109342,"['backend', 'frontend']",75,40,False,42.25,2,3,Tier 3: Promising Developers
+Sincere Quail,sincere-quail@example.com,Sao Paulo,$127234,"['backend', 'database', 'cloud', 'frontend']",80,80,False,60.0,9,3,Tier 2: Strong Developers
+Happy Tapir,happy-tapir@example.com,Kuala Lumpur,$82020,"['backend', 'cloud', 'frontend']",75,60,False,50.25,9,3,Tier 2: Strong Developers
+Energetic Kangaroo,energetic-kangaroo@example.com,Peru,$79313,['mobile'],100,60,False,53.0,1,7,Tier 2: Strong Developers
+Energetic Goat,energetic-goat@example.com,Colombia,$94338,['frontend'],75,80,False,49.25,1,3,Tier 3: Promising Developers
+Gentle Rabbit,gentle-rabbit@example.com,United States,$56928,['backend'],25,0,False,11.75,1,1,Tier 4: Entry Level
+Vibrant Koala,vibrant-koala@example.com,Brazil,$137973,"['backend', 'data_science']",100,60,False,56.0,5,4,Tier 2: Strong Developers
+Gentle,gentle-viper@example.com,Astoria,$56154,[],30,80,True,32.5,0,3,Tier 3: Promising Instructor-Developers
+Friendly Zorse,friendly-zorse@example.com,Rio de Janeiro,$48783,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Unique Kangaroo,unique-kangaroo@example.com,Brazil,$129041,"['backend', 'frontend']",75,60,False,47.25,8,3,Tier 3: Promising Developers
+Lively Koala,lively-koala@example.com,Australia,$95147,"['backend', 'cloud', 'devops', 'frontend', 'database']",80,80,False,63.0,14,3,Tier 2: Strong Developers
+Intelligent Zorse,intelligent-zorse@example.com,Brazil,$100452,['database'],100,70,False,55.5,3,4,Tier 2: Strong Developers
+Talented Ostrich,talented-ostrich@example.com,Pakistan,$56160,['mobile'],100,60,False,53.0,1,5,Tier 2: Strong Developers
+Vibrant Zorse,vibrant-zorse@example.com,United States,$114746,"['backend', 'database', 'frontend']",50,80,False,46.5,5,2,Tier 3: Promising Developers
+Loyal Rabbit,loyal-rabbit@example.com,Argentina,$106516,"['backend', 'cloud', 'data_science', 'frontend', 'database']",90,80,False,66.5,18,3,Tier 2: Strong Developers
+,smart-tiger@example.com,Ha Noi,$113346,[],60,60,False,36.0,0,4,Tier 3: Promising Developers
+Reliable Buffalo,reliable-buffalo@example.com,,$71832,"['backend', 'frontend']",25,0,False,14.75,5,1,Tier 4: Entry Level
+,joyful-tapir@example.com,Brazil,$115099,['backend'],95,60,False,51.25,1,5,Tier 2: Strong Developers
+Sassy Urchin,sassy-urchin@example.com,Brazil,$139067,[],100,80,False,55.0,0,8,Tier 2: Strong Developers
+,clever-urchin@example.com,Bengaluru,$138418,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Sincere Seal,sincere-seal@example.com,Brazil,$104426,"['data_science', 'backend', 'database']",45,40,False,34.75,6,3,Tier 3: Promising Developers
+Brave Lemur,brave-lemur@example.com,United States,$88405,[],60,100,False,46.0,0,4,Tier 3: Promising Developers
+Daring Walrus,daring-walrus@example.com,Chisinau,$130886,[],25,60,False,23.75,0,1,Tier 4: Entry Level
+Thoughtful,thoughtful-raccoon@example.com,Uruguay,$71232,[],40,60,False,29.0,0,4,Tier 4: Entry Level
+Loyal,loyal-penguin@example.com,United States,$57568,"['backend', 'frontend']",100,80,False,61.0,8,5,Tier 2: Strong Developers
+Agile Ostrich,agile-ostrich@example.com,Sydney,$100237,"['backend', 'database', 'mobile', 'frontend']",75,60,False,53.25,8,3,Tier 2: Strong Developers
+Mischievous Giraffe,mischievous-giraffe@example.com,Santa Mônica,$56559,"['backend', 'mobile', 'frontend']",50,60,False,41.5,5,2,Tier 3: Promising Developers
+Zealous Chinchilla,zealous-chinchilla@example.com,Poland,$112841,[],30,80,False,30.5,0,3,Tier 3: Promising Developers
+Hopeful Yak,hopeful-yak@example.com,Guelph,$100030,[],75,80,False,46.25,0,4,Tier 3: Promising Developers
+Incredible Snake,incredible-snake@example.com,United States,$69051,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,80,False,70.0,22,4,Tier 1: Elite Developers
+Zealous Tiger,zealous-tiger@example.com,Denver,$54158,[],100,30,False,42.5,0,8,Tier 3: Promising Developers
+Quick Kangaroo,quick-kangaroo@example.com,Goiana,$90800,"['devops', 'backend', 'cloud']",50,80,False,46.5,8,2,Tier 3: Promising Developers
+Noble Lemur,noble-lemur@example.com,Lomas de Zamora,$129956,"['database', 'cloud']",20,60,False,28.0,6,2,Tier 4: Entry Level
+Mischievous Emu,mischievous-emu@example.com,Lahore,$48434,"['backend', 'frontend']",50,60,False,38.5,6,2,Tier 3: Promising Developers
+Incredible Hedgehog,incredible-hedgehog@example.com,Canada,$143239,"['backend', 'database', 'frontend']",35,80,False,41.25,10,2,Tier 3: Promising Developers
+Daring Viper,daring-viper@example.com,Costa Rica,$88901,[],30,80,False,30.5,0,3,Tier 3: Promising Developers
+Courageous Narwhal,courageous-narwhal@example.com,,$76141,"['cloud', 'data_science']",30,0,False,16.5,6,1,Tier 4: Entry Level
+Calm Flamingo,calm-flamingo@example.com,,$136743,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Curious Snake,curious-snake@example.com,Brazil,$48564,[],80,20,False,33.0,0,3,Tier 3: Promising Developers
+,intelligent-viper@example.com,Argentina,$51018,[],60,100,True,48.0,0,3,Tier 3: Promising Instructor-Developers
+Trustworthy Hamster,trustworthy-hamster@example.com,Chicago,$140212,[],40,60,False,29.0,1,4,Tier 4: Entry Level
+,energetic-quail@example.com,Tallinn,$53755,[],100,60,False,50.0,0,8,Tier 2: Strong Developers
+,optimistic-koala@example.com,Virginia,$97096,"['backend', 'cloud', 'frontend']",50,90,False,49.0,10,2,Tier 3: Promising Developers
+Mighty Viper,mighty-viper@example.com,Brazil,$73335,['data_science'],75,60,False,44.25,3,3,Tier 3: Promising Developers
+Gentle Jellyfish,gentle-jellyfish@example.com,Argentina,$65966,"['backend', 'cloud', 'frontend']",60,0,False,30.0,9,3,Tier 3: Promising Developers
+Joyful Urchin,joyful-urchin@example.com,Lagos,$101800,"['mobile', 'frontend']",60,60,False,42.0,5,3,Tier 3: Promising Developers
+Imaginative Ostrich,imaginative-ostrich@example.com,Mexico,$125861,"['backend', 'database', 'frontend']",60,60,False,45.0,5,3,Tier 3: Promising Developers
+Calm Fox,calm-fox@example.com,Romania,$141633,"['backend', 'cloud', 'database', 'frontend']",75,0,False,38.25,9,3,Tier 3: Promising Developers
+Spirited Cat,spirited-cat@example.com,Bangladesh,$139443,"['backend', 'database', 'frontend']",25,60,False,32.75,6,1,Tier 3: Promising Developers
+Courageous Newt,courageous-newt@example.com,Belo Horizonte,$61622,[],100,20,False,40.0,0,8,Tier 3: Promising Developers
+Courageous Jaguar,courageous-jaguar@example.com,Goiânia,$83487,[],75,80,True,48.25,0,6,Tier 3: Promising Instructor-Developers
+Calm Octopus,calm-octopus@example.com,Madison,$136774,"['backend', 'data_science']",100,80,True,63.0,5,8,Tier 2: Strong Instructor-Developers
+Sincere Monkey,sincere-monkey@example.com,Germany,$71489,"['backend', 'cloud', 'frontend']",100,60,False,59.0,13,5,Tier 2: Strong Developers
+Trustworthy Quokka,trustworthy-quokka@example.com,Dhaka,$115867,['frontend'],80,0,False,31.0,1,3,Tier 3: Promising Developers
+Optimistic Ostrich,optimistic-ostrich@example.com,Canada,$101673,"['devops', 'backend', 'frontend']",85,60,False,53.75,7,3,Tier 2: Strong Developers
+Sassy Lemur,sassy-lemur@example.com,Dhaka,$120281,"['backend', 'database', 'frontend']",75,60,False,50.25,8,3,Tier 2: Strong Developers
+Hilarious Hamster,hilarious-hamster@example.com,Germany,$62080,"['backend', 'database', 'frontend']",40,60,False,38.0,11,2,Tier 3: Promising Developers
+Courageous Lemur,courageous-lemur@example.com,Sao Paulo,$85122,"['backend', 'database', 'frontend']",100,70,False,61.5,6,5,Tier 2: Strong Developers
+Agile Tapir,agile-tapir@example.com,Maracay,$81978,"['backend', 'frontend']",75,60,False,47.25,6,3,Tier 3: Promising Developers
+Noble Goat,noble-goat@example.com,United States,$100940,[],50,0,False,17.5,0,5,Tier 4: Entry Level
+Strong Quail,strong-quail@example.com,Toronto,$48172,"['backend', 'database', 'frontend']",100,60,False,59.0,6,5,Tier 2: Strong Developers
+Curious Giraffe,curious-giraffe@example.com,Antiguo Cuscatlán,$64348,[],70,80,False,44.5,0,5,Tier 3: Promising Developers
+Mischievous Elephant,mischievous-elephant@example.com,Turkey,$87188,[],40,90,False,36.5,0,3,Tier 3: Promising Developers
+Strong Jaguar,strong-jaguar@example.com,Argentina,$107464,[],20,0,False,7.0,0,2,Tier 4: Entry Level
+Enthusiastic Lemur,enthusiastic-lemur@example.com,Mazatlán,$51343,"['backend', 'frontend']",35,60,True,35.25,3,2,Tier 3: Promising Instructor-Developers
+Witty Cat,witty-cat@example.com,Texas,$81796,[],70,80,False,44.5,0,3,Tier 3: Promising Developers
+Fearless Viper,fearless-viper@example.com,Boston,$136110,"['backend', 'database', 'cloud', 'mobile']",85,80,False,61.75,13,4,Tier 2: Strong Developers
+Adorable Monkey,adorable-monkey@example.com,Santo Andre,$94696,[],75,20,False,31.25,0,6,Tier 3: Promising Developers
+Kind Fox,kind-fox@example.com,United States,$95094,[],45,60,False,30.75,0,3,Tier 3: Promising Developers
+Hopeful Platypus,hopeful-platypus@example.com,Pakistan,$83203,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",100,60,False,68.0,19,4,Tier 2: Strong Developers
+Friendly Walrus,friendly-walrus@example.com,Bulgaria,$95468,['frontend'],35,60,True,32.25,1,2,Tier 3: Promising Instructor-Developers
+Optimistic,optimistic-elephant@example.com,San Sebastian de los Reyes,$111153,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,11,7,Tier 2: Strong Developers
+Spirited Buffalo,spirited-buffalo@example.com,Brazil,$141334,"['backend', 'data_science']",30,60,False,31.5,3,3,Tier 3: Promising Developers
+Eager Raccoon,eager-raccoon@example.com,Berlin,$84266,"['devops', 'backend', 'cloud', 'database']",90,60,False,58.5,7,4,Tier 2: Strong Developers
+Kind,kind-elephant@example.com,Buenos Aires,$52916,[],20,0,True,9.0,0,2,Tier 4: Entry Level
+Energetic Seal,energetic-seal@example.com,Brazil,$86564,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Optimistic Xenops,optimistic-xenops@example.com,Bangladesh,$47037,"['devops', 'backend', 'frontend']",100,60,False,59.0,9,5,Tier 2: Strong Developers
+Unique Hedgehog,unique-hedgehog@example.com,Greece,$104842,"['backend', 'database', 'frontend']",85,100,False,63.75,13,3,Tier 2: Strong Developers
+Playful Yeti,playful-yeti@example.com,Haíti,$128674,[],10,80,False,23.5,0,1,Tier 4: Entry Level
+Intelligent Octopus,intelligent-octopus@example.com,Brazil,$80738,[],50,90,False,40.0,0,5,Tier 3: Promising Developers
+Clever Kangaroo,clever-kangaroo@example.com,São Paulo,$138191,"['backend', 'frontend']",35,40,False,28.25,4,2,Tier 4: Entry Level
+Incredible Flamingo,incredible-flamingo@example.com,Cairo,$117941,"['backend', 'data_science', 'frontend']",60,60,True,47.0,13,3,Tier 3: Promising Instructor-Developers
+Happy Jaguar,happy-jaguar@example.com,Curitiba,$139989,['backend'],100,60,False,53.0,4,6,Tier 2: Strong Developers
+Talented Lemur,talented-lemur@example.com,Ribeirao Preto,$74259,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Trustworthy,trustworthy-ibex@example.com,Dhaka,$116798,"['backend', 'database', 'frontend']",70,80,False,53.5,5,4,Tier 2: Strong Developers
+Hopeful,hopeful-hedgehog@example.com,Houston,$66628,[],80,60,False,43.0,0,6,Tier 3: Promising Developers
+Adorable Unicorn,adorable-unicorn@example.com,Jordan,$77463,"['backend', 'cloud', 'frontend', 'database', 'mobile']",100,60,False,65.0,11,4,Tier 2: Strong Developers
+Lively Xenops,lively-xenops@example.com,United States,$108609,[],50,100,False,42.5,1,3,Tier 3: Promising Developers
+Hilarious,hilarious-yak@example.com,Temple,$52736,[],35,40,False,22.25,0,2,Tier 4: Entry Level
+Curious Rabbit,curious-rabbit@example.com,Jersey City,$90426,"['backend', 'database', 'frontend']",50,80,False,46.5,9,2,Tier 3: Promising Developers
+Curious Newt,curious-newt@example.com,Canada,$83423,"['backend', 'cloud']",100,90,False,63.5,8,6,Tier 2: Strong Developers
+Reliable,reliable-zorse@example.com,Brazil,$105772,"['backend', 'database', 'mobile', 'frontend']",100,60,False,62.0,15,4,Tier 2: Strong Developers
+Smart Raccoon,smart-raccoon@example.com,Canada,$75768,[],35,100,False,37.25,0,2,Tier 3: Promising Developers
+Adorable Zebra,adorable-zebra@example.com,United States,$134247,[],80,80,False,48.0,0,4,Tier 3: Promising Developers
+Mischievous Seal,mischievous-seal@example.com,Colombia,$110943,[],65,80,True,44.75,0,5,Tier 3: Promising Instructor-Developers
+Sincere,sincere-tapir@example.com,Tempe,$118894,"['backend', 'cloud', 'database', 'frontend']",65,90,False,57.25,12,3,Tier 2: Strong Developers
+Calm Zebra,calm-zebra@example.com,Saenz Peña,$133000,[],35,60,True,29.25,0,2,Tier 4: Entry Level
+Brave Unicorn,brave-unicorn@example.com,Cumming,$93827,[],45,100,False,40.75,0,3,Tier 3: Promising Developers
+Optimistic Elephant,optimistic-elephant@example.com,Colombia,$102953,"['backend', 'database', 'cloud', 'frontend']",100,60,False,62.0,5,7,Tier 2: Strong Developers
+,hopeful-flamingo@example.com,Charlottesville,$129664,"['backend', 'cloud']",90,90,False,60.0,4,3,Tier 2: Strong Developers
+Clever Xerus,clever-xerus@example.com,Argentina,$48338,"['backend', 'cloud', 'frontend', 'database', 'mobile']",25,60,False,38.75,9,1,Tier 3: Promising Developers
+Sassy,sassy-rabbit@example.com,Ribeirão Preto,$108655,['backend'],85,60,False,47.75,1,4,Tier 3: Promising Developers
+Zealous Cat,zealous-cat@example.com,Egypt,$131601,[],100,60,False,50.0,0,5,Tier 2: Strong Developers
+Enthusiastic Ibex,enthusiastic-ibex@example.com,Argentina,$80899,"['database', 'cloud']",100,60,False,56.0,2,4,Tier 2: Strong Developers
+Magical Dolphin,magical-dolphin@example.com,Brazil,$58827,"['backend', 'frontend']",0,40,False,16.0,3,0,Tier 4: Entry Level
+Fearless Xerus,fearless-xerus@example.com,Egypt,$140809,"['data_science', 'backend', 'database', 'frontend']",100,60,False,62.0,8,4,Tier 2: Strong Developers
+Spirited Buffalo,spirited-buffalo@example.com,Tacna,$142008,"['devops', 'backend', 'cloud', 'database']",100,60,False,62.0,12,9,Tier 2: Strong Developers
+Lively Lion,lively-lion@example.com,Brazil,$67178,['backend'],100,60,False,53.0,2,5,Tier 2: Strong Developers
+Fearless Ostrich,fearless-ostrich@example.com,Sta Fe,$52821,"['backend', 'mobile', 'frontend']",95,60,False,57.25,8,5,Tier 2: Strong Developers
+Hilarious Buffalo,hilarious-buffalo@example.com,Italy,$114751,[],100,0,False,35.0,0,4,Tier 3: Promising Developers
+Smart Quokka,smart-quokka@example.com,Montenegro,$72923,"['backend', 'cloud', 'database', 'frontend']",100,80,False,67.0,14,8,Tier 2: Strong Developers
+Fearless Dolphin,fearless-dolphin@example.com,Aix-en-Provence,$116505,[],80,100,True,55.0,0,5,Tier 2: Strong Instructor-Developers
+Optimistic Lemur,optimistic-lemur@example.com,Germany,$116168,"['backend', 'cloud']",100,60,False,56.0,4,5,Tier 2: Strong Developers
+Imaginative Dog,imaginative-dog@example.com,Canada,$124665,"['backend', 'cloud', 'data_science', 'frontend', 'database']",75,70,False,58.75,15,3,Tier 2: Strong Developers
+Happy Iguana,happy-iguana@example.com,Artesia,$78012,"['backend', 'database', 'frontend']",55,70,False,45.75,11,2,Tier 3: Promising Developers
+Noble Buffalo,noble-buffalo@example.com,Delta,$88150,[],60,60,False,36.0,0,3,Tier 3: Promising Developers
+Courageous Goat,courageous-goat@example.com,Renton,$94286,"['backend', 'cloud', 'frontend']",100,80,False,64.0,14,7,Tier 2: Strong Developers
+Gentle Chinchilla,gentle-chinchilla@example.com,Stuttgart,$137689,"['backend', 'database']",50,60,False,38.5,4,2,Tier 3: Promising Developers
+Intelligent Xenops,intelligent-xenops@example.com,Bogotá,$97712,[],60,80,False,41.0,0,6,Tier 3: Promising Developers
+Fearless Jellyfish,fearless-jellyfish@example.com,Argentina,$132521,"['backend', 'database', 'frontend']",100,60,True,61.0,6,7,Tier 2: Strong Instructor-Developers
+Agile Hamster,agile-hamster@example.com,UK,$140992,"['backend', 'database', 'frontend']",100,100,True,71.0,6,7,Tier 1: Elite Instructor-Developers
+Witty Penguin,witty-penguin@example.com,Budapest,$110336,['backend'],100,40,False,48.0,2,4,Tier 3: Promising Developers
+Eager Quail,eager-quail@example.com,South Weber,$94680,[],100,60,False,50.0,0,4,Tier 2: Strong Developers
+Adorable,adorable-iguana@example.com,Mexico,$54323,"['data_science', 'backend', 'cloud', 'database']",50,60,False,44.5,5,2,Tier 3: Promising Developers
+Sincere Narwhal,sincere-narwhal@example.com,Mexico,$86076,[],100,60,False,50.0,0,5,Tier 2: Strong Developers
+Curious Koala,curious-koala@example.com,Pakistan,$124104,"['backend', 'database', 'frontend']",50,60,False,41.5,10,2,Tier 3: Promising Developers
+Clever Chinchilla,clever-chinchilla@example.com,Curitiba,$51436,"['backend', 'cloud', 'frontend']",65,60,True,48.75,11,3,Tier 3: Promising Instructor-Developers
+Kind Ostrich,kind-ostrich@example.com,United States,$132939,"['backend', 'cloud', 'frontend']",100,60,False,59.0,5,4,Tier 2: Strong Developers
+Daring Bear,daring-bear@example.com,Mota del Cuervo,$86649,[],35,40,False,22.25,0,2,Tier 4: Entry Level
+Optimistic,optimistic-platypus@example.com,Pakistan,$55275,"['backend', 'cloud', 'data_science', 'frontend', 'database']",100,60,False,65.0,16,4,Tier 2: Strong Developers
+Fearless Dolphin,fearless-dolphin@example.com,Brazil,$95124,"['backend', 'database', 'devops', 'frontend']",75,60,False,53.25,14,3,Tier 2: Strong Developers
+Hilarious Rabbit,hilarious-rabbit@example.com,Campinas,$140219,['backend'],40,0,False,17.0,2,2,Tier 4: Entry Level
+Daring Penguin,daring-penguin@example.com,United States,$74532,[],100,60,False,50.0,1,4,Tier 2: Strong Developers
+Mighty Snake,mighty-snake@example.com,"Auburn, AL",$52815,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Intelligent Zorse,intelligent-zorse@example.com,Toronto,$110121,"['backend', 'frontend']",100,60,False,56.0,9,5,Tier 2: Strong Developers
+Intelligent Wombat,intelligent-wombat@example.com,Florianopolis,$95276,[],35,40,False,22.25,0,2,Tier 4: Entry Level
+Spirited Jaguar,spirited-jaguar@example.com,Bucharest,$88604,['backend'],75,80,False,49.25,3,3,Tier 3: Promising Developers
+Gentle Elephant,gentle-elephant@example.com,Brazil,$99176,"['backend', 'frontend']",85,80,False,55.75,4,5,Tier 2: Strong Developers
+Spirited Xenops,spirited-xenops@example.com,Augsburg,$113497,[],100,60,False,50.0,3,7,Tier 2: Strong Developers
+Playful,playful-giraffe@example.com,São Paulo,$121383,"['backend', 'cloud', 'mobile', 'frontend']",80,60,False,55.0,9,4,Tier 2: Strong Developers
+Calm Penguin,calm-penguin@example.com,Vancouver,$95640,"['backend', 'cloud']",10,60,False,24.5,3,1,Tier 4: Entry Level
+Smart Ibex,smart-ibex@example.com,Brooklyn,$134008,[],30,0,False,10.5,3,3,Tier 4: Entry Level
+Cheerful Snake,cheerful-snake@example.com,Canada,$92349,['backend'],25,80,False,31.75,4,1,Tier 3: Promising Developers
+Magical Yak,magical-yak@example.com,Mexico,$81366,"['backend', 'mobile', 'frontend']",50,60,False,41.5,6,2,Tier 3: Promising Developers
+Magical Platypus,magical-platypus@example.com,Sao Paulo,$54334,"['backend', 'database', 'frontend']",100,60,False,59.0,7,7,Tier 2: Strong Developers
+Adorable Unicorn,adorable-unicorn@example.com,Mexico,$84399,"['backend', 'cloud']",40,100,False,45.0,6,2,Tier 3: Promising Developers
+Trustworthy Vulture,trustworthy-vulture@example.com,Argentina,$132243,"['backend', 'cloud']",100,60,False,56.0,5,7,Tier 2: Strong Developers
+Witty,witty-chinchilla@example.com,Miami,$130350,"['backend', 'database', 'cloud', 'frontend']",100,0,False,47.0,8,5,Tier 3: Promising Developers
+Spirited Hamster,spirited-hamster@example.com,Rio de Janeiro,$56292,"['backend', 'frontend']",70,60,False,45.5,3,4,Tier 3: Promising Developers
+,radiant-raccoon@example.com,Tehran,$113745,"['backend', 'frontend']",75,60,False,47.25,4,3,Tier 3: Promising Developers
+Adorable Xenops,adorable-xenops@example.com,Rwanda,$107802,[],100,20,False,40.0,0,7,Tier 3: Promising Developers
+,daring-tiger@example.com,United States,$135442,"['backend', 'database']",40,70,False,37.5,6,2,Tier 3: Promising Developers
+Delightful,delightful-elephant@example.com,United States,$122440,[],100,80,False,55.0,0,8,Tier 2: Strong Developers
+Sincere Kangaroo,sincere-kangaroo@example.com,Monterrey,$136722,[],90,80,False,51.5,5,9,Tier 2: Strong Developers
+Trustworthy Jellyfish,trustworthy-jellyfish@example.com,Porto Alegre,$108942,"['backend', 'database', 'cloud', 'data_science']",100,60,False,62.0,15,4,Tier 2: Strong Developers
+Enthusiastic Tiger,enthusiastic-tiger@example.com,United States,$105569,[],60,60,False,36.0,0,6,Tier 3: Promising Developers
+Incredible Wombat,incredible-wombat@example.com,United States,$92564,[],10,60,False,18.5,0,1,Tier 4: Entry Level
+Daring Wombat,daring-wombat@example.com,Cachoeiro de Itapemirim,$97088,"['backend', 'frontend']",75,60,False,47.25,3,3,Tier 3: Promising Developers
+Energetic,energetic-tapir@example.com,United States,$123265,[],40,60,False,29.0,0,4,Tier 4: Entry Level
+Lively Yeti,lively-yeti@example.com,IN,$67442,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Playful Ostrich,playful-ostrich@example.com,Egypt,$128451,"['backend', 'data_science', 'frontend']",95,60,False,57.25,12,5,Tier 2: Strong Developers
+Incredible Hedgehog,incredible-hedgehog@example.com,United States,$106183,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Gentle Platypus,gentle-platypus@example.com,Oak Park,$77703,['backend'],30,60,True,30.5,2,3,Tier 3: Promising Instructor-Developers
+Happy Elephant,happy-elephant@example.com,Lagos,$108168,"['backend', 'data_science', 'frontend']",50,60,False,41.5,8,2,Tier 3: Promising Developers
+Imaginative Buffalo,imaginative-buffalo@example.com,Brazil,$94918,[],25,0,False,8.75,0,1,Tier 4: Entry Level
+Reliable Goat,reliable-goat@example.com,United States,$56682,[],80,40,False,38.0,1,4,Tier 3: Promising Developers
+Witty Hedgehog,witty-hedgehog@example.com,Jakarta,$71376,[],80,60,False,43.0,0,3,Tier 3: Promising Developers
+Magical Wombat,magical-wombat@example.com,United States,$123453,[],65,80,False,42.75,0,4,Tier 3: Promising Developers
+Smart Platypus,smart-platypus@example.com,Florianopolis,$85033,[],55,60,True,36.25,1,5,Tier 3: Promising Instructor-Developers
+Brave Cat,brave-cat@example.com,United States,$128146,"['backend', 'cloud', 'data_science', 'frontend', 'database']",60,60,False,51.0,10,3,Tier 2: Strong Developers
+Quick Monkey,quick-monkey@example.com,United States,$93164,[],30,80,False,30.5,0,3,Tier 3: Promising Developers
+Optimistic Newt,optimistic-newt@example.com,Glendale,$79670,[],70,90,False,47.0,0,7,Tier 3: Promising Developers
+Sassy Quokka,sassy-quokka@example.com,United States,$122405,[],10,60,False,18.5,0,1,Tier 4: Entry Level
+Graceful,graceful-dolphin@example.com,United States,$68566,[],20,0,True,9.0,1,2,Tier 4: Entry Level
+Thoughtful Cat,thoughtful-cat@example.com,Napoleon,$120870,[],70,80,True,46.5,0,4,Tier 3: Promising Instructor-Developers
+,gentle-zorse@example.com,Oceanside,$143295,[],55,60,True,36.25,0,4,Tier 3: Promising Instructor-Developers
+Courageous,courageous-wombat@example.com,Winchester,$111599,[],100,80,False,55.0,0,5,Tier 2: Strong Developers
+Magical Monkey,magical-monkey@example.com,Cedar Hill,$62507,[],10,70,False,21.0,0,1,Tier 4: Entry Level
+Zealous Monkey,zealous-monkey@example.com,Italy,$50243,"['backend', 'database', 'cloud', 'frontend']",100,40,True,59.0,9,7,Tier 2: Strong Instructor-Developers
+Playful Penguin,playful-penguin@example.com,Peru,$69573,[],90,80,True,53.5,1,7,Tier 2: Strong Instructor-Developers
+Witty,witty-unicorn@example.com,Sofia,$61883,[],55,60,False,34.25,0,2,Tier 3: Promising Developers
+Hilarious Lion,hilarious-lion@example.com,Lagos,$63199,[],60,80,False,41.0,0,6,Tier 3: Promising Developers
+Loyal Emu,loyal-emu@example.com,,$53998,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Quick Platypus,quick-platypus@example.com,Seattle,$105163,[],30,80,True,32.5,0,3,Tier 3: Promising Instructor-Developers
+Noble Zorse,noble-zorse@example.com,Abu Dhabi,$61280,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,60,False,65.0,10,7,Tier 2: Strong Developers
+Quick Ostrich,quick-ostrich@example.com,NC,$118552,[],80,80,False,48.0,0,8,Tier 3: Promising Developers
+Energetic,energetic-zebra@example.com,Berkeley,$112645,"['backend', 'data_science']",80,100,False,59.0,3,4,Tier 2: Strong Developers
+Enthusiastic Urchin,enthusiastic-urchin@example.com,United States,$69827,"['backend', 'cloud', 'data_science', 'frontend', 'database']",85,80,False,64.75,12,4,Tier 2: Strong Developers
+Curious Raccoon,curious-raccoon@example.com,Roslyn,$97977,[],50,0,False,17.5,0,3,Tier 4: Entry Level
+Reliable Ostrich,reliable-ostrich@example.com,Philippines,$142671,[],50,60,False,32.5,2,5,Tier 3: Promising Developers
+Loyal Walrus,loyal-walrus@example.com,FL,$66553,"['backend', 'frontend']",85,60,False,50.75,6,3,Tier 2: Strong Developers
+Optimistic Iguana,optimistic-iguana@example.com,United States,$65977,[],50,60,False,32.5,0,5,Tier 3: Promising Developers
+Trustworthy Goat,trustworthy-goat@example.com,Argentina,$46712,"['mobile', 'frontend']",100,0,False,41.0,4,4,Tier 3: Promising Developers
+Daring Octopus,daring-octopus@example.com,Egypt,$88611,"['backend', 'frontend']",55,60,False,40.25,9,2,Tier 3: Promising Developers
+Magical Vulture,magical-vulture@example.com,United States,$105307,[],70,100,False,49.5,0,3,Tier 3: Promising Developers
+Sincere Newt,sincere-newt@example.com,United States,$102565,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Brave Tapir,brave-tapir@example.com,"Austin, TX",$60056,"['backend', 'database', 'frontend']",100,20,False,49.0,12,5,Tier 3: Promising Developers
+Calm,calm-zebra@example.com,Winnipeg,$46281,[],20,60,False,22.0,4,2,Tier 4: Entry Level
+Sincere Tiger,sincere-tiger@example.com,Palatine,$125144,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Playful,playful-fox@example.com,Atlanta,$112266,[],40,70,False,31.5,0,2,Tier 3: Promising Developers
+Eager Dolphin,eager-dolphin@example.com,Ho Chi Minh City,$77036,[],30,40,False,20.5,0,3,Tier 4: Entry Level
+Energetic Manatee,energetic-manatee@example.com,Spain,$101412,[],30,60,True,27.5,0,3,Tier 4: Entry Level
+,adorable-ostrich@example.com,,$84720,[],100,60,False,50.0,0,8,Tier 2: Strong Developers
+Mighty Snake,mighty-snake@example.com,Cincinnati,$69922,[],70,100,False,49.5,0,3,Tier 3: Promising Developers
+Courageous Walrus,courageous-walrus@example.com,,$121542,[],40,80,False,34.0,1,4,Tier 3: Promising Developers
+Sincere Narwhal,sincere-narwhal@example.com,Australia,$76988,[],100,80,True,57.0,0,5,Tier 2: Strong Instructor-Developers
+Adorable Yak,adorable-yak@example.com,Guanajuato,$108390,"['backend', 'mobile', 'frontend']",100,60,False,59.0,8,6,Tier 2: Strong Developers
+Zealous Tiger,zealous-tiger@example.com,São Paulo,$132416,[],100,60,False,50.0,0,5,Tier 2: Strong Developers
+Incredible Hamster,incredible-hamster@example.com,United States,$122371,"['cloud', 'data_science']",90,40,False,47.5,5,6,Tier 3: Promising Developers
+Friendly Antelope,friendly-antelope@example.com,United States,$69754,"['devops', 'backend', 'cloud', 'data_science']",50,100,False,54.5,6,2,Tier 2: Strong Developers
+Mighty Zebra,mighty-zebra@example.com,United States,$71618,['backend'],50,60,False,35.5,1,2,Tier 3: Promising Developers
+Courageous Walrus,courageous-walrus@example.com,Toledo,$131455,[],100,60,False,50.0,0,9,Tier 2: Strong Developers
+Smart Raccoon,smart-raccoon@example.com,United States,$141287,"['backend', 'data_science', 'frontend']",0,100,False,34.0,6,0,Tier 3: Promising Developers
+Sincere,sincere-zebra@example.com,Houston,$144044,[],20,80,False,27.0,1,2,Tier 4: Entry Level
+Zealous Seal,zealous-seal@example.com,Miami Beach,$121676,[],0,0,False,0.0,0,0,Tier 4: Entry Level
+Enthusiastic Flamingo,enthusiastic-flamingo@example.com,Raleigh-Durham-Chapel Hill Area,$71336,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Imaginative Lion,imaginative-lion@example.com,United States,$117304,[],30,0,False,10.5,0,3,Tier 4: Entry Level
+Hilarious Kangaroo,hilarious-kangaroo@example.com,United States,$120617,[],40,60,False,29.0,1,2,Tier 4: Entry Level
+Optimistic Newt,optimistic-newt@example.com,Cluj-Napoca,$47862,"['backend', 'database', 'frontend']",100,80,False,64.0,11,9,Tier 2: Strong Developers
+Cheerful Chinchilla,cheerful-chinchilla@example.com,Egypt,$79309,"['backend', 'mobile', 'database', 'frontend']",50,60,False,44.5,7,2,Tier 3: Promising Developers
+,brave-jellyfish@example.com,Serbia,$110348,[],10,80,False,23.5,2,1,Tier 4: Entry Level
+,mighty-tapir@example.com,Lansing,$120076,[],60,60,False,36.0,0,4,Tier 3: Promising Developers
+Graceful Quokka,graceful-quokka@example.com,Brazil,$53880,"['backend', 'frontend']",25,60,False,29.75,2,1,Tier 4: Entry Level
+Graceful Wombat,graceful-wombat@example.com,Cracow,$117594,[],50,60,False,32.5,1,2,Tier 3: Promising Developers
+,spirited-yeti@example.com,Drexel Hill,$138889,[],100,60,False,50.0,0,6,Tier 2: Strong Developers
+Kind,kind-iguana@example.com,United States,$107293,[],70,80,False,44.5,0,3,Tier 3: Promising Developers
+Optimistic Elephant,optimistic-elephant@example.com,Washington,$125878,[],40,60,False,29.0,0,4,Tier 4: Entry Level
+Radiant Giraffe,radiant-giraffe@example.com,United States,$133258,[],50,90,False,40.0,0,3,Tier 3: Promising Developers
+Friendly Xenops,friendly-xenops@example.com,Romania,$128625,['frontend'],35,60,True,32.25,2,2,Tier 3: Promising Instructor-Developers
+Daring Zorse,daring-zorse@example.com,Morón,$144966,"['backend', 'database']",50,60,False,38.5,4,5,Tier 3: Promising Developers
+Mischievous Zebra,mischievous-zebra@example.com,United States,$61019,[],60,100,False,46.0,0,4,Tier 3: Promising Developers
+Energetic Buffalo,energetic-buffalo@example.com,United Kingdom,$116589,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Spirited Ostrich,spirited-ostrich@example.com,Kenya,$72216,[],30,40,False,20.5,0,3,Tier 4: Entry Level
+Noble Walrus,noble-walrus@example.com,Laredo,$115059,"['backend', 'database', 'cloud', 'frontend']",75,100,False,63.25,20,3,Tier 2: Strong Developers
+Incredible Ostrich,incredible-ostrich@example.com,United States,$83113,['data_science'],55,90,False,44.75,3,5,Tier 3: Promising Developers
+Loyal Dog,loyal-dog@example.com,United States,$136355,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Hilarious Zebra,hilarious-zebra@example.com,United States,$89219,"['backend', 'data_science']",70,100,False,55.5,6,5,Tier 2: Strong Developers
+Lively Koala,lively-koala@example.com,Pune,$129136,[],90,60,False,46.5,0,3,Tier 3: Promising Developers
+Sincere Manatee,sincere-manatee@example.com,United States,$115380,['backend'],30,90,False,36.0,6,3,Tier 3: Promising Developers
+Curious Walrus,curious-walrus@example.com,Ghana,$71524,"['backend', 'data_science']",100,60,False,56.0,6,5,Tier 2: Strong Developers
+Smart Kangaroo,smart-kangaroo@example.com,Peru,$83007,"['backend', 'frontend']",100,60,False,56.0,9,7,Tier 2: Strong Developers
+Imaginative Elephant,imaginative-elephant@example.com,United States,$58857,[],100,100,False,60.0,0,4,Tier 2: Strong Developers
+Clever Hedgehog,clever-hedgehog@example.com,Lahore,$101114,"['backend', 'database', 'cloud', 'frontend']",30,60,False,37.5,13,1,Tier 3: Promising Developers
+Vibrant Lemur,vibrant-lemur@example.com,Panama City,$99114,[],40,60,False,29.0,0,4,Tier 4: Entry Level
+Curious,curious-yak@example.com,United States,$83256,[],0,0,False,0.0,0,0,Tier 4: Entry Level
+Curious Snake,curious-snake@example.com,United States,$109448,[],100,90,False,57.5,1,8,Tier 2: Strong Developers
+Calm Zorse,calm-zorse@example.com,Cairo,$46675,"['backend', 'cloud']",25,60,False,29.75,3,1,Tier 4: Entry Level
+Sincere Platypus,sincere-platypus@example.com,United States,$72569,[],60,80,False,41.0,1,4,Tier 3: Promising Developers
+Imaginative Hedgehog,imaginative-hedgehog@example.com,United States,$110660,[],90,80,False,51.5,0,7,Tier 2: Strong Developers
+Trustworthy Xerus,trustworthy-xerus@example.com,Peru,$99683,[],10,60,False,18.5,0,1,Tier 4: Entry Level
+Unique Wombat,unique-wombat@example.com,Roswell,$59824,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Sincere Penguin,sincere-penguin@example.com,Canada,$133210,"['backend', 'database', 'frontend']",55,80,False,48.25,9,3,Tier 3: Promising Developers
+Radiant Lion,radiant-lion@example.com,Reed City,$64555,[],30,60,False,25.5,1,3,Tier 4: Entry Level
+,unique-hamster@example.com,Camarillo,$97771,"['devops', 'backend', 'database', 'frontend']",100,60,False,62.0,12,5,Tier 2: Strong Developers
+Reliable Zorse,reliable-zorse@example.com,United States,$58143,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Mischievous Manatee,mischievous-manatee@example.com,Tehran,$73803,[],20,20,False,12.0,1,2,Tier 4: Entry Level
+Energetic,energetic-monkey@example.com,IN,$96614,"['backend', 'database']",50,60,False,38.5,6,2,Tier 3: Promising Developers
+Curious Lemur,curious-lemur@example.com,Cincinnati,$139916,"['devops', 'backend', 'database']",50,80,False,46.5,5,2,Tier 3: Promising Developers
+Strong Raccoon,strong-raccoon@example.com,London,$138327,"['mobile', 'frontend']",100,60,False,56.0,9,4,Tier 2: Strong Developers
+Vibrant Unicorn,vibrant-unicorn@example.com,United States,$115453,[],50,0,False,17.5,0,3,Tier 4: Entry Level
+Imaginative Koala,imaginative-koala@example.com,United States,$103235,[],50,80,False,37.5,0,5,Tier 3: Promising Developers
+Zealous Chinchilla,zealous-chinchilla@example.com,Phoenix,$48318,[],75,80,False,46.25,0,3,Tier 3: Promising Developers
+Loyal Chinchilla,loyal-chinchilla@example.com,US,$101702,"['backend', 'cloud', 'data_science']",35,100,False,46.25,6,2,Tier 3: Promising Developers
+Noble Newt,noble-newt@example.com,United States,$59607,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Daring,daring-platypus@example.com,Nairobi,$52015,"['backend', 'frontend']",30,60,False,31.5,6,1,Tier 3: Promising Developers
+Fearless Fox,fearless-fox@example.com,Argentina,$103437,['frontend'],25,40,False,21.75,3,1,Tier 4: Entry Level
+Hopeful Tiger,hopeful-tiger@example.com,United States,$53004,[],40,60,False,29.0,0,4,Tier 4: Entry Level
+Magical Rabbit,magical-rabbit@example.com,United States,$74468,"['devops', 'cloud', 'frontend']",50,60,False,41.5,5,2,Tier 3: Promising Developers
+Calm Dolphin,calm-dolphin@example.com,IN,$125558,"['backend', 'data_science']",0,60,False,21.0,4,0,Tier 4: Entry Level
+Kind,kind-lemur@example.com,,$124150,[],0,80,False,20.0,0,0,Tier 4: Entry Level
+Sincere Yeti,sincere-yeti@example.com,Brasil,$91960,"['backend', 'cloud', 'frontend']",25,60,False,32.75,5,1,Tier 3: Promising Developers
+Brave Jaguar,brave-jaguar@example.com,Pakistan,$63363,"['backend', 'database', 'cloud']",75,60,False,50.25,9,3,Tier 2: Strong Developers
+Hopeful Cat,hopeful-cat@example.com,Dallas,$50697,[],40,60,False,29.0,0,4,Tier 4: Entry Level
+Delightful Elephant,delightful-elephant@example.com,United States,$134718,[],70,100,False,49.5,1,3,Tier 3: Promising Developers
+Mighty Quokka,mighty-quokka@example.com,United States,$111636,[],50,60,True,34.5,0,3,Tier 3: Promising Instructor-Developers
+Mighty Monkey,mighty-monkey@example.com,New York,$69715,[],60,90,False,43.5,1,4,Tier 3: Promising Developers
+Kind Quail,kind-quail@example.com,Recife,$109028,"['backend', 'cloud', 'frontend']",95,80,False,62.25,10,4,Tier 2: Strong Developers
+,delightful-monkey@example.com,Buenos Aires,$130175,[],90,90,True,56.0,1,7,Tier 2: Strong Instructor-Developers
+Friendly Octopus,friendly-octopus@example.com,Durango,$87320,[],45,60,False,30.75,0,3,Tier 3: Promising Developers
+Noble Cat,noble-cat@example.com,Dallas,$106304,[],70,100,False,49.5,0,5,Tier 3: Promising Developers
+Noble Manatee,noble-manatee@example.com,Dallas,$54688,[],0,80,False,20.0,0,0,Tier 4: Entry Level
+Joyful Walrus,joyful-walrus@example.com,Manila,$119384,[],100,90,False,57.5,0,8,Tier 2: Strong Developers
+Noble Lemur,noble-lemur@example.com,United States,$98423,[],50,80,False,37.5,0,3,Tier 3: Promising Developers
+Agile,agile-lion@example.com,United States,$58261,[],60,80,False,41.0,2,6,Tier 3: Promising Developers
+Intelligent Snake,intelligent-snake@example.com,Boynton Beach,$58511,[],50,90,True,42.0,0,5,Tier 3: Promising Instructor-Developers
+Lively Elephant,lively-elephant@example.com,Hurlingham,$104550,"['cloud', 'frontend']",25,60,False,29.75,6,1,Tier 4: Entry Level
+Intelligent Yak,intelligent-yak@example.com,Fairview,$130878,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Lively Goat,lively-goat@example.com,Toronto,$53395,[],40,80,False,34.0,4,4,Tier 3: Promising Developers
+Strong Newt,strong-newt@example.com,United States,$104539,"['backend', 'cloud', 'frontend']",50,0,False,26.5,12,5,Tier 4: Entry Level
+Trustworthy Hamster,trustworthy-hamster@example.com,Fortaleza,$98472,[],100,80,False,55.0,0,9,Tier 2: Strong Developers
+Reliable Zebra,reliable-zebra@example.com,United States,$135377,[],40,80,False,34.0,0,4,Tier 3: Promising Developers
+Energetic Zorse,energetic-zorse@example.com,United States,$118769,[],70,80,True,46.5,1,7,Tier 3: Promising Instructor-Developers
+Mighty,mighty-wombat@example.com,United States,$138252,"['backend', 'cloud', 'data_science']",50,70,False,44.0,5,2,Tier 3: Promising Developers
+Talented Narwhal,talented-narwhal@example.com,Los Angeles Metropolitan Area,$129321,['database'],100,80,False,58.0,5,4,Tier 2: Strong Developers
+Adorable Koala,adorable-koala@example.com,United States,$66634,[],20,100,False,32.0,0,2,Tier 3: Promising Developers
+Brave,brave-platypus@example.com,Argentina,$51631,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Intelligent Bear,intelligent-bear@example.com,Hartford,$107675,"['backend', 'cloud', 'frontend']",25,60,False,32.75,5,1,Tier 3: Promising Developers
+Calm Snake,calm-snake@example.com,Venezuela,$82938,"['backend', 'database', 'frontend']",0,60,False,24.0,8,0,Tier 4: Entry Level
+Eager Tiger,eager-tiger@example.com,Pretoria,$140848,[],55,80,True,41.25,0,4,Tier 3: Promising Instructor-Developers
+Clever Zorse,clever-zorse@example.com,Portugal,$107018,"['backend', 'cloud', 'devops', 'frontend', 'database']",100,60,False,65.0,19,6,Tier 2: Strong Developers
+Courageous Kangaroo,courageous-kangaroo@example.com,Romania,$108960,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Magical Antelope,magical-antelope@example.com,United States,$87718,"['backend', 'database', 'cloud', 'devops']",75,90,False,60.75,15,3,Tier 2: Strong Developers
+Calm,calm-vulture@example.com,Brazil,$88050,"['backend', 'data_science']",35,60,False,33.25,2,2,Tier 3: Promising Developers
+Joyful Hedgehog,joyful-hedgehog@example.com,Brazil,$61223,['backend'],75,60,False,44.25,2,4,Tier 3: Promising Developers
+Spirited,spirited-hamster@example.com,United States,$126644,[],85,100,False,54.75,0,3,Tier 2: Strong Developers
+Hilarious,hilarious-kangaroo@example.com,United Kingdom,$132404,"['backend', 'data_science']",60,80,True,49.0,2,6,Tier 3: Promising Instructor-Developers
+Reliable Elephant,reliable-elephant@example.com,Bangladesh,$48168,[],0,60,False,15.0,0,0,Tier 4: Entry Level
+Hilarious,hilarious-iguana@example.com,Budapest,$119876,[],10,100,False,28.5,0,1,Tier 4: Entry Level
+Sassy Unicorn,sassy-unicorn@example.com,Bom Jardim,$52679,"['backend', 'database', 'mobile', 'frontend']",25,60,False,35.75,7,1,Tier 3: Promising Developers
+Witty,witty-xenops@example.com,Palo Alto,$100825,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Energetic Goat,energetic-goat@example.com,Leander,$119318,"['backend', 'database', 'devops', 'frontend']",100,80,False,67.0,13,4,Tier 2: Strong Developers
+Cheerful Hedgehog,cheerful-hedgehog@example.com,United States,$116806,[],65,60,False,37.75,0,3,Tier 3: Promising Developers
+Noble Emu,noble-emu@example.com,Baton Rouge,$110890,[],10,0,False,3.5,0,1,Tier 4: Entry Level
+Cheerful,cheerful-raccoon@example.com,Tempe,$140814,"['backend', 'database']",30,90,False,39.0,4,2,Tier 3: Promising Developers
+Talented Yeti,talented-yeti@example.com,Charlotte,$100914,[],90,60,False,46.5,0,5,Tier 3: Promising Developers
+Imaginative Jaguar,imaginative-jaguar@example.com,Brazil,$140232,"['backend', 'cloud', 'database', 'frontend']",95,80,False,65.25,14,4,Tier 2: Strong Developers
+Fearless Koala,fearless-koala@example.com,Tampa,$109829,"['backend', 'cloud', 'devops', 'frontend', 'database']",50,80,False,52.5,11,2,Tier 2: Strong Developers
+Lively Viper,lively-viper@example.com,Canonsburg,$56074,[],100,0,False,35.0,0,7,Tier 3: Promising Developers
+Daring Zorse,daring-zorse@example.com,United States,$65243,[],40,0,False,14.0,3,4,Tier 4: Entry Level
+Adorable Hedgehog,adorable-hedgehog@example.com,Bangalore,$116850,"['backend', 'database', 'frontend']",80,80,False,57.0,10,4,Tier 2: Strong Developers
+Zealous,zealous-zebra@example.com,Nigeria,$99222,"['backend', 'database', 'frontend']",100,60,True,61.0,10,7,Tier 2: Strong Instructor-Developers
+Brave Kangaroo,brave-kangaroo@example.com,United States,$84014,[],90,60,False,46.5,1,7,Tier 3: Promising Developers
+Clever Penguin,clever-penguin@example.com,United States,$54927,[],90,80,False,51.5,1,5,Tier 2: Strong Developers
+Gentle,gentle-vulture@example.com,Tokyo,$92131,"['devops', 'cloud']",75,60,False,47.25,4,3,Tier 3: Promising Developers
+Gentle Snake,gentle-snake@example.com,LA,$56558,"['devops', 'cloud']",75,0,False,32.25,3,3,Tier 3: Promising Developers
+Zealous Rabbit,zealous-rabbit@example.com,Providence,$68404,"['backend', 'frontend']",75,80,False,52.25,5,4,Tier 2: Strong Developers
+Sassy Alligator,sassy-alligator@example.com,Irving,$60203,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Adorable Lion,adorable-lion@example.com,Villa Nueva,$132057,[],20,60,False,22.0,0,2,Tier 4: Entry Level
+Courageous Flamingo,courageous-flamingo@example.com,Argentina,$121171,"['backend', 'database']",25,0,False,14.75,3,1,Tier 4: Entry Level
+Noble,noble-cat@example.com,Amuwo Odofin,$70150,[],40,80,False,34.0,1,4,Tier 3: Promising Developers
+Enthusiastic Lion,enthusiastic-lion@example.com,São Paulo,$125953,[],100,70,False,52.5,0,8,Tier 2: Strong Developers
+Mighty Snake,mighty-snake@example.com,Salta,$98391,['backend'],60,80,False,44.0,5,2,Tier 3: Promising Developers
+Talented Yeti,talented-yeti@example.com,United States,$70455,[],100,100,False,60.0,0,4,Tier 2: Strong Developers
+,witty-viper@example.com,Egypt,$64172,"['backend', 'data_science', 'frontend']",50,60,False,41.5,11,2,Tier 3: Promising Developers
+,happy-zebra@example.com,Toronto,$59468,"['backend', 'cloud', 'data_science']",70,90,False,56.0,3,5,Tier 2: Strong Developers
+Reliable Zebra,reliable-zebra@example.com,Chelsea,$138883,[],80,60,False,43.0,0,4,Tier 3: Promising Developers
+Intelligent Alligator,intelligent-alligator@example.com,United States,$120961,"['database', 'data_science']",25,80,False,34.75,4,2,Tier 3: Promising Developers
+Calm Newt,calm-newt@example.com,Rosharon,$126388,[],80,60,False,43.0,0,4,Tier 3: Promising Developers
+Unique Monkey,unique-monkey@example.com,Matosinhos,$141801,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,20,5,Tier 2: Strong Developers
+Talented Zebra,talented-zebra@example.com,USA,$94215,"['backend', 'database', 'mobile', 'frontend']",100,80,False,67.0,11,7,Tier 2: Strong Developers
+Agile Flamingo,agile-flamingo@example.com,Buenos Aires,$103613,"['backend', 'cloud', 'data_science', 'frontend', 'database', 'mobile']",100,90,False,75.5,16,7,Tier 1: Elite Developers
+Energetic,energetic-elephant@example.com,Joaquim Távora,$103272,"['backend', 'database', 'frontend']",100,40,False,54.0,12,7,Tier 2: Strong Developers
+Trustworthy Bear,trustworthy-bear@example.com,Colombia,$47370,"['backend', 'database', 'cloud']",100,70,False,61.5,12,6,Tier 2: Strong Developers
+Cheerful Zebra,cheerful-zebra@example.com,United States,$67435,[],40,90,True,38.5,0,4,Tier 3: Promising Instructor-Developers
+Hopeful Ostrich,hopeful-ostrich@example.com,Itaberá,$46503,[],30,40,False,20.5,0,3,Tier 4: Entry Level
+Talented Fox,talented-fox@example.com,Egypt,$112087,"['devops', 'database', 'cloud', 'backend']",45,60,False,42.75,12,3,Tier 3: Promising Developers
+Loyal,loyal-jellyfish@example.com,München,$104597,"['backend', 'cloud', 'frontend']",100,80,False,64.0,7,7,Tier 2: Strong Developers
+Courageous,courageous-raccoon@example.com,Mar del Plata,$88090,[],0,40,False,10.0,0,0,Tier 4: Entry Level
+Spirited Raccoon,spirited-raccoon@example.com,Tamilnadu,$110886,"['backend', 'data_science', 'database', 'frontend']",25,80,False,40.75,9,1,Tier 3: Promising Developers
+Lively Seal,lively-seal@example.com,Ohio,$102791,"['backend', 'database', 'frontend']",35,80,False,41.25,10,2,Tier 3: Promising Developers
+Sincere Alligator,sincere-alligator@example.com,Bengaluru,$52856,[],100,90,False,57.5,0,8,Tier 2: Strong Developers
+Daring Ibex,daring-ibex@example.com,San Francisco Bay Area,$65391,[],30,80,False,30.5,0,3,Tier 3: Promising Developers
+Energetic Goat,energetic-goat@example.com,Bloomington,$76813,"['backend', 'cloud', 'data_science', 'frontend', 'database']",35,90,False,49.75,13,2,Tier 3: Promising Developers
+Sassy Chinchilla,sassy-chinchilla@example.com,Eusébio,$84332,[],100,60,True,52.0,2,5,Tier 2: Strong Instructor-Developers
+Quick,quick-xenops@example.com,São Paulo,$97329,[],40,90,False,36.5,0,4,Tier 3: Promising Developers
+Sassy Alligator,sassy-alligator@example.com,United States,$63579,['backend'],10,80,False,26.5,6,1,Tier 4: Entry Level
+Daring Snake,daring-snake@example.com,Nigeria,$106731,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Calm Narwhal,calm-narwhal@example.com,Yerevan,$52887,[],50,100,False,42.5,0,5,Tier 3: Promising Developers
+Reliable Elephant,reliable-elephant@example.com,Pakistan,$142271,"['devops', 'cloud']",55,60,False,40.25,6,2,Tier 3: Promising Developers
+Strong Manatee,strong-manatee@example.com,Broomfield,$55335,[],30,60,False,25.5,0,3,Tier 4: Entry Level
+Magical Quokka,magical-quokka@example.com,Malaysia,$128581,[],100,60,False,50.0,0,7,Tier 2: Strong Developers
+Friendly Alligator,friendly-alligator@example.com,Lisbon,$73164,"['backend', 'database', 'frontend']",100,60,False,59.0,8,4,Tier 2: Strong Developers
+Daring Manatee,daring-manatee@example.com,Victoria,$108398,['database'],20,80,False,30.0,3,2,Tier 3: Promising Developers
+Joyful Viper,joyful-viper@example.com,Cumilla,$87183,"['backend', 'database', 'frontend']",0,60,False,24.0,7,0,Tier 4: Entry Level
+,mighty-dog@example.com,Nutley,$55525,['mobile'],70,60,False,42.5,2,3,Tier 3: Promising Developers
+Imaginative Octopus,imaginative-octopus@example.com,Brazil,$49320,"['backend', 'database', 'cloud', 'mobile']",35,60,False,39.25,6,2,Tier 3: Promising Developers
+Happy Dolphin,happy-dolphin@example.com,United States,$118813,"['backend', 'frontend']",50,60,False,38.5,7,2,Tier 3: Promising Developers
+Calm Monkey,calm-monkey@example.com,Germany,$139646,[],80,100,False,53.0,0,8,Tier 2: Strong Developers
+Lively Snake,lively-snake@example.com,Canada,$93814,"['backend', 'data_science', 'frontend']",75,60,False,50.25,7,3,Tier 2: Strong Developers
+Hilarious,hilarious-hamster@example.com,Goiânia,$96145,[],0,10,False,2.5,0,0,Tier 4: Entry Level
+Optimistic Wombat,optimistic-wombat@example.com,Canada,$67873,"['backend', 'cloud', 'devops', 'data_science', 'database']",100,60,False,65.0,11,4,Tier 2: Strong Developers
+Lively Bear,lively-bear@example.com,Argentina,$61375,"['backend', 'cloud', 'database', 'frontend']",25,0,False,20.75,11,1,Tier 4: Entry Level
+Unique Fox,unique-fox@example.com,,$144021,[],75,0,False,26.25,0,6,Tier 4: Entry Level
+Mighty Walrus,mighty-walrus@example.com,Bangladesh,$107160,['cloud'],75,60,False,44.25,5,3,Tier 3: Promising Developers
+,sassy-yeti@example.com,Sunnyvale,$46419,"['backend', 'data_science', 'frontend']",65,80,False,51.75,10,3,Tier 2: Strong Developers
+Adorable Elephant,adorable-elephant@example.com,United States,$111070,"['backend', 'database', 'frontend']",60,80,True,52.0,8,3,Tier 2: Strong Instructor-Developers
+Daring Tapir,daring-tapir@example.com,Los Angeles,$98839,"['data_science', 'backend', 'database', 'frontend']",60,90,True,57.5,9,4,Tier 2: Strong Instructor-Developers
+Sassy Ibex,sassy-ibex@example.com,Brazil,$69510,"['backend', 'cloud', 'frontend', 'database', 'mobile']",80,90,False,65.5,17,3,Tier 2: Strong Developers
+Thoughtful Unicorn,thoughtful-unicorn@example.com,United States,$80958,"['backend', 'cloud', 'data_science', 'frontend', 'database']",50,80,False,52.5,12,2,Tier 2: Strong Developers
+Zealous Flamingo,zealous-flamingo@example.com,United States,$123524,"['backend', 'cloud', 'frontend']",50,60,False,41.5,11,2,Tier 3: Promising Developers
+Vibrant,vibrant-koala@example.com,The Randstad,$126567,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",100,70,False,70.5,29,9,Tier 1: Elite Developers
+Witty Jaguar,witty-jaguar@example.com,Azerbaijan,$47950,"['backend', 'data_science']",75,70,False,49.75,6,6,Tier 3: Promising Developers
+Loyal,loyal-rabbit@example.com,Netherlands,$60003,"['backend', 'cloud', 'devops', 'frontend', 'database', 'mobile']",100,0,False,53.0,19,6,Tier 2: Strong Developers
+Mischievous Koala,mischievous-koala@example.com,San Pablo City,$99633,[],100,60,False,50.0,0,5,Tier 2: Strong Developers
+Daring,daring-ostrich@example.com,Centro – Arraial D’ Ajuda,$50377,[],75,60,False,41.25,0,4,Tier 3: Promising Developers
+,vibrant-bear@example.com,Pinhais,$126420,"['backend', 'database', 'cloud', 'frontend']",100,60,False,62.0,7,4,Tier 2: Strong Developers
+Witty Kangaroo,witty-kangaroo@example.com,Sydney,$115478,"['backend', 'database', 'frontend']",60,60,False,45.0,10,3,Tier 3: Promising Developers
+Joyful,joyful-emu@example.com,Canada,$136203,['data_science'],20,90,True,34.5,3,2,Tier 3: Promising Instructor-Developers
+Trustworthy Yeti,trustworthy-yeti@example.com,Brazil,$101272,[],80,80,False,48.0,0,5,Tier 3: Promising Developers
+Optimistic Elephant,optimistic-elephant@example.com,United States,$62624,"['devops', 'backend', 'database', 'frontend']",50,100,False,54.5,14,2,Tier 2: Strong Developers
+Talented Chinchilla,talented-chinchilla@example.com,Palma De Mallorca,$93576,[],50,60,False,32.5,0,2,Tier 3: Promising Developers
+Mighty Lemur,mighty-lemur@example.com,Buenos Aires,$126265,[],50,60,False,32.5,0,5,Tier 3: Promising Developers
+Happy Yak,happy-yak@example.com,MN,$74976,"['backend', 'cloud', 'frontend']",55,20,False,33.25,6,4,Tier 3: Promising Developers
+Strong Jaguar,strong-jaguar@example.com,Chicago,$123304,[],0,0,False,0.0,0,0,Tier 4: Entry Level
+Thoughtful Ibex,thoughtful-ibex@example.com,Guatemala,$92034,[],40,80,False,34.0,0,4,Tier 3: Promising Developers
+,daring-jaguar@example.com,Bogotá,$137489,"['backend', 'cloud', 'devops', 'frontend', 'database']",75,60,False,56.25,8,3,Tier 2: Strong Developers
+Imaginative Iguana,imaginative-iguana@example.com,United States,$51013,"['devops', 'backend', 'cloud']",60,0,False,30.0,7,3,Tier 3: Promising Developers
+Delightful Octopus,delightful-octopus@example.com,Corinto,$49879,"['cloud', 'devops', 'frontend', 'database', 'mobile']",100,40,False,60.0,13,5,Tier 2: Strong Developers
+Thoughtful Yeti,thoughtful-yeti@example.com,Brazil,$66464,"['backend', 'database', 'frontend']",30,60,False,34.5,9,1,Tier 3: Promising Developers
+Sincere Viper,sincere-viper@example.com,Santo André,$51119,"['backend', 'database', 'frontend']",50,60,False,41.5,4,2,Tier 3: Promising Developers
+,clever-cat@example.com,São José do Rio Preto,$74211,"['backend', 'data_science']",40,60,False,35.0,4,4,Tier 3: Promising Developers
+Zealous Lemur,zealous-lemur@example.com,Doha,$117103,"['backend', 'data_science']",55,90,False,47.75,7,3,Tier 3: Promising Developers
+Vibrant Zebra,vibrant-zebra@example.com,Ongole,$73590,[],30,60,False,25.5,0,1,Tier 4: Entry Level
+Cheerful Penguin,cheerful-penguin@example.com,Colombia,$98572,[],40,60,False,29.0,0,2,Tier 4: Entry Level
+Intelligent Yeti,intelligent-yeti@example.com,Pakistan,$120587,"['backend', 'frontend']",35,60,False,33.25,7,2,Tier 3: Promising Developers
+Happy Vulture,happy-vulture@example.com,São Bernardo do Campo,$85505,"['backend', 'frontend']",60,40,False,37.0,3,3,Tier 3: Promising Developers
+Zealous Narwhal,zealous-narwhal@example.com,Guadalajara,$86088,"['backend', 'cloud', 'frontend']",50,60,False,41.5,7,2,Tier 3: Promising Developers
+,friendly-quokka@example.com,Lagos,$68860,"['backend', 'cloud', 'data_science', 'frontend', 'database', 'mobile']",100,60,False,68.0,12,5,Tier 2: Strong Developers
+Kind Manatee,kind-manatee@example.com,Brazil,$123958,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,19,8,Tier 2: Strong Developers
+Delightful Bear,delightful-bear@example.com,Bangladesh,$75807,"['backend', 'cloud', 'data_science', 'frontend', 'database', 'mobile']",100,60,False,68.0,12,4,Tier 2: Strong Developers
+Vibrant Manatee,vibrant-manatee@example.com,San Francisco,$93012,[],100,100,False,60.0,0,4,Tier 2: Strong Developers
+,happy-wombat@example.com,Australia,$113719,"['backend', 'cloud', 'data_science']",45,60,False,39.75,5,3,Tier 3: Promising Developers
+Vibrant,vibrant-chinchilla@example.com,Canada,$106203,"['database', 'cloud']",40,60,True,37.0,5,2,Tier 3: Promising Instructor-Developers
+Incredible Cat,incredible-cat@example.com,Ecuador,$96359,"['backend', 'database', 'frontend']",60,60,False,45.0,4,3,Tier 3: Promising Developers
+Hopeful Platypus,hopeful-platypus@example.com,Contagem,$90881,['backend'],20,60,False,25.0,5,2,Tier 4: Entry Level
+Calm Zebra,calm-zebra@example.com,Bangladesh,$66882,"['backend', 'frontend']",25,40,False,24.75,6,1,Tier 4: Entry Level
+Quick Tapir,quick-tapir@example.com,Tempe,$93440,"['devops', 'backend', 'cloud', 'frontend']",100,90,False,69.5,11,5,Tier 2: Strong Developers
+Adorable Xerus,adorable-xerus@example.com,Canada,$95328,['backend'],100,90,False,60.5,4,4,Tier 2: Strong Developers
+Playful Lion,playful-lion@example.com,Argentina,$94100,[],0,60,False,15.0,1,0,Tier 4: Entry Level
+Brave Flamingo,brave-flamingo@example.com,Brazil,$72572,"['backend', 'cloud', 'frontend']",85,60,False,53.75,10,4,Tier 2: Strong Developers
+Smart,smart-chinchilla@example.com,Lagos,$105274,[],100,40,False,45.0,0,7,Tier 3: Promising Developers
+Graceful Xenops,graceful-xenops@example.com,UAE,$110920,[],35,60,False,27.25,1,2,Tier 4: Entry Level
+Reliable,reliable-alligator@example.com,Argentina,$126248,"['backend', 'database', 'cloud', 'frontend']",100,20,False,52.0,11,4,Tier 2: Strong Developers
+Happy Goat,happy-goat@example.com,GBA,$47139,[],10,60,False,18.5,0,1,Tier 4: Entry Level
+Cheerful Giraffe,cheerful-giraffe@example.com,UK,$112139,[],30,60,False,25.5,0,1,Tier 4: Entry Level
+Intelligent Quokka,intelligent-quokka@example.com,Poland,$92940,"['backend', 'cloud', 'frontend']",35,60,False,36.25,10,2,Tier 3: Promising Developers
+Spirited,spirited-ibex@example.com,Colombia,$127949,['backend'],75,60,False,44.25,2,3,Tier 3: Promising Developers
+Spirited Flamingo,spirited-flamingo@example.com,Belo Horizonte,$107659,"['backend', 'cloud', 'database', 'frontend']",100,60,False,62.0,26,8,Tier 2: Strong Developers
+Vibrant Manatee,vibrant-manatee@example.com,Columbia,$81076,[],90,0,False,31.499999999999996,0,5,Tier 3: Promising Developers
+Adorable Platypus,adorable-platypus@example.com,New York,$102839,"['backend', 'cloud', 'devops', 'data_science', 'frontend']",65,90,False,60.25,11,3,Tier 2: Strong Developers
+Graceful Vulture,graceful-vulture@example.com,Granada,$46959,"['backend', 'database', 'frontend']",50,60,False,41.5,6,2,Tier 3: Promising Developers
+Playful Monkey,playful-monkey@example.com,San Juan,$49929,[],35,60,True,29.25,0,2,Tier 4: Entry Level
+Mischievous Rabbit,mischievous-rabbit@example.com,Romania,$137053,"['backend', 'cloud', 'database', 'frontend']",85,60,False,56.75,11,4,Tier 2: Strong Developers
+Intelligent,intelligent-octopus@example.com,Córdoba,$101840,[],60,80,False,41.0,0,4,Tier 3: Promising Developers
+Intelligent Manatee,intelligent-manatee@example.com,Brazil,$137532,['backend'],10,60,False,21.5,4,1,Tier 4: Entry Level
+Friendly Monkey,friendly-monkey@example.com,Canada,$80516,[],25,80,False,28.75,0,1,Tier 4: Entry Level
+Adorable Koala,adorable-koala@example.com,Roseville,$98653,[],20,80,False,27.0,0,2,Tier 4: Entry Level
+Noble Cat,noble-cat@example.com,Thuwal,$130867,"['backend', 'database', 'frontend']",100,60,False,59.0,10,4,Tier 2: Strong Developers
+Adorable Wombat,adorable-wombat@example.com,Istanbul,$142865,"['backend', 'cloud', 'data_science', 'frontend', 'database']",75,60,False,56.25,14,3,Tier 2: Strong Developers
+Calm Bear,calm-bear@example.com,Brazil,$96742,[],100,80,False,55.0,3,6,Tier 2: Strong Developers
+Adorable Goat,adorable-goat@example.com,Argentina,$64918,"['backend', 'database', 'frontend']",70,60,True,50.5,5,4,Tier 2: Strong Instructor-Developers
+,daring-tiger@example.com,North Richland Hills,$57647,"['backend', 'database', 'frontend']",50,40,False,36.5,9,2,Tier 3: Promising Developers
+Reliable Cat,reliable-cat@example.com,United Kingdom,$65101,"['backend', 'database', 'cloud', 'frontend']",100,100,False,72.0,9,4,Tier 1: Elite Developers
+,mighty-buffalo@example.com,Montreal,$83513,"['backend', 'data_science']",35,80,False,38.25,2,2,Tier 3: Promising Developers
+Graceful,graceful-zorse@example.com,Mendoza,$140495,"['backend', 'database']",50,60,False,38.5,3,2,Tier 3: Promising Developers
+,joyful-zebra@example.com,Benidorm,$122157,[],25,40,False,18.75,0,1,Tier 4: Entry Level
+Hilarious Iguana,hilarious-iguana@example.com,Brasil,$130839,[],70,60,False,39.5,0,5,Tier 3: Promising Developers
+Agile,agile-monkey@example.com,United States,$128160,"['backend', 'database']",0,20,False,11.0,2,0,Tier 4: Entry Level
+Gentle Snake,gentle-snake@example.com,Pakistan,$126681,"['backend', 'database']",25,60,False,29.75,7,1,Tier 4: Entry Level
+Friendly Lion,friendly-lion@example.com,Córdoba,$142626,[],0,40,False,10.0,0,0,Tier 4: Entry Level
+Sassy Xerus,sassy-xerus@example.com,Istanbul,$60478,"['database', 'cloud']",100,60,False,56.0,7,5,Tier 2: Strong Developers
+Thoughtful Platypus,thoughtful-platypus@example.com,Mar del Plata,$52362,"['backend', 'frontend']",25,50,False,27.25,6,1,Tier 4: Entry Level
+Clever Tapir,clever-tapir@example.com,São Paulo,$87544,"['backend', 'cloud', 'database', 'frontend']",85,70,False,59.25,10,4,Tier 2: Strong Developers
+Sincere Antelope,sincere-antelope@example.com,Mexico,$133917,[],30,60,False,25.5,0,1,Tier 4: Entry Level
+Thoughtful Koala,thoughtful-koala@example.com,Egypt,$66394,['backend'],50,60,False,35.5,3,2,Tier 3: Promising Developers
+Incredible Hamster,incredible-hamster@example.com,College Park,$106166,"['backend', 'cloud', 'data_science', 'frontend']",75,90,False,60.75,10,3,Tier 2: Strong Developers
+Kind Goat,kind-goat@example.com,Spain,$121715,"['backend', 'database']",90,80,False,57.5,4,3,Tier 2: Strong Developers
+Brave Emu,brave-emu@example.com,München,$65735,"['backend', 'database', 'devops']",45,100,False,49.75,5,3,Tier 3: Promising Developers
+Kind Alligator,kind-alligator@example.com,Germany,$142785,"['backend', 'database']",50,60,False,38.5,3,2,Tier 3: Promising Developers
+Curious,curious-antelope@example.com,Argentina,$85047,['frontend'],55,60,True,39.25,1,4,Tier 3: Promising Instructor-Developers
+Eager Viper,eager-viper@example.com,Moknine,$86474,"['backend', 'database', 'mobile', 'frontend']",50,80,False,49.5,7,2,Tier 3: Promising Developers
+Mischievous Dolphin,mischievous-dolphin@example.com,Lahore,$140430,"['backend', 'frontend']",100,60,False,56.0,5,6,Tier 2: Strong Developers
+Adorable,adorable-urchin@example.com,Maringa,$127892,"['backend', 'database', 'cloud', 'data_science']",40,90,False,48.5,17,4,Tier 3: Promising Developers
